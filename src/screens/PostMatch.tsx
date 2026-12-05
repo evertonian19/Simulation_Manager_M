@@ -114,8 +114,8 @@ export function PostMatch() {
           </ul>
         </Card>
       )}
-      <Card title={`${TEAM_BY_ID[r.blueTeamId].name} (블루)`}><table className="w-full text-sm">{head}<tbody>{rows('blue')}</tbody></table></Card>
-      <Card title={`${TEAM_BY_ID[r.redTeamId].name} (레드)`}><table className="w-full text-sm">{head}<tbody>{rows('red')}</tbody></table></Card>
+      <Card title={`${TEAM_BY_ID[r.blueTeamId].name} (블루)`}><div className="overflow-x-auto"><table className="w-full text-sm">{head}<tbody>{rows('blue')}</tbody></table></div></Card>
+      <Card title={`${TEAM_BY_ID[r.redTeamId].name} (레드)`}><div className="overflow-x-auto"><table className="w-full text-sm">{head}<tbody>{rows('red')}</tbody></table></div></Card>
       <Card title="킬 히트맵"><KillMap result={r} /></Card>
       <div className="text-center"><Btn onClick={finishGame}>{over ? '시리즈 종료 → 선수 평점 · 대화' : '다음 → 선수 평점 · 대화'}</Btn></div>
     </div>

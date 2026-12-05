@@ -35,3 +35,12 @@
   .lol-sheet .foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
   @keyframes sheetUp { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
 }
+
+/* ---- tables: one line per row, scroll sideways inside the card instead of wrapping ---- */
+@media (max-width: 700px) {
+  .lol-table { width: max-content; min-width: 100%; font-size: 13px; }
+  .lol-table th, .lol-table td { white-space: nowrap; padding: 8px 8px; }
+  .overflow-x-auto { -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  /* keep the player name visible while the attribute columns scroll */
+  .lol-table th:nth-child(2), .lol-table td:nth-child(2) { position: sticky; left: 0; z-index: 1; background: var(--panel, #0e1626); }
+}

@@ -52,10 +52,10 @@ export function Academy() {
         <div className="space-y-5">
           {coach && <Card title="코치진"><CoachCard coach={coach} /></Card>}
           <Card title={`1군 훈련 — ${TEAM_BY_ID[userTeam].name}`}>
-            <table className="lol-table w-full text-sm">{head}<tbody>{main.map((p) => <Row key={p.id} p={p} />)}</tbody></table>
+            <div className="overflow-x-auto"><table className="lol-table w-full text-sm">{head}<tbody>{main.map((p) => <Row key={p.id} p={p} />)}</tbody></table></div>
           </Card>
           <Card title={`육성 선수단 (${acad.length}명)`}>
-            <table className="lol-table w-full text-sm">{head}<tbody>{acad.map((p) => <Row key={p.id} p={p} />)}</tbody></table>
+            <div className="overflow-x-auto"><table className="lol-table w-full text-sm">{head}<tbody>{acad.map((p) => <Row key={p.id} p={p} />)}</tbody></table></div>
             <p className="mt-3 text-xs text-[#a09b8c]">훈련을 지정하면 라운드가 끝날 때마다 해당 능력치가 오를 수 있습니다(나이가 어리고 잠재력 여유가 클수록, 육성 능력치가 높은 감독일수록 잘 큽니다). 훈련하면 컨디션이 줄고 휴식은 컨디션을 더 회복합니다. 다른 구단 선수는 성장하지 않습니다.</p>
           </Card>
         </div>
