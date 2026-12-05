@@ -66,3 +66,46 @@
   .audio-fab > button:last-child { display: none; }
   body:has(.bc) .audio-fab { top: calc(8px + env(safe-area-inset-top)); bottom: auto; right: 8px; opacity: 0.8; }
 }
+
+/* ---- home hero: the two clubs sit side by side with VS and the start button between them ---- */
+@media (max-width: 700px) {
+  .hm { padding: 12px; gap: 14px; }
+  .hm-hero { padding: 18px 12px 20px; border-radius: 20px; }
+  .hm-hero .eyebrow { font-size: 12px; }
+  .hm-hero .duel { grid-template-columns: 1fr auto 1fr; gap: 6px; margin-top: 12px; }
+  .hm-hero .club h1 { font-size: 16px; }
+  .hm-hero .club img, .hm-hero .club svg { max-width: 64px; max-height: 64px; }
+  .hm-hero .mid { gap: 8px; }
+  .hm-hero .mid span { font-size: 24px; }
+  .hm-cta { padding: 12px 18px; font-size: 15px; border-radius: 12px; }
+  .hm-kpis { gap: 10px; }
+  .hm-kpis > div { padding: 14px 14px; border-radius: 14px; }
+  .hm-kpis b { font-size: 26px; }
+  .hm-panel { padding: 16px 14px; border-radius: 16px; }
+  .hm-squad { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .hm-squad .card { padding: 10px 2px; }
+  .hm-squad b { font-size: 12px; } .hm-squad strong { font-size: 20px; }
+  .hm-squad .role { font-size: 10px; }
+}
+
+/* ---- team select: compact stage, five readable player cards, tighter club picker ---- */
+@media (max-width: 700px) {
+  .stage { padding: 14px 10px; }
+  .stage .watermark { opacity: 0.5; transform: scale(0.6); transform-origin: right top; }
+  .stage h2 { font-size: 24px; }
+  .stage .text-5xl { font-size: 36px; line-height: 1; }
+  .player-card { padding: 8px 2px 8px; }
+  .player-card img, .player-card .ts-nophoto { width: 42px !important; height: 52px !important; font-size: 20px; }
+  .player-card p.truncate { font-size: 12px; }
+  .player-card .text-2xl { font-size: 18px; }
+  .team-card { transform-origin: center; }
+}
+
+/* roster cards on home: keep the condition meter inside a 5-up card (arrow + short bar, no morale text) */
+@media (max-width: 700px) {
+  .hm-squad .card > .inline-flex { min-width: 0 !important; max-width: 100%; gap: 3px; justify-content: center; }
+  .hm-squad .card > .inline-flex > span:nth-child(2) { width: 22px; }
+  .hm-squad .card > .inline-flex > span:nth-child(3) { display: none; }
+  .hm-squad .card .role-ico { width: 12px; height: 12px; }
+  .hm-squad .card img { width: 44px !important; height: 54px !important; }
+}
