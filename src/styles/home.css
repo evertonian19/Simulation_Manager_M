@@ -1,0 +1,105 @@
+/* Shell + home redesign: calm deep-navy surfaces, one accent (the club colour), big numerals, generous spacing. Loaded last. */
+.lol-shell { --bg: #070b14; --panel: #0e1626; --panel-2: #131d31; --line: rgba(255, 255, 255, 0.07); --txt: #f3efe4; --sub: #b9bfcc; --good: #3ee0a1; --bad: #ff7a85; --gold: #e0bf7a; font-size: 15px; }
+.lol-shell, .lol-main { background: var(--bg); }
+.lol-app-bg::before { opacity: 0.12; }
+
+/* sidebar */
+.lol-shell { grid-template-columns: 236px minmax(0, 1fr); }
+.lol-side { background: #060910; border-right: 1px solid var(--line); box-shadow: none; }
+.lol-side-brand { padding: 22px 22px 18px; border: 0; }
+.lol-side-brand span { font-size: 10px; letter-spacing: 0.5em; color: var(--sub); }
+.lol-side-brand b { font-size: 20px; letter-spacing: 0.1em; color: var(--txt); }
+.lol-side-group p { margin: 14px 22px 6px; font-size: 11px; letter-spacing: 0.14em; color: #6f7788; }
+.lol-side-item { position: relative; margin: 2px 12px; width: calc(100% - 24px); padding: 10px 14px; gap: 12px; border-radius: 12px; font-size: 14.5px; font-weight: 600; letter-spacing: 0; color: var(--sub); }
+.lol-side-item .ico { display: grid; place-items: center; width: 22px; height: 22px; }
+.lol-side-item:hover { background: rgba(255, 255, 255, 0.05); color: var(--txt); transform: none; }
+.lol-side-item.on { color: var(--txt); background: rgba(255, 255, 255, 0.07); box-shadow: none; }
+.lol-side-item.on::before { content: ''; position: absolute; left: -12px; top: 8px; bottom: 8px; width: 4px; border-radius: 0 4px 4px 0; background: var(--accent, var(--gold)); }
+.lol-side-item.on .ico { color: var(--accent, var(--gold)); filter: brightness(1.5); }
+.lol-side-item .badge { background: #ff5c6c; }
+.lol-side-foot { padding: 12px; border-top: 1px solid var(--line); }
+.lol-team-card { padding: 10px 12px; border-radius: 14px; background: var(--panel-2); }
+.lol-team-card b { font-size: 14px; color: var(--txt); }
+.lol-team-card small { color: var(--sub); }
+
+/* top bar */
+.lol-top { padding: 12px 28px; background: rgba(7, 11, 20, 0.86); border-bottom: 1px solid var(--line); box-shadow: none; }
+.lol-crumb { font-size: 20px; font-weight: 800; color: var(--txt); letter-spacing: 0; }
+.lol-chip { color: var(--sub); border: 1px solid var(--line); background: var(--panel); font-size: 13px; letter-spacing: 0; }
+.lol-continue { border-radius: 14px; background: var(--accent, var(--gold)); color: #fff; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35); }
+.lol-continue .s, .lol-continue .arrow { color: rgba(255, 255, 255, 0.82); }
+.lol-continue .t { color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
+.lol-content { padding: 0; }
+
+/* home */
+.hm { display: flex; flex-direction: column; gap: 22px; max-width: 1280px; margin: 0 auto; padding: 28px; color: var(--txt); }
+.hm * { font-variant-numeric: tabular-nums; }
+.hm-hero { position: relative; overflow: hidden; padding: 30px 32px 34px; border-radius: 24px; text-align: center; background: radial-gradient(ellipse at 14% 55%, var(--ha), transparent 55%), radial-gradient(ellipse at 86% 55%, var(--hb), transparent 55%), linear-gradient(180deg, #111b30, #0a111f); box-shadow: 0 0 0 1px var(--line), 0 24px 60px rgba(0, 0, 0, 0.4); }
+.hm-hero .eyebrow { font-size: 14px; font-weight: 600; color: var(--sub); }
+.hm-hero .duel { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; margin-top: 18px; }
+.hm-hero .club { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.hm-hero .club h1 { font-size: 26px; font-weight: 900; }
+.hm-hero .mid { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.hm-hero .mid span { font-size: 40px; font-weight: 900; font-style: italic; color: rgba(255, 255, 255, 0.35); }
+.hm-end h1 { font-size: 38px; font-weight: 900; margin: 8px 0 18px; } .hm-end h1.sm { font-size: 22px; font-weight: 700; }
+.hm-end .trophy { font-size: 54px; } .hm-end .good { color: var(--good); margin-bottom: 14px; }
+.hm-cta { padding: 14px 44px; border: 0; border-radius: 14px; font-size: 17px; font-weight: 800; color: #fff; background: var(--accent, var(--gold)); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4); cursor: pointer; transition: transform 0.15s, filter 0.15s; }
+.hm-cta:hover { transform: translateY(-2px); filter: brightness(1.12); }
+.hm-form { display: inline-flex; gap: 4px; align-items: center; }
+.hm-form em { font-size: 12px; font-style: normal; color: var(--sub); }
+.hm-form i { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 12px; font-weight: 800; }
+.hm-form i.w { background: rgba(62, 224, 161, 0.18); color: var(--good); } .hm-form i.l { background: rgba(255, 122, 133, 0.18); color: var(--bad); }
+
+.hm-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.hm-kpis > div { padding: 18px 22px; border-radius: 18px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
+.hm-kpis small { display: block; font-size: 13px; color: var(--sub); }
+.hm-kpis b { display: block; margin-top: 4px; font-size: 34px; font-weight: 900; line-height: 1.1; }
+.hm-kpis b em { font-style: normal; font-size: 15px; font-weight: 600; color: var(--sub); margin: 0 4px 0 2px; }
+.hm-kpis .up { color: var(--good); } .hm-kpis .down { color: var(--bad); }
+.hm-kpis .bar { height: 10px; margin-top: 16px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+.hm-kpis .bar i { display: block; height: 100%; border-radius: 999px; background: var(--accent, var(--gold)); filter: brightness(1.3); transition: width 0.6s ease; }
+.hm-kpis .pct { display: block; margin-top: 6px; font-size: 13px; color: var(--sub); }
+
+.hm-panel { padding: 20px 22px; border-radius: 20px; background: var(--panel); box-shadow: 0 0 0 1px var(--line); }
+.hm-panel > header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.hm-panel h2 { font-size: 17px; font-weight: 800; color: var(--txt); }
+.hm-panel header button { border: 0; background: none; font-size: 13px; font-weight: 600; color: var(--sub); cursor: pointer; }
+.hm-panel header button:hover { color: var(--txt); }
+.hm-empty { padding: 8px 0; font-size: 14px; color: var(--sub); }
+
+.hm-squad { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.hm-squad .card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 8px 14px; border: 0; border-radius: 16px; background: var(--panel-2); color: var(--txt); cursor: pointer; transition: transform 0.18s, background 0.18s; }
+.hm-squad .card:hover { transform: translateY(-3px); background: #19253e; }
+.hm-squad .role { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--sub); }
+.hm-squad .role .role-ico { width: 16px; height: 16px; color: var(--sub); }
+.hm-squad b { font-size: 16px; }
+.hm-squad strong { font-size: 30px; font-weight: 900; line-height: 1; color: var(--good); }
+
+.hm-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.hm-stack { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.hm-table { list-style: none; margin: 0; padding: 0; }
+.hm-table li { display: grid; grid-template-columns: 24px 24px minmax(0, 1fr) auto 38px; align-items: center; gap: 10px; padding: 9px 8px; border-radius: 10px; font-size: 14.5px; }
+.hm-table li.me { background: rgba(255, 255, 255, 0.08); font-weight: 800; }
+.hm-table li.cut { margin-bottom: 8px; box-shadow: 0 8px 0 -7px var(--gold); }
+.hm-table .n { color: var(--sub); font-weight: 700; } .hm-table .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hm-table .rec { color: var(--sub); } .hm-table .df { text-align: right; font-weight: 700; }
+.hm-table .up, .hm-list .up { color: var(--good); } .hm-table .down { color: var(--bad); }
+.hm-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.hm-list li { display: flex; align-items: center; gap: 12px; padding: 10px; border-radius: 12px; font-size: 14.5px; }
+.hm-list li:hover { background: rgba(255, 255, 255, 0.05); }
+.hm-list li.first { background: rgba(255, 255, 255, 0.06); font-weight: 700; }
+.hm-list .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hm-list .sub { font-size: 13px; color: var(--sub); }
+.hm-list .ovr { font-size: 18px; font-weight: 800; color: var(--good); }
+.hm-list .dot { width: 8px; height: 8px; border-radius: 50%; background: #ff5c6c; flex: none; }
+.hm-list .msg { cursor: pointer; }
+.hm-list .chip { padding: 2px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; }
+.hm-list .chip.w { background: rgba(62, 224, 161, 0.16); color: var(--good); } .hm-list .chip.l { background: rgba(255, 122, 133, 0.16); color: var(--bad); }
+
+@media (max-width: 1180px) { .hm-grid { grid-template-columns: 1fr 1fr; } .hm-grid .tall { grid-column: 1 / -1; } }
+@media (max-width: 900px) {
+  .hm { padding: 16px; }
+  .hm-kpis { grid-template-columns: 1fr 1fr; } .hm-squad { grid-template-columns: repeat(2, 1fr); } .hm-grid { grid-template-columns: 1fr; }
+  .hm-hero .duel { grid-template-columns: 1fr; } .hm-hero .club img, .hm-hero .club svg { max-width: 96px; }
+  .lol-shell { grid-template-columns: 60px minmax(0, 1fr); }
+}

@@ -1,0 +1,1735 @@
+{
+ "version": "16.23.1",
+ "champs": {
+  "Aatrox": {
+   "lane": 5.2,
+   "scaling": 5.9,
+   "side": 7.8,
+   "fight": 3.3,
+   "pick": 4.4,
+   "siege": 2.6,
+   "obj": 3.2,
+   "n": 145
+  },
+  "Ahri": {
+   "lane": 7,
+   "scaling": 4.5,
+   "side": 1,
+   "fight": 2.9,
+   "pick": 7.8,
+   "siege": 5.5,
+   "obj": 4,
+   "n": 315
+  },
+  "Akali": {
+   "lane": 6.6,
+   "scaling": 4.2,
+   "side": 3,
+   "fight": 1.6,
+   "pick": 5.8,
+   "siege": 1.8,
+   "obj": 4,
+   "n": 159
+  },
+  "Akshan": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.8,
+   "siege": 2.7,
+   "obj": 5,
+   "n": 0
+  },
+  "Alistar": {
+   "lane": 6.2,
+   "scaling": 4.5,
+   "side": 0,
+   "fight": 8.7,
+   "pick": 4.2,
+   "siege": 0,
+   "obj": 4.5,
+   "n": 391
+  },
+  "Ambessa": {
+   "lane": 7.6,
+   "scaling": 5.1,
+   "side": 6.9,
+   "fight": 2.4,
+   "pick": 5.8,
+   "siege": 1.8,
+   "obj": 4.1,
+   "n": 453
+  },
+  "Amumu": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 5.3,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 1
+  },
+  "Anivia": {
+   "lane": 5.3,
+   "scaling": 5.4,
+   "side": 2.4,
+   "fight": 1.5,
+   "pick": 3.4,
+   "siege": 4.5,
+   "obj": 4,
+   "n": 116
+  },
+  "Annie": {
+   "lane": 4.9,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.6,
+   "pick": 3.4,
+   "siege": 4.5,
+   "obj": 4,
+   "n": 223
+  },
+  "Aphelios": {
+   "lane": 3.8,
+   "scaling": 8.4,
+   "side": 1,
+   "fight": 1.4,
+   "pick": 3.3,
+   "siege": 3.8,
+   "obj": 6,
+   "n": 56
+  },
+  "Ashe": {
+   "lane": 5.8,
+   "scaling": 5.7,
+   "side": 0,
+   "fight": 2.7,
+   "pick": 5.1,
+   "siege": 5.4,
+   "obj": 4,
+   "n": 244
+  },
+  "AurelionSol": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 2,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 4
+  },
+  "Aurora": {
+   "lane": 4.8,
+   "scaling": 6.7,
+   "side": 3.5,
+   "fight": 2,
+   "pick": 6.2,
+   "siege": 4.7,
+   "obj": 4,
+   "n": 341
+  },
+  "Azir": {
+   "lane": 5.1,
+   "scaling": 6.4,
+   "side": 1,
+   "fight": 2.2,
+   "pick": 3.5,
+   "siege": 5.5,
+   "obj": 7,
+   "n": 311
+  },
+  "Bard": {
+   "lane": 5.2,
+   "scaling": 5.6,
+   "side": 0.5,
+   "fight": 4.7,
+   "pick": 3,
+   "siege": 4,
+   "obj": 4,
+   "n": 234
+  },
+  "Belveth": {
+   "lane": 6.2,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 2.6,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Blitzcrank": {
+   "lane": 6.8,
+   "scaling": 4,
+   "side": 0.5,
+   "fight": 6.2,
+   "pick": 2.6,
+   "siege": 1.2,
+   "obj": 5.5,
+   "n": 34
+  },
+  "Brand": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 3
+  },
+  "Braum": {
+   "lane": 7.6,
+   "scaling": 3.9,
+   "side": 0,
+   "fight": 8.1,
+   "pick": 2.3,
+   "siege": 0.4,
+   "obj": 3.5,
+   "n": 199
+  },
+  "Briar": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Caitlyn": {
+   "lane": 7.4,
+   "scaling": 5.6,
+   "side": 1,
+   "fight": 0.6,
+   "pick": 3.5,
+   "siege": 7.3,
+   "obj": 7,
+   "n": 174
+  },
+  "Camille": {
+   "lane": 4.3,
+   "scaling": 6.8,
+   "side": 10,
+   "fight": 3.8,
+   "pick": 6.9,
+   "siege": 0.7,
+   "obj": 3,
+   "n": 117
+  },
+  "Cassiopeia": {
+   "lane": 5.5,
+   "scaling": 5.2,
+   "side": 2,
+   "fight": 1.9,
+   "pick": 3.4,
+   "siege": 4.5,
+   "obj": 4,
+   "n": 156
+  },
+  "Chogath": {
+   "lane": 3.7,
+   "scaling": 7.8,
+   "side": 3,
+   "fight": 4.6,
+   "pick": 3,
+   "siege": 4.4,
+   "obj": 6.1,
+   "n": 29
+  },
+  "Corki": {
+   "lane": 4,
+   "scaling": 6.8,
+   "side": 2,
+   "fight": 1.2,
+   "pick": 2.9,
+   "siege": 8.1,
+   "obj": 5,
+   "n": 351
+  },
+  "Darius": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 4
+  },
+  "Diana": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 5
+  },
+  "Draven": {
+   "lane": 7.7,
+   "scaling": 6,
+   "side": 1,
+   "fight": 0,
+   "pick": 3.2,
+   "siege": 2.8,
+   "obj": 3,
+   "n": 28
+  },
+  "DrMundo": {
+   "lane": 5,
+   "scaling": 6.9,
+   "side": 5.5,
+   "fight": 4.6,
+   "pick": 2.6,
+   "siege": 1.9,
+   "obj": 6.7,
+   "n": 30
+  },
+  "Ekko": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 3
+  },
+  "Elise": {
+   "lane": 7.4,
+   "scaling": 4.1,
+   "side": 0,
+   "fight": 1.2,
+   "pick": 7.9,
+   "siege": 2.4,
+   "obj": 3,
+   "n": 62
+  },
+  "Evelynn": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 0
+  },
+  "Ezreal": {
+   "lane": 5.6,
+   "scaling": 6.7,
+   "side": 1,
+   "fight": 0.4,
+   "pick": 2,
+   "siege": 8.2,
+   "obj": 3,
+   "n": 472
+  },
+  "Fiddlesticks": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 3
+  },
+  "Fiora": {
+   "lane": 6.9,
+   "scaling": 5.7,
+   "side": 6.7,
+   "fight": 2.1,
+   "pick": 5.8,
+   "siege": 1.9,
+   "obj": 4,
+   "n": 14
+  },
+  "Fizz": {
+   "lane": 6.2,
+   "scaling": 5.8,
+   "side": 6,
+   "fight": 3.3,
+   "pick": 5.4,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Galio": {
+   "lane": 3.4,
+   "scaling": 6.6,
+   "side": 0.3,
+   "fight": 6.9,
+   "pick": 4,
+   "siege": 3.5,
+   "obj": 5.5,
+   "n": 247
+  },
+  "Gangplank": {
+   "lane": 6.2,
+   "scaling": 5.8,
+   "side": 7,
+   "fight": 3,
+   "pick": 2.6,
+   "siege": 2.1,
+   "obj": 4,
+   "n": 17
+  },
+  "Garen": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.8,
+   "pick": 2.6,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 2
+  },
+  "Gnar": {
+   "lane": 7,
+   "scaling": 5.7,
+   "side": 5,
+   "fight": 3.8,
+   "pick": 3.9,
+   "siege": 3.5,
+   "obj": 4.5,
+   "n": 259
+  },
+  "Gragas": {
+   "lane": 4.8,
+   "scaling": 6.4,
+   "side": 2.6,
+   "fight": 5.1,
+   "pick": 4.5,
+   "siege": 3.5,
+   "obj": 5,
+   "n": 51
+  },
+  "Graves": {
+   "lane": 6.5,
+   "scaling": 5.8,
+   "side": 0,
+   "fight": 1.8,
+   "pick": 4.3,
+   "siege": 2.7,
+   "obj": 7,
+   "n": 1
+  },
+  "Gwen": {
+   "lane": 4.8,
+   "scaling": 7.1,
+   "side": 7,
+   "fight": 2.3,
+   "pick": 2.6,
+   "siege": 1.9,
+   "obj": 4,
+   "n": 215
+  },
+  "Hecarim": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 1,
+   "fight": 5.6,
+   "pick": 5,
+   "siege": 0,
+   "obj": 5.5,
+   "n": 5
+  },
+  "Heimerdinger": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 0
+  },
+  "Hwei": {
+   "lane": 5.2,
+   "scaling": 5.5,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.7,
+   "obj": 4,
+   "n": 53
+  },
+  "Illaoi": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 2
+  },
+  "Irelia": {
+   "lane": 7,
+   "scaling": 5.7,
+   "side": 6.4,
+   "fight": 1.5,
+   "pick": 5.4,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 10
+  },
+  "Ivern": {
+   "lane": 3.5,
+   "scaling": 7.3,
+   "side": 0.5,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 3.9,
+   "obj": 5.5,
+   "n": 12
+  },
+  "Janna": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 2
+  },
+  "JarvanIV": {
+   "lane": 6.6,
+   "scaling": 6,
+   "side": 1,
+   "fight": 7.2,
+   "pick": 4.1,
+   "siege": 0.7,
+   "obj": 7,
+   "n": 372
+  },
+  "Jax": {
+   "lane": 4.9,
+   "scaling": 7,
+   "side": 10,
+   "fight": 2.5,
+   "pick": 2.6,
+   "siege": 0.9,
+   "obj": 3.1,
+   "n": 210
+  },
+  "Jayce": {
+   "lane": 8.9,
+   "scaling": 3.8,
+   "side": 6.8,
+   "fight": 1.5,
+   "pick": 3.8,
+   "siege": 8.9,
+   "obj": 4.1,
+   "n": 357
+  },
+  "Jhin": {
+   "lane": 5.7,
+   "scaling": 6.5,
+   "side": 0,
+   "fight": 1.6,
+   "pick": 4.9,
+   "siege": 5.4,
+   "obj": 4,
+   "n": 350
+  },
+  "Jinx": {
+   "lane": 3.2,
+   "scaling": 8.3,
+   "side": 1,
+   "fight": 1.6,
+   "pick": 2.4,
+   "siege": 3.9,
+   "obj": 6,
+   "n": 48
+  },
+  "Kaisa": {
+   "lane": 4.3,
+   "scaling": 7.9,
+   "side": 2,
+   "fight": 1,
+   "pick": 3.3,
+   "siege": 3.8,
+   "obj": 5,
+   "n": 283
+  },
+  "Kalista": {
+   "lane": 5.9,
+   "scaling": 7.8,
+   "side": 2,
+   "fight": 2.9,
+   "pick": 3,
+   "siege": 2.9,
+   "obj": 8,
+   "n": 167
+  },
+  "Karma": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0,
+   "fight": 5,
+   "pick": 2.1,
+   "siege": 6.6,
+   "obj": 3,
+   "n": 215
+  },
+  "Karthus": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 2,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 4
+  },
+  "Kassadin": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.8,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 3
+  },
+  "Katarina": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.8,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 0
+  },
+  "Kayle": {
+   "lane": 5,
+   "scaling": 6.5,
+   "side": 2,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 5,
+   "n": 1
+  },
+  "Kayn": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Kennen": {
+   "lane": 4.5,
+   "scaling": 6.3,
+   "side": 4,
+   "fight": 0.9,
+   "pick": 3,
+   "siege": 4.6,
+   "obj": 4,
+   "n": 41
+  },
+  "Khazix": {
+   "lane": 6,
+   "scaling": 4.7,
+   "side": 3,
+   "fight": 1.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 14
+  },
+  "Kindred": {
+   "lane": 5,
+   "scaling": 8,
+   "side": 0,
+   "fight": 3.1,
+   "pick": 3,
+   "siege": 2.7,
+   "obj": 7.5,
+   "n": 19
+  },
+  "Kled": {
+   "lane": 6.9,
+   "scaling": 5,
+   "side": 6.9,
+   "fight": 3.3,
+   "pick": 3,
+   "siege": 1.8,
+   "obj": 4,
+   "n": 18
+  },
+  "KogMaw": {
+   "lane": 6.7,
+   "scaling": 4.8,
+   "side": 2,
+   "fight": 1.6,
+   "pick": 3.8,
+   "siege": 4.8,
+   "obj": 5,
+   "n": 15
+  },
+  "KSante": {
+   "lane": 3.1,
+   "scaling": 8,
+   "side": 6,
+   "fight": 4.6,
+   "pick": 2.3,
+   "siege": 1.6,
+   "obj": 4.5,
+   "n": 381
+  },
+  "Leblanc": {
+   "lane": 6.5,
+   "scaling": 5,
+   "side": 3,
+   "fight": 1.6,
+   "pick": 5.8,
+   "siege": 4.6,
+   "obj": 4,
+   "n": 55
+  },
+  "LeeSin": {
+   "lane": 8.6,
+   "scaling": 3.3,
+   "side": 1,
+   "fight": 4.3,
+   "pick": 6.9,
+   "siege": 0.7,
+   "obj": 5.5,
+   "n": 256
+  },
+  "Leona": {
+   "lane": 6.4,
+   "scaling": 5.1,
+   "side": 0,
+   "fight": 8,
+   "pick": 5.5,
+   "siege": 0,
+   "obj": 4.5,
+   "n": 244
+  },
+  "Lillia": {
+   "lane": 5.5,
+   "scaling": 6.4,
+   "side": 2,
+   "fight": 2.7,
+   "pick": 3.9,
+   "siege": 3.6,
+   "obj": 7.5,
+   "n": 50
+  },
+  "Lissandra": {
+   "lane": 3.6,
+   "scaling": 7.1,
+   "side": 2.1,
+   "fight": 2.3,
+   "pick": 3.4,
+   "siege": 4.5,
+   "obj": 4,
+   "n": 27
+  },
+  "Locke": {
+   "lane": 5.1,
+   "scaling": 6.4,
+   "side": 3,
+   "fight": 2.3,
+   "pick": 5.4,
+   "siege": 4.5,
+   "obj": 4,
+   "n": 34
+  },
+  "Lucian": {
+   "lane": 8.9,
+   "scaling": 4.1,
+   "side": 2,
+   "fight": 1.6,
+   "pick": 3.9,
+   "siege": 3.9,
+   "obj": 3,
+   "n": 308
+  },
+  "Lulu": {
+   "lane": 4.3,
+   "scaling": 6.5,
+   "side": 0,
+   "fight": 5.8,
+   "pick": 1.3,
+   "siege": 2.2,
+   "obj": 4,
+   "n": 238
+  },
+  "Lux": {
+   "lane": 5.2,
+   "scaling": 5.6,
+   "side": 0.5,
+   "fight": 4.5,
+   "pick": 3.4,
+   "siege": 4.1,
+   "obj": 4,
+   "n": 22
+  },
+  "Malphite": {
+   "lane": 3.8,
+   "scaling": 7.7,
+   "side": 2.5,
+   "fight": 4.8,
+   "pick": 3,
+   "siege": 4.2,
+   "obj": 6.6,
+   "n": 15
+  },
+  "Malzahar": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 2,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 2
+  },
+  "Maokai": {
+   "lane": 5,
+   "scaling": 6.5,
+   "side": 0,
+   "fight": 7.7,
+   "pick": 3.3,
+   "siege": 0.8,
+   "obj": 7.8,
+   "n": 114
+  },
+  "MasterYi": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Mel": {
+   "lane": 6,
+   "scaling": 4.8,
+   "side": 0.5,
+   "fight": 3.6,
+   "pick": 3.4,
+   "siege": 4.6,
+   "obj": 4,
+   "n": 97
+  },
+  "Milio": {
+   "lane": 3.2,
+   "scaling": 7.5,
+   "side": 0,
+   "fight": 6.1,
+   "pick": 0.4,
+   "siege": 1.3,
+   "obj": 3,
+   "n": 141
+  },
+  "MissFortune": {
+   "lane": 6.7,
+   "scaling": 4.8,
+   "side": 2,
+   "fight": 2.1,
+   "pick": 3.8,
+   "siege": 4.7,
+   "obj": 5,
+   "n": 200
+  },
+  "MonkeyKing": {
+   "lane": 5.1,
+   "scaling": 7.5,
+   "side": 5,
+   "fight": 5.6,
+   "pick": 3,
+   "siege": 1.5,
+   "obj": 7,
+   "n": 368
+  },
+  "Mordekaiser": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 7,
+   "fight": 1.9,
+   "pick": 3,
+   "siege": 4.5,
+   "obj": 4,
+   "n": 13
+  },
+  "Morgana": {
+   "lane": 4,
+   "scaling": 6.8,
+   "side": 0.5,
+   "fight": 4.7,
+   "pick": 3.4,
+   "siege": 4.3,
+   "obj": 4,
+   "n": 11
+  },
+  "Naafiri": {
+   "lane": 6.8,
+   "scaling": 4.3,
+   "side": 4,
+   "fight": 3.2,
+   "pick": 7.2,
+   "siege": 1.7,
+   "obj": 4.5,
+   "n": 207
+  },
+  "Nami": {
+   "lane": 3.8,
+   "scaling": 7,
+   "side": 0.5,
+   "fight": 4.7,
+   "pick": 3,
+   "siege": 4,
+   "obj": 4,
+   "n": 92
+  },
+  "Nasus": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.2,
+   "pick": 2.6,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 4
+  },
+  "Nautilus": {
+   "lane": 5,
+   "scaling": 6.5,
+   "side": 0,
+   "fight": 7.2,
+   "pick": 6.6,
+   "siege": 0,
+   "obj": 5.5,
+   "n": 375
+  },
+  "Neeko": {
+   "lane": 4.7,
+   "scaling": 6.1,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.1,
+   "obj": 4,
+   "n": 285
+  },
+  "Nidalee": {
+   "lane": 6.7,
+   "scaling": 4,
+   "side": 0.3,
+   "fight": 0.7,
+   "pick": 4.9,
+   "siege": 7.8,
+   "obj": 7.2,
+   "n": 81
+  },
+  "Nilah": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 3
+  },
+  "Nocturne": {
+   "lane": 4.9,
+   "scaling": 7,
+   "side": 2,
+   "fight": 4.8,
+   "pick": 6.4,
+   "siege": 0,
+   "obj": 6.5,
+   "n": 221
+  },
+  "Nunu": {
+   "lane": 5,
+   "scaling": 6.5,
+   "side": 2,
+   "fight": 4.6,
+   "pick": 3,
+   "siege": 4.4,
+   "obj": 5.5,
+   "n": 1
+  },
+  "Olaf": {
+   "lane": 5.6,
+   "scaling": 7,
+   "side": 6.7,
+   "fight": 4.5,
+   "pick": 3,
+   "siege": 1.8,
+   "obj": 5.7,
+   "n": 103
+  },
+  "Orianna": {
+   "lane": 4.5,
+   "scaling": 7,
+   "side": 0,
+   "fight": 5.9,
+   "pick": 3.9,
+   "siege": 4.6,
+   "obj": 6,
+   "n": 313
+  },
+  "Ornn": {
+   "lane": 2,
+   "scaling": 8.8,
+   "side": 3,
+   "fight": 5.9,
+   "pick": 1.8,
+   "siege": 0.7,
+   "obj": 6.5,
+   "n": 110
+  },
+  "Pantheon": {
+   "lane": 8,
+   "scaling": 4.7,
+   "side": 5,
+   "fight": 3.7,
+   "pick": 5.8,
+   "siege": 1.6,
+   "obj": 5.4,
+   "n": 350
+  },
+  "Poppy": {
+   "lane": 7.7,
+   "scaling": 3.5,
+   "side": 2.1,
+   "fight": 6.7,
+   "pick": 4.2,
+   "siege": 0,
+   "obj": 6,
+   "n": 223
+  },
+  "Pyke": {
+   "lane": 6.6,
+   "scaling": 4.1,
+   "side": 1.5,
+   "fight": 3.6,
+   "pick": 5.8,
+   "siege": 1.3,
+   "obj": 4,
+   "n": 40
+  },
+  "Qiyana": {
+   "lane": 5.5,
+   "scaling": 5.2,
+   "side": 3,
+   "fight": 1.9,
+   "pick": 5.4,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 85
+  },
+  "Quinn": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 6.2,
+   "siege": 2.7,
+   "obj": 5,
+   "n": 1
+  },
+  "Rakan": {
+   "lane": 6.7,
+   "scaling": 4.8,
+   "side": 0,
+   "fight": 8.7,
+   "pick": 4.6,
+   "siege": 0.3,
+   "obj": 4,
+   "n": 342
+  },
+  "Rammus": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 2,
+   "fight": 5.1,
+   "pick": 2.6,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 2
+  },
+  "RekSai": {
+   "lane": 5.6,
+   "scaling": 7.1,
+   "side": 6.9,
+   "fight": 4.1,
+   "pick": 3,
+   "siege": 1.8,
+   "obj": 5.5,
+   "n": 37
+  },
+  "Rell": {
+   "lane": 5.7,
+   "scaling": 5.8,
+   "side": 0,
+   "fight": 8.5,
+   "pick": 5.1,
+   "siege": 0,
+   "obj": 4.5,
+   "n": 329
+  },
+  "Renata": {
+   "lane": 3.6,
+   "scaling": 7.2,
+   "side": 0,
+   "fight": 6.6,
+   "pick": 2.7,
+   "siege": 2.2,
+   "obj": 4,
+   "n": 172
+  },
+  "Renekton": {
+   "lane": 7.7,
+   "scaling": 4.2,
+   "side": 6,
+   "fight": 2.7,
+   "pick": 3.5,
+   "siege": 1.7,
+   "obj": 3.5,
+   "n": 269
+  },
+  "Rengar": {
+   "lane": 6.2,
+   "scaling": 5.8,
+   "side": 6,
+   "fight": 3.3,
+   "pick": 5.4,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 2
+  },
+  "Riven": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Rumble": {
+   "lane": 6.6,
+   "scaling": 6,
+   "side": 5,
+   "fight": 3,
+   "pick": 3.8,
+   "siege": 4.6,
+   "obj": 7,
+   "n": 504
+  },
+  "Ryze": {
+   "lane": 3.4,
+   "scaling": 8.1,
+   "side": 3,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 3.7,
+   "obj": 6,
+   "n": 414
+  },
+  "Samira": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 6.2,
+   "siege": 2.7,
+   "obj": 5,
+   "n": 0
+  },
+  "Sejuani": {
+   "lane": 6.8,
+   "scaling": 3.9,
+   "side": 0,
+   "fight": 7.7,
+   "pick": 3.7,
+   "siege": 0.6,
+   "obj": 8,
+   "n": 155
+  },
+  "Senna": {
+   "lane": 3.1,
+   "scaling": 8.4,
+   "side": 0.5,
+   "fight": 4.7,
+   "pick": 3,
+   "siege": 2.9,
+   "obj": 5,
+   "n": 81
+  },
+  "Seraphine": {
+   "lane": 4.7,
+   "scaling": 6,
+   "side": 0.5,
+   "fight": 4.7,
+   "pick": 3,
+   "siege": 4,
+   "obj": 4,
+   "n": 167
+  },
+  "Sett": {
+   "lane": 6.6,
+   "scaling": 6,
+   "side": 5.7,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 11
+  },
+  "Shaco": {
+   "lane": 5.8,
+   "scaling": 5,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 0
+  },
+  "Shen": {
+   "lane": 5.6,
+   "scaling": 5.1,
+   "side": 2.4,
+   "fight": 5.5,
+   "pick": 2.6,
+   "siege": 1.3,
+   "obj": 5.5,
+   "n": 95
+  },
+  "Shyvana": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 5
+  },
+  "Singed": {
+   "lane": 5,
+   "scaling": 6.5,
+   "side": 2,
+   "fight": 5.1,
+   "pick": 3,
+   "siege": 4.4,
+   "obj": 5.5,
+   "n": 0
+  },
+  "Sion": {
+   "lane": 6.4,
+   "scaling": 5.5,
+   "side": 7,
+   "fight": 4.2,
+   "pick": 2.6,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 314
+  },
+  "Sivir": {
+   "lane": 4,
+   "scaling": 6.7,
+   "side": 1,
+   "fight": 1.8,
+   "pick": 1.6,
+   "siege": 3.9,
+   "obj": 5,
+   "n": 208
+  },
+  "Skarner": {
+   "lane": 6.5,
+   "scaling": 4.6,
+   "side": 1,
+   "fight": 6.8,
+   "pick": 4.2,
+   "siege": 0.7,
+   "obj": 8,
+   "n": 197
+  },
+  "Smolder": {
+   "lane": 2.1,
+   "scaling": 9.4,
+   "side": 1.1,
+   "fight": 0.7,
+   "pick": 2.4,
+   "siege": 4,
+   "obj": 6,
+   "n": 30
+  },
+  "Sona": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 1
+  },
+  "Soraka": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 6
+  },
+  "Swain": {
+   "lane": 4.7,
+   "scaling": 6,
+   "side": 0.9,
+   "fight": 4,
+   "pick": 3.4,
+   "siege": 4.7,
+   "obj": 4,
+   "n": 10
+  },
+  "Sylas": {
+   "lane": 4.5,
+   "scaling": 7,
+   "side": 3.1,
+   "fight": 2,
+   "pick": 6.2,
+   "siege": 4.5,
+   "obj": 4.1,
+   "n": 155
+  },
+  "Syndra": {
+   "lane": 3.7,
+   "scaling": 7.8,
+   "side": 0,
+   "fight": 1.5,
+   "pick": 6.1,
+   "siege": 6.4,
+   "obj": 4,
+   "n": 120
+  },
+  "TahmKench": {
+   "lane": 4.1,
+   "scaling": 6.6,
+   "side": 0.5,
+   "fight": 6.8,
+   "pick": 2.6,
+   "siege": 1.2,
+   "obj": 5.5,
+   "n": 23
+  },
+  "Taliyah": {
+   "lane": 5.6,
+   "scaling": 5.9,
+   "side": 0,
+   "fight": 3.7,
+   "pick": 4.4,
+   "siege": 4.6,
+   "obj": 7,
+   "n": 362
+  },
+  "Talon": {
+   "lane": 5.8,
+   "scaling": 5,
+   "side": 3,
+   "fight": 2,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 1
+  },
+  "Taric": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 5.8,
+   "pick": 2.6,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 7
+  },
+  "Teemo": {
+   "lane": 5,
+   "scaling": 6.5,
+   "side": 2,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 5,
+   "n": 0
+  },
+  "Thresh": {
+   "lane": 5.1,
+   "scaling": 6.4,
+   "side": 0,
+   "fight": 6.8,
+   "pick": 5.7,
+   "siege": 0.3,
+   "obj": 4.5,
+   "n": 30
+  },
+  "Tristana": {
+   "lane": 4.1,
+   "scaling": 8.1,
+   "side": 2.3,
+   "fight": 0.7,
+   "pick": 3.8,
+   "siege": 3.7,
+   "obj": 5,
+   "n": 62
+  },
+  "Trundle": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.9,
+   "pick": 2.6,
+   "siege": 1.5,
+   "obj": 7,
+   "n": 207
+  },
+  "Tryndamere": {
+   "lane": 6.9,
+   "scaling": 5.8,
+   "side": 5,
+   "fight": 3.3,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 3
+  },
+  "TwistedFate": {
+   "lane": 5.7,
+   "scaling": 5.8,
+   "side": 2.2,
+   "fight": 1.8,
+   "pick": 3.4,
+   "siege": 4.5,
+   "obj": 5,
+   "n": 85
+  },
+  "Twitch": {
+   "lane": 5.8,
+   "scaling": 5.8,
+   "side": 3,
+   "fight": 2,
+   "pick": 6.2,
+   "siege": 2.7,
+   "obj": 5,
+   "n": 2
+  },
+  "Udyr": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.8,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 6
+  },
+  "Urgot": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 2
+  },
+  "Varus": {
+   "lane": 5.3,
+   "scaling": 7,
+   "side": 0.1,
+   "fight": 1.1,
+   "pick": 3.9,
+   "siege": 9,
+   "obj": 5,
+   "n": 308
+  },
+  "Vayne": {
+   "lane": 7.1,
+   "scaling": 4.4,
+   "side": 4.8,
+   "fight": 1.2,
+   "pick": 6.2,
+   "siege": 2.9,
+   "obj": 5,
+   "n": 48
+  },
+  "Veigar": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 2,
+   "fight": 2,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 3
+  },
+  "Velkoz": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 3
+  },
+  "Vex": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 2,
+   "fight": 2,
+   "pick": 3,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 6
+  },
+  "Vi": {
+   "lane": 8.2,
+   "scaling": 3.7,
+   "side": 1,
+   "fight": 4.6,
+   "pick": 7.4,
+   "siege": 0,
+   "obj": 5.5,
+   "n": 413
+  },
+  "Viego": {
+   "lane": 3.3,
+   "scaling": 8.6,
+   "side": 3,
+   "fight": 3.5,
+   "pick": 5.4,
+   "siege": 0.7,
+   "obj": 6.4,
+   "n": 72
+  },
+  "Viktor": {
+   "lane": 4.2,
+   "scaling": 7.3,
+   "side": 2,
+   "fight": 2,
+   "pick": 4.3,
+   "siege": 7.4,
+   "obj": 5,
+   "n": 249
+  },
+  "Vladimir": {
+   "lane": 6.2,
+   "scaling": 5.7,
+   "side": 6.4,
+   "fight": 2.9,
+   "pick": 3.4,
+   "siege": 4.7,
+   "obj": 4,
+   "n": 13
+  },
+  "Volibear": {
+   "lane": 4.5,
+   "scaling": 8.1,
+   "side": 6.4,
+   "fight": 5.7,
+   "pick": 2.6,
+   "siege": 1.8,
+   "obj": 6,
+   "n": 10
+  },
+  "Warwick": {
+   "lane": 6.2,
+   "scaling": 6.5,
+   "side": 5,
+   "fight": 5.2,
+   "pick": 3,
+   "siege": 1.7,
+   "obj": 5.5,
+   "n": 2
+  },
+  "Xayah": {
+   "lane": 6.3,
+   "scaling": 5.2,
+   "side": 2,
+   "fight": 2.1,
+   "pick": 3.4,
+   "siege": 3,
+   "obj": 5,
+   "n": 209
+  },
+  "Xerath": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 5
+  },
+  "XinZhao": {
+   "lane": 6.5,
+   "scaling": 6.1,
+   "side": 5,
+   "fight": 5.5,
+   "pick": 3,
+   "siege": 1.6,
+   "obj": 7,
+   "n": 558
+  },
+  "Yasuo": {
+   "lane": 7.2,
+   "scaling": 5.5,
+   "side": 5.7,
+   "fight": 2.2,
+   "pick": 5.8,
+   "siege": 1.7,
+   "obj": 4,
+   "n": 14
+  },
+  "Yone": {
+   "lane": 5.8,
+   "scaling": 6.9,
+   "side": 5,
+   "fight": 2.8,
+   "pick": 5.8,
+   "siege": 1.8,
+   "obj": 4,
+   "n": 165
+  },
+  "Yorick": {
+   "lane": 5.4,
+   "scaling": 7.3,
+   "side": 7,
+   "fight": 3.6,
+   "pick": 2.6,
+   "siege": 1.8,
+   "obj": 5.5,
+   "n": 161
+  },
+  "Yunara": {
+   "lane": 4.6,
+   "scaling": 6.9,
+   "side": 2,
+   "fight": 2.1,
+   "pick": 3.4,
+   "siege": 3,
+   "obj": 5,
+   "n": 274
+  },
+  "Yuumi": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 4.8,
+   "pick": 3.4,
+   "siege": 4,
+   "obj": 4,
+   "n": 29
+  },
+  "Zaahen": {
+   "lane": 6.9,
+   "scaling": 5,
+   "side": 6.6,
+   "fight": 2.4,
+   "pick": 3,
+   "siege": 1.8,
+   "obj": 4.3,
+   "n": 76
+  },
+  "Zac": {
+   "lane": 5.4,
+   "scaling": 5.8,
+   "side": 1,
+   "fight": 6.9,
+   "pick": 4.7,
+   "siege": 0,
+   "obj": 5.5,
+   "n": 3
+  },
+  "Zed": {
+   "lane": 6.6,
+   "scaling": 4.1,
+   "side": 3,
+   "fight": 2.5,
+   "pick": 5.8,
+   "siege": 1.8,
+   "obj": 5.4,
+   "n": 27
+  },
+  "Zeri": {
+   "lane": 4.5,
+   "scaling": 7,
+   "side": 3,
+   "fight": 1,
+   "pick": 2,
+   "siege": 4.7,
+   "obj": 5,
+   "n": 92
+  },
+  "Ziggs": {
+   "lane": 6.4,
+   "scaling": 4.4,
+   "side": 2,
+   "fight": 2.1,
+   "pick": 3.4,
+   "siege": 4.9,
+   "obj": 4,
+   "n": 131
+  },
+  "Zilean": {
+   "lane": 5,
+   "scaling": 5.8,
+   "side": 0.5,
+   "fight": 3.7,
+   "pick": 3.4,
+   "siege": 4.4,
+   "obj": 4,
+   "n": 4
+  },
+  "Zoe": {
+   "lane": 4.8,
+   "scaling": 5.9,
+   "side": 2,
+   "fight": 2.8,
+   "pick": 3.4,
+   "siege": 4.6,
+   "obj": 4,
+   "n": 23
+  },
+  "Zyra": {
+   "lane": 4.7,
+   "scaling": 6.1,
+   "side": 0,
+   "fight": 2.8,
+   "pick": 4.5,
+   "siege": 6.3,
+   "obj": 6.5,
+   "n": 36
+  }
+ }
+}

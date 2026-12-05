@@ -1,0 +1,71 @@
+.lu { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; overflow: hidden; color: #f0e6d2; font-family: var(--font-body, inherit); background: radial-gradient(ellipse at 50% 30%, #101a2c 0%, #050a14 70%); animation: luIn 0.5s ease both; }
+@keyframes luIn { from { opacity: 0 } to { opacity: 1 } }
+.lu-top { position: relative; display: grid; grid-template-columns: 1fr 140px 1fr; align-items: center; height: 76px; }
+.lu-team { display: flex; align-items: center; gap: 14px; height: 100%; padding: 0 28px; background: linear-gradient(90deg, color-mix(in srgb, var(--tc) 70%, #000) 0%, color-mix(in srgb, var(--tc) 28%, transparent) 100%); }
+.lu-team.red { flex-direction: row-reverse; background: linear-gradient(270deg, color-mix(in srgb, var(--tc) 70%, #000) 0%, color-mix(in srgb, var(--tc) 28%, transparent) 100%); }
+.lu-team b { font-size: 34px; font-weight: 900; letter-spacing: 0.04em; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); }
+.lu-wins { margin-left: auto; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.85); font-weight: 800; }
+.lu-team.red .lu-wins { margin-left: 0; margin-right: auto; }
+.lu-clock { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; background: rgba(5, 10, 20, 0.9); }
+.lu-clock b { font-size: 26px; font-weight: 800; letter-spacing: 0.05em; }
+.lu-clock small { font-size: 10px; letter-spacing: 0.18em; color: #a09b8c; }
+
+.lu-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(280px, 26vw) minmax(0, 1fr) minmax(280px, 26vw); gap: 0; }
+.lu-col { display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 12px 0; }
+.lu-strip { position: relative; display: flex; align-items: center; flex: 1; max-height: 112px; min-height: 64px; overflow: hidden; background: #0b1424; opacity: 0; animation: luStrip 0.7s cubic-bezier(0.16, 0.84, 0.3, 1) both; }
+.lu-strip.blue { animation-name: luStripL; }
+.lu-strip.red { animation-name: luStripR; flex-direction: row-reverse; }
+@keyframes luStripL { from { opacity: 0; transform: translateX(-60px) } to { opacity: 1; transform: none } }
+@keyframes luStripR { from { opacity: 0; transform: translateX(60px) } to { opacity: 1; transform: none } }
+.lu-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 24%; }
+.lu-strip.blue .lu-art { -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 55%); mask-image: linear-gradient(90deg, transparent 0%, #000 55%); }
+.lu-strip.red .lu-art { -webkit-mask-image: linear-gradient(270deg, transparent 0%, #000 55%); mask-image: linear-gradient(270deg, transparent 0%, #000 55%); }
+.lu-spells { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 4px; padding: 0 12px; }
+.lu-spells img { width: 28px; height: 28px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(200, 170, 110, 0.7); }
+.lu-text { position: relative; z-index: 2; margin-left: auto; padding: 0 18px; display: flex; flex-direction: column; align-items: flex-end; text-align: right; text-shadow: 0 2px 8px #000; min-width: 0; }
+.lu-strip.red .lu-text { margin-left: 0; margin-right: auto; align-items: flex-start; text-align: left; }
+.lu-champ { font-size: 12px; color: #d7cfbd; }
+.lu-player { font-size: clamp(20px, 2.4vw, 32px); font-weight: 900; letter-spacing: 0.03em; line-height: 1.05; }
+.lu-quirk { margin-top: 2px; padding: 1px 8px; font-size: 10px; border-radius: 999px; color: #f5d0fe; background: rgba(162, 28, 175, 0.5); max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.lu-mid { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 6px 18px; min-width: 0; }
+.lu-mid h1 { font-size: clamp(30px, 4.4vw, 58px); font-weight: 900; font-style: italic; letter-spacing: 0.08em; text-shadow: 0 4px 24px rgba(0, 0, 0, 0.7); animation: luIn 0.8s 0.2s both; }
+.lu-stage { position: relative; width: 100%; max-width: 760px; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 50px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(200, 170, 110, 0.35); }
+.lu-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.06); transition: opacity 0.9s ease, transform 3.4s ease-out; }
+.lu-stage img.on { opacity: 1; transform: scale(1); }
+.lu-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(1, 10, 19, 0.85)); pointer-events: none; }
+.lu-cap { position: absolute; z-index: 2; left: 18px; bottom: 12px; display: flex; flex-direction: column; text-shadow: 0 2px 8px #000; animation: luIn 0.7s both; }
+.lu-cap small { font-size: 12px; color: #d7cfbd; }
+.lu-cap b { font-size: 26px; font-weight: 900; }
+.lu-cap.red b { color: #ffb3bd; } .lu-cap.blue b { color: #b6ecf5; }
+.lu-talk { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; font-size: 13px; color: #a09b8c; }
+.lu-talk button { padding: 5px 16px; border-radius: 999px; border: 1px solid rgba(200, 170, 110, 0.45); background: rgba(255, 255, 255, 0.05); color: #f0e6d2; cursor: pointer; transition: background 0.15s, transform 0.15s; }
+.lu-talk button:hover:not(:disabled) { background: rgba(200, 170, 110, 0.2); transform: translateY(-1px); }
+.lu-talk button:disabled { opacity: 0.5; cursor: default; }
+.lu-talk button.on { background: rgba(10, 200, 185, 0.25); border-color: #0ac8b9; opacity: 1; }
+.lu-talk em { flex-basis: 100%; text-align: center; font-style: normal; color: #0ac8b9; }
+.lu-go { padding: 12px 44px; border-radius: 999px; font-size: 16px; font-weight: 800; letter-spacing: 0.1em; color: #1a1408; border: 0; cursor: pointer; background: linear-gradient(180deg, #f0e0b0, #c8aa6e); box-shadow: 0 6px 24px rgba(200, 170, 110, 0.35); transition: transform 0.15s, box-shadow 0.15s; }
+.lu-go:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(200, 170, 110, 0.55); }
+
+.lu-foot { display: flex; justify-content: space-between; align-items: center; padding: 10px 28px 18px; }
+.lu-bans { display: flex; gap: 6px; }
+.lu-bans span { width: 38px; height: 38px; border-radius: 6px; overflow: hidden; background: #0b1424; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.lu-bans img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.9) brightness(0.8); }
+@media (max-width: 1000px) { .lu-body { grid-template-columns: 1fr; overflow-y: auto; } .lu-mid { order: -1; } .lu-top { grid-template-columns: 1fr 90px 1fr; } .lu-team b { font-size: 22px; } }
+
+/* play styles */
+.lu-style { display: flex; flex-direction: column; gap: 3px; margin-top: 3px; }
+.lu-ident { display: flex; flex-wrap: wrap; gap: 6px; font-size: 10px; color: #a09b8c; }
+.lu-ident span:last-child { color: #0ac8b9; }
+.lu-chips { display: flex; flex-wrap: wrap; gap: 3px; }
+.lu-chips button, .lu-plan button { font-size: 10px; padding: 2px 6px; border: 1px solid #785a28; background: rgba(1, 10, 19, 0.75); color: #cdbe91; cursor: pointer; }
+.lu-chips button.on, .lu-plan button.on { background: #c8aa6e; color: #010a13; border-color: #f0e6d2; font-weight: 700; }
+.lu-chips button:hover, .lu-plan button:hover { border-color: #f0e6d2; }
+.lu-plan { display: flex; flex-direction: column; gap: 4px; align-items: center; margin: 8px 0; font-size: 12px; color: #f0e6d2; }
+.lu-plan > div { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.lu-plan small { color: #a09b8c; }
+/* pre-match word as a conversation scene: an overlay above the line-up, so it never changes the layout (the start button stays where it is) */
+.lu-scene-back { position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(1, 6, 14, 0.72); animation: luIn 0.25s both; }
+.lu-scene { position: relative; width: min(100%, 980px); max-height: calc(100vh - 32px); overflow-y: auto; }
+.lu-scene-close { position: absolute; top: 8px; right: 10px; z-index: 2; padding: 3px 12px; font-size: 12px; color: #f0e6d2; background: rgba(1, 10, 19, 0.85); border: 1px solid rgba(200, 170, 110, 0.6); cursor: pointer; }
+.lu-scene-close:hover { background: rgba(200, 170, 110, 0.25); }

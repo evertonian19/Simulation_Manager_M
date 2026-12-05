@@ -1,0 +1,173 @@
+/* LoL client champion-select look. Palette: hextech gold + deep navy. */
+.lol {
+  --gold: #c8aa6e; --gold-hi: #f0e6d2; --gold-dim: #785a28; --navy: #010a13; --navy-2: #091428; --teal: #0ac8b9;
+  --blue: #0397ab; --red: #be1e37;
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(10, 200, 185, 0.14), transparent 55%),
+    radial-gradient(ellipse at 50% 120%, rgba(200, 170, 110, 0.10), transparent 50%),
+    linear-gradient(180deg, #050d1a, var(--navy));
+  color: var(--gold-hi);
+  min-height: 100vh;
+  font-family: var(--font-body);
+}
+.lol-frame { border: 1px solid var(--gold-dim); background: linear-gradient(180deg, rgba(9, 20, 40, 0.92), rgba(1, 10, 19, 0.96)); box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.12), 0 0 24px rgba(0, 0, 0, 0.6); }
+.lol-title { font-family: var(--font-title); font-weight: 800; letter-spacing: 0.1em; color: var(--gold); text-transform: uppercase; }
+
+/* ---- top bar ---- */
+.ban-slot { position: relative; width: 38px; height: 38px; border: 1px solid var(--gold-dim); background: #0a0f18; overflow: hidden; }
+.ban-slot img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) brightness(0.65); }
+.ban-slot.filled::after { content: ''; position: absolute; left: -10%; top: 50%; width: 120%; height: 2px; background: var(--red); transform: rotate(-45deg); box-shadow: 0 0 6px var(--red); }
+.ban-slot.skipped::after { content: ''; position: absolute; left: -10%; top: 50%; width: 120%; height: 1px; background: #5b5a56; transform: rotate(-45deg); }
+.ban-slot.just { animation: banLand 0.4s 2.0s both; }
+.ban-slot.active { border-color: var(--red); animation: activePulseRed 1.2s ease-in-out infinite; }
+
+.timer { position: relative; width: 74px; height: 74px; display: grid; place-items: center; }
+.timer svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.timer .num { font-size: 1.7rem; font-weight: 700; color: var(--gold-hi); text-shadow: 0 0 10px rgba(200, 170, 110, 0.6); }
+.timer.low .num { color: #ff5c5c; animation: tickPulse 0.5s ease-in-out infinite; }
+
+/* ---- pick cards ---- */
+.pick-card { position: relative; display: flex; align-items: center; gap: 10px; height: 112px; padding: 0 10px; border: 1px solid var(--gold-dim); background: #0a0f18; overflow: hidden; }
+.pick-card.right { flex-direction: row-reverse; }
+.pick-card .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; z-index: 0; }
+.pick-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(1, 10, 19, 0.92), rgba(1, 10, 19, 0.35) 62%, rgba(1, 10, 19, 0.05)); z-index: 1; }
+.pick-card.right::before { background: linear-gradient(270deg, rgba(1, 10, 19, 0.92), rgba(1, 10, 19, 0.35) 62%, rgba(1, 10, 19, 0.05)); }
+.pick-card .portrait { position: relative; z-index: 2; flex: none; width: 60px; height: 60px; border-radius: 50%; overflow: hidden; border: 2px solid var(--gold); background: #0a0f18; box-shadow: 0 0 0 2px #010a13, 0 0 14px rgba(0, 0, 0, 0.8); display: grid; place-items: center; font-size: 11px; color: #a09b8c; }
+.pick-card .portrait img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); }
+.pick-card.blue .portrait { border-color: var(--blue); }
+.pick-card.red .portrait { border-color: var(--red); }
+.pick-card.empty .portrait { border-color: var(--gold-dim); border-style: dashed; }
+.pick-card .meta { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 0; flex: 1; text-shadow: 0 1px 4px #000; }
+.pick-card.right .meta { align-items: flex-end; text-align: right; }
+.pick-card .pname { font-size: 15px; font-weight: 800; color: #f0e6d2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.pick-card .pname em { font-style: normal; color: var(--gold); margin-right: 2px; }
+.pick-card .swap-btn { position: absolute; z-index: 4; top: 4px; width: 24px; height: 24px; display: grid; place-items: center; font-size: 14px; line-height: 1; color: var(--gold-hi); border: 1px solid var(--gold-dim); background: rgba(1, 10, 19, 0.8); cursor: pointer; transition: border-color 0.15s, box-shadow 0.15s; }
+.pick-card:not(.right) .swap-btn { right: 4px; }
+.pick-card.right .swap-btn { left: 4px; }
+.pick-card .swap-btn:hover { border-color: var(--gold); box-shadow: 0 0 10px rgba(200, 170, 110, 0.6); }
+.pick-card.swap-from { border-color: var(--teal); box-shadow: 0 0 16px rgba(10, 200, 185, 0.65); }
+.pick-card.swap-from .swap-btn { border-color: var(--teal); color: var(--teal); }
+.pick-card.swapped { animation: swapFlip 0.6s ease; }
+@keyframes swapFlip { 0% { transform: rotateX(90deg); filter: brightness(2.2) } 100% { transform: none; filter: none } }
+.pick-card.empty { background-image: none; }
+.pick-card.preview { filter: saturate(0.5) brightness(0.8); }
+.pick-card.active { border-color: var(--gold); animation: activePulse 1.3s ease-in-out infinite; }
+.pick-card.blue { border-left: 3px solid var(--blue); }
+.pick-card.red { border-right: 3px solid var(--red); }
+.pick-card.right { }
+.pick-card.just { animation: cardReveal 0.75s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.pick-card.just::after { content: ''; position: absolute; inset: -20%; z-index: 3; background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, 0.75) 50%, transparent 62%); transform: translateX(-120%); animation: shine 0.95s ease-out 0.1s forwards; pointer-events: none; }
+.ring { position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; margin: -10px; border-radius: 999px; border: 2px solid var(--gold-hi); z-index: 4; pointer-events: none; animation: ringOut 0.9s ease-out forwards; box-shadow: 0 0 18px var(--gold); }
+.ring.ban { border-color: var(--red); box-shadow: 0 0 18px var(--red); }
+
+/* ---- champion grid ---- */
+.champ-tile { position: relative; border: 1px solid #2a2418; background: #070d17; padding: 2px; transition: transform 0.12s, border-color 0.12s, box-shadow 0.12s; }
+.champ-tile:hover:not(:disabled) { border-color: var(--gold); transform: translateY(-2px); box-shadow: 0 0 10px rgba(200, 170, 110, 0.45); }
+.champ-tile.sel { border-color: var(--gold-hi); box-shadow: 0 0 14px rgba(240, 230, 210, 0.7); }
+.champ-tile:disabled img { filter: grayscale(1) brightness(0.5); }
+.champ-tile .lock { position: absolute; left: 3px; top: 3px; font-size: 11px; text-shadow: 0 0 4px #000; }
+
+/* Hextech button: angled gold frame, dark inset, light sweep on hover. */
+.lol-btn {
+  --poly: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%);
+  --poly-in: polygon(13px 0, calc(100% - 13px) 0, 100% 50%, calc(100% - 13px) 100%, 13px 100%, 0 50%);
+  position: relative; isolation: isolate; overflow: hidden; min-width: 230px; padding: 13px 44px; border: 0; cursor: pointer;
+  background: linear-gradient(180deg, #f0e6d2 0%, #c8aa6e 22%, #785a28 100%); clip-path: var(--poly);
+  color: var(--gold-hi); font-weight: 800; font-size: 15px; letter-spacing: 0.12em; text-shadow: 0 1px 2px #000;
+  transition: filter 0.15s, transform 0.08s;
+}
+.lol-btn::before { content: ''; position: absolute; inset: 2px; z-index: -1; clip-path: var(--poly-in); background: linear-gradient(180deg, #1e2328 0%, #0a0e13 100%); box-shadow: inset 0 0 14px rgba(200, 170, 110, 0.25); }
+.lol-btn::after { content: ''; position: absolute; top: 0; left: -70%; width: 40%; height: 100%; z-index: -1; background: linear-gradient(105deg, transparent, rgba(255, 245, 210, 0.45), transparent); transform: skewX(-20deg); transition: left 0.55s ease; }
+.lol-btn:hover:not(:disabled)::after { left: 130%; }
+.lol-btn:hover:not(:disabled) { filter: brightness(1.2); }
+.lol-btn:active:not(:disabled) { transform: translateY(1px) scale(0.985); filter: brightness(0.95); }
+.lol-btn.ready { animation: readyPulse 1.3s ease-in-out infinite; }
+.lol-btn.ban { background: linear-gradient(180deg, #ffd9d9 0%, #c1444a 22%, #6e1620 100%); color: #ffe3e3; }
+.lol-btn.ban::before { background: linear-gradient(180deg, #2c1015 0%, #12060a 100%); box-shadow: inset 0 0 14px rgba(190, 30, 55, 0.35); }
+.lol-btn.ban::after { background: linear-gradient(105deg, transparent, rgba(255, 150, 150, 0.5), transparent); }
+.lol-btn:disabled { background: linear-gradient(180deg, #5b5a56, #3c3c41); color: #7b7a74; cursor: default; text-shadow: none; animation: none; }
+.lol-btn:disabled::before { background: #0a0e13; box-shadow: none; }
+.lol-btn .dots { display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; background: var(--gold); animation: dotPulse 1s ease-in-out infinite; vertical-align: middle; }
+@keyframes readyPulse { 0%, 100% { filter: brightness(1) } 50% { filter: brightness(1.4) } }
+@keyframes dotPulse { 0%, 100% { opacity: 0.25; transform: scale(0.7) } 50% { opacity: 1; transform: scale(1) } }
+
+/* ---- full-screen effects ---- */
+.fx-flash { position: fixed; inset: 0; z-index: 60; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(circle at 50% 45%, rgba(255, 245, 210, 0.95), rgba(200, 170, 110, 0.45) 35%, transparent 70%); animation: lockFlash 0.7s ease-out forwards; }
+.fx-flash.ban { background: radial-gradient(circle at 50% 45%, rgba(255, 120, 120, 0.8), rgba(190, 30, 55, 0.4) 35%, transparent 70%); animation-duration: 0.55s; }
+.toast { position: fixed; left: 50%; top: 96px; z-index: 70; transform: translateX(-50%); padding: 8px 20px; border: 1px solid var(--gold-dim); background: rgba(1, 10, 19, 0.92); color: var(--gold-hi); animation: toast 2s ease-out forwards; }
+
+@keyframes lockFlash { 0% { opacity: 0 } 12% { opacity: 1 } 100% { opacity: 0 } }
+@keyframes ringOut { 0% { width: 20px; height: 20px; margin: -10px; opacity: 1 } 100% { width: 320px; height: 320px; margin: -160px; opacity: 0 } }
+@keyframes cardReveal { 0% { filter: blur(10px) brightness(3); transform: scale(1.18) translateY(-6px) } 55% { filter: blur(0) brightness(1.7) } 100% { filter: blur(0) brightness(1); transform: scale(1) } }
+@keyframes shine { to { transform: translateX(120%) } }
+@keyframes banDrop { 0% { transform: scale(2.2); filter: brightness(2.5) } 60% { transform: scale(0.92) } 100% { transform: scale(1); filter: none } }
+@keyframes activePulse { 0%, 100% { box-shadow: 0 0 6px rgba(200, 170, 110, 0.5) } 50% { box-shadow: 0 0 20px rgba(240, 230, 210, 0.95) } }
+@keyframes activePulseRed { 0%, 100% { box-shadow: 0 0 4px rgba(190, 30, 55, 0.5) } 50% { box-shadow: 0 0 14px rgba(255, 90, 90, 0.95) } }
+@keyframes tickPulse { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.18) } }
+@keyframes toast { 0% { opacity: 0; transform: translate(-50%, -8px) } 12% { opacity: 1; transform: translate(-50%, 0) } 80% { opacity: 1 } 100% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .fx-flash, .ring, .ban-reveal, .ban-reveal * { animation-duration: 0.01s !important; animation-delay: 0s !important } }
+
+/* ---- team select (champion-select style) ---- */
+.team-card { position: relative; width: 100px; height: 150px; flex: 0 0 auto; border: 1px solid var(--gold-dim); background: linear-gradient(180deg, var(--tc) 0%, #060b14 85%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; transition: transform 0.18s, box-shadow 0.18s, filter 0.18s; filter: brightness(0.62) saturate(0.8); overflow: hidden; }
+.team-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.18) 50%, transparent 60%); transform: translateX(-120%); transition: transform 0.6s; }
+.team-card:hover { filter: brightness(0.95) saturate(1); transform: translateY(-4px); }
+.team-card:hover::after { transform: translateX(120%); }
+.team-card.sel { filter: none; transform: translateY(-10px) scale(1.07); border-color: var(--gold-hi); box-shadow: 0 0 22px var(--tc), 0 0 0 1px var(--gold); z-index: 2; }
+.stage { position: relative; overflow: hidden; border: 1px solid var(--gold-dim); background: radial-gradient(ellipse at 20% 30%, var(--tc), transparent 60%), linear-gradient(180deg, rgba(9, 20, 40, 0.9), rgba(1, 10, 19, 0.96)); }
+.stage .watermark { position: absolute; right: -40px; top: -30px; opacity: 0.12; pointer-events: none; }
+.player-card { position: relative; border: 1px solid var(--gold-dim); background: linear-gradient(180deg, rgba(30, 35, 40, 0.9), rgba(1, 10, 19, 0.95)); transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s; text-align: center; }
+.player-card:hover { transform: translateY(-3px); border-color: var(--gold); box-shadow: 0 0 14px rgba(200, 170, 110, 0.4); }
+.player-card.sel { border-color: var(--gold-hi); box-shadow: 0 0 16px rgba(240, 230, 210, 0.5); }
+@keyframes stageIn { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+.stage-in { animation: stageIn 0.35s ease-out; }
+
+/* ---- ban reveal: big greyscale art that stamps and flies into the ban slot (~1.6s) ---- */
+.ban-reveal { position: fixed; inset: 0; z-index: 62; pointer-events: none; --red: #ff4655; }
+.ban-reveal.pending, .ban-reveal.pending * { animation-play-state: paused !important; }
+.ban-reveal .br-stage { position: absolute; inset: 0; overflow: hidden; background: #02050b; opacity: 0; animation: brStage 2.3s ease-out forwards, brShake 0.55s 0.22s linear 1; }
+.ban-reveal .br-art { position: absolute; inset: -4%; animation: brZoom 2.3s ease-out forwards; }
+.ban-reveal .br-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; animation: brDrain 2.3s ease-out forwards; }
+.ban-reveal .br-tint { position: absolute; inset: 0; mix-blend-mode: multiply; background: radial-gradient(ellipse at 50% 45%, rgba(255, 70, 85, 0.55), rgba(90, 0, 14, 0.9) 85%); opacity: 0; animation: brTint 2.3s ease-out forwards; }
+.ban-reveal .br-vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 48%, transparent 38%, rgba(0, 0, 0, 0.78) 100%); }
+.ban-reveal .br-slash { position: absolute; left: -10%; top: 50%; width: 120%; height: 14%; margin-top: -7%; background: linear-gradient(90deg, transparent, rgba(255, 70, 85, 0.0) 6%, rgba(255, 70, 85, 0.85) 40%, rgba(255, 235, 235, 0.95) 50%, rgba(255, 70, 85, 0.85) 60%, transparent 94%); transform: rotate(-24deg) scaleX(0); transform-origin: 0 50%; filter: blur(1px) drop-shadow(0 0 22px var(--red)); opacity: 0; animation: brSlash 2.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.ban-reveal .br-sign { position: absolute; left: 50%; top: 47%; width: min(46vh, 42vw); margin: calc(min(46vh, 42vw) / -2) 0 0 calc(min(46vh, 42vw) / -2); fill: none; stroke: var(--red); stroke-width: 9; stroke-linecap: round; filter: drop-shadow(0 0 18px var(--red)); opacity: 0; animation: brSign 2.3s ease-out forwards; }
+.ban-reveal .br-sign circle { stroke-dasharray: 490; stroke-dashoffset: 490; animation: brDraw 2.3s ease-out forwards; }
+.ban-reveal .br-sign line { stroke-dasharray: 160; stroke-dashoffset: 160; animation: brDrawLine 2.3s ease-out forwards; }
+.ban-reveal .br-text { position: absolute; left: 0; right: 0; bottom: 11%; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; text-shadow: 0 3px 18px #000, 0 0 30px rgba(0, 0, 0, 0.8); opacity: 0; animation: brText 2.3s ease-out forwards; }
+.ban-reveal .br-text small { font-size: 14px; font-weight: 800; letter-spacing: 0.6em; color: #5fd3e6; }
+.ban-reveal.red .br-text small { color: #ff7a8c; }
+.ban-reveal .br-text b { font-size: clamp(34px, 6vh, 64px); font-weight: 900; letter-spacing: 0.1em; color: #f0e6d2; }
+.ban-reveal .br-text span { font-size: clamp(16px, 2.6vh, 26px); font-weight: 900; letter-spacing: 0.55em; color: var(--red); padding-left: 0.55em; }
+.ban-reveal .br-chip { position: absolute; left: 50%; top: 50%; width: 180px; height: 180px; margin: -90px 0 0 -90px; overflow: hidden; border: 2px solid var(--gold-dim); box-shadow: 0 0 30px rgba(190, 30, 55, 0.7); opacity: 0; animation: brChip 2.3s cubic-bezier(0.55, 0, 0.3, 1) forwards; }
+.ban-reveal .br-chip img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; filter: grayscale(1) brightness(0.7) contrast(1.15); }
+.ban-reveal .br-chip svg { position: absolute; inset: 14%; fill: none; stroke: var(--red); stroke-width: 7; filter: drop-shadow(0 0 8px var(--red)); }
+@keyframes brStage { 0% { opacity: 0 } 5% { opacity: 1 } 66% { opacity: 1 } 80%, 100% { opacity: 0 } }
+@keyframes brZoom { 0% { transform: scale(1.22) } 100% { transform: scale(1.04) } }
+@keyframes brDrain { 0% { filter: grayscale(0) brightness(2.4) saturate(1.5) } 9% { filter: grayscale(0) brightness(1.15) saturate(1.2) } 42% { filter: grayscale(0.75) brightness(0.8) contrast(1.15) } 100% { filter: grayscale(1) brightness(0.62) contrast(1.2) } }
+@keyframes brTint { 0%, 12% { opacity: 0 } 40% { opacity: 0.85 } 100% { opacity: 0.9 } }
+@keyframes brShake { 0% { transform: translate(0, 0) } 12% { transform: translate(-9px, 5px) } 25% { transform: translate(8px, -6px) } 40% { transform: translate(-6px, -4px) } 55% { transform: translate(5px, 4px) } 75% { transform: translate(-3px, 2px) } 100% { transform: translate(0, 0) } }
+@keyframes brSlash { 0%, 12% { opacity: 0; transform: rotate(-24deg) scaleX(0) } 22% { opacity: 1; transform: rotate(-24deg) scaleX(1) } 44% { opacity: 0.9; transform: rotate(-24deg) scaleX(1) } 62%, 100% { opacity: 0; transform: rotate(-24deg) scaleX(1.05) } }
+@keyframes brSign { 0%, 18% { opacity: 0; transform: scale(1.5) } 30% { opacity: 1; transform: scale(0.96) } 36% { transform: scale(1) } 100% { opacity: 1; transform: scale(1) } }
+@keyframes brDraw { 0%, 18% { stroke-dashoffset: 490 } 36%, 100% { stroke-dashoffset: 0 } }
+@keyframes brDrawLine { 0%, 30% { stroke-dashoffset: 160 } 44%, 100% { stroke-dashoffset: 0 } }
+@keyframes brText { 0%, 26% { opacity: 0; transform: translateY(16px) scale(1.25) } 38% { opacity: 1; transform: translateY(0) scale(1) } 66% { opacity: 1 } 78%, 100% { opacity: 0 } }
+@keyframes brChip { 0%, 62% { opacity: 0; transform: translate(0, 0) scale(1.1) } 68% { opacity: 1; transform: translate(0, 0) scale(1) } 100% { opacity: 0.9; transform: translate(var(--dx, 0), var(--dy, 0)) scale(var(--s, 0.2)) } }
+@keyframes banLand { 0% { opacity: 0; transform: scale(1.7); filter: brightness(2.2) } 100% { opacity: 1; transform: scale(1); filter: none } }
+
+/* ---- champion-select polish: step label, role tag, mastery dot, selection banner ---- */
+.step-label { font-size: 15px; letter-spacing: 0.12em; }
+.step-label.blue { color: #5fd3e6; text-shadow: 0 0 10px rgba(3, 151, 171, 0.8); }
+.step-label.red { color: #ff7a8c; text-shadow: 0 0 10px rgba(190, 30, 55, 0.8); }
+.role-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: #a09b8c; }
+.role-tag b { color: var(--gold); letter-spacing: 0.08em; }
+.champ-tile { border-radius: 2px; overflow: hidden; }
+.champ-tile:hover:not(:disabled) img { filter: brightness(1.15); }
+.champ-tile .mastery { position: absolute; left: 4px; bottom: 16px; width: 8px; height: 8px; border-radius: 50%; border: 1px solid #010a13; box-shadow: 0 0 5px currentColor; }
+.champ-tile .mastery.hi { background: var(--teal); color: var(--teal); }
+.champ-tile .mastery.mid { background: var(--gold); color: var(--gold); }
+.champ-tile .mastery.lo { background: #5b5a56; color: #5b5a56; box-shadow: none; }
+.sel-banner { position: relative; flex: none; min-width: 0; width: 400px; max-width: 100%; height: 92px; background-size: cover; background-position: center 20%; border: 1px solid var(--gold-dim); box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.15); overflow: hidden; }
+.sel-banner::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(1, 10, 19, 0.92) 0%, rgba(1, 10, 19, 0.7) 45%, rgba(1, 10, 19, 0.1) 100%); }
+.sel-info { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 1px; height: 100%; padding: 0 14px; text-shadow: 0 1px 4px #000; }
+.sel-name { font-family: var(--font-title); font-size: 20px; letter-spacing: 0.08em; color: var(--gold-hi); }
+.sel-title { font-size: 11px; color: var(--gold); letter-spacing: 0.06em; }

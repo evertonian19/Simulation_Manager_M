@@ -1,0 +1,179 @@
+[
+ {
+  "id": "COACH-T1",
+  "ign": "Roach",
+  "team": "T1",
+  "realName": "김강희",
+  "birthYear": 1999,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-11-23",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 62,
+   "motivation": 55,
+   "tactics": 60,
+   "development": 61,
+   "discipline": 49
+  }
+ },
+ {
+  "id": "COACH-GEN",
+  "ign": "Ryu",
+  "team": "GEN",
+  "realName": "류상욱",
+  "birthYear": 1994,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2025-11-17",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 59,
+   "motivation": 65,
+   "tactics": 49,
+   "development": 64,
+   "discipline": 66
+  }
+ },
+ {
+  "id": "COACH-HLE",
+  "ign": "Mowgli",
+  "team": "HLE",
+  "realName": "이재하",
+  "birthYear": 1998,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-11-17",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 57,
+   "motivation": 67,
+   "tactics": 48,
+   "development": 59,
+   "discipline": 56
+  }
+ },
+ {
+  "id": "COACH-KT",
+  "ign": "Score",
+  "team": "KT",
+  "realName": "고동빈",
+  "birthYear": 1992,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-07-11",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 65,
+   "motivation": 54,
+   "tactics": 52,
+   "development": 48,
+   "discipline": 45
+  }
+ },
+ {
+  "id": "COACH-DK",
+  "ign": "cvMax",
+  "team": "DK",
+  "realName": "김대호",
+  "birthYear": 1990,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-11-19",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 71,
+   "motivation": 50,
+   "tactics": 55,
+   "development": 57,
+   "discipline": 57
+  }
+ },
+ {
+  "id": "COACH-NS",
+  "ign": "DanDy",
+  "team": "NS",
+  "realName": null,
+  "birthYear": null,
+  "nationality": "United Kingdom",
+  "title": "Head Coach",
+  "since": "2025-11-19",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 41,
+   "motivation": 56,
+   "tactics": 57,
+   "development": 66,
+   "discipline": 51
+  }
+ },
+ {
+  "id": "COACH-BNK",
+  "ign": "Rather",
+  "team": "BNK",
+  "realName": "신형섭",
+  "birthYear": 1996,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-11-15",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 47,
+   "motivation": 51,
+   "tactics": 41,
+   "development": 57,
+   "discipline": 54
+  }
+ },
+ {
+  "id": "COACH-DNS",
+  "ign": "Ggoong",
+  "team": "DNS",
+  "realName": "유병준",
+  "birthYear": 1993,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-11-16",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 51,
+   "motivation": 44,
+   "tactics": 52,
+   "development": 46,
+   "discipline": 45
+  }
+ },
+ {
+  "id": "COACH-DRX",
+  "ign": "미정",
+  "team": "DRX",
+  "title": "Head Coach",
+  "since": null,
+  "placeholder": true,
+  "attrs": {
+   "leadership": 35,
+   "motivation": 35,
+   "tactics": 35,
+   "development": 35,
+   "discipline": 35
+  }
+ },
+ {
+  "id": "COACH-BRO",
+  "ign": "Ssong",
+  "team": "BRO",
+  "realName": "김상수",
+  "birthYear": 1989,
+  "nationality": "대한민국",
+  "title": "Head Coach",
+  "since": "2026-01-01",
+  "placeholder": false,
+  "attrs": {
+   "leadership": 50,
+   "motivation": 53,
+   "tactics": 55,
+   "development": 48,
+   "discipline": 41
+  }
+ }
+]

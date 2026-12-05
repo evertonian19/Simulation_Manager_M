@@ -1,0 +1,135 @@
+{
+ "season": 2027,
+ "teams": [
+  {
+   "id": "T1",
+   "name": "T1",
+   "short": "T1",
+   "color": "#E2012D",
+   "roster": [
+    "T1-TOP",
+    "T1-JGL",
+    "T1-MID",
+    "T1-ADC",
+    "T1-SUP"
+   ]
+  },
+  {
+   "id": "GEN",
+   "name": "Gen.G",
+   "short": "GEN",
+   "color": "#AA8B56",
+   "roster": [
+    "GEN-TOP",
+    "GEN-JGL",
+    "GEN-MID",
+    "GEN-ADC",
+    "GEN-SUP"
+   ]
+  },
+  {
+   "id": "HLE",
+   "name": "Hanwha Life Esports",
+   "short": "HLE",
+   "color": "#F37321",
+   "roster": [
+    "HLE-TOP",
+    "HLE-JGL",
+    "HLE-MID",
+    "HLE-ADC",
+    "HLE-SUP"
+   ]
+  },
+  {
+   "id": "KT",
+   "name": "KT Rolster",
+   "short": "KT",
+   "color": "#D4002A",
+   "roster": [
+    "KT-TOP",
+    "KT-JGL",
+    "KT-MID",
+    "KT-ADC",
+    "KT-SUP"
+   ]
+  },
+  {
+   "id": "DK",
+   "name": "Dplus KIA",
+   "short": "DK",
+   "color": "#00B5E2",
+   "roster": [
+    "DK-TOP",
+    "DK-JGL",
+    "DK-MID",
+    "DK-ADC",
+    "DK-SUP"
+   ]
+  },
+  {
+   "id": "NS",
+   "name": "Nongshim RedForce",
+   "short": "NS",
+   "color": "#D9261C",
+   "roster": [
+    "NS-TOP",
+    "NS-JGL",
+    "NS-MID",
+    "NS-ADC",
+    "NS-SUP"
+   ]
+  },
+  {
+   "id": "BNK",
+   "name": "BNK FEARX",
+   "short": "BFX",
+   "color": "#FFD100",
+   "roster": [
+    "BNK-TOP",
+    "BNK-JGL",
+    "BNK-MID",
+    "BNK-ADC",
+    "BNK-SUP"
+   ]
+  },
+  {
+   "id": "DNS",
+   "name": "DN SOOPers",
+   "short": "DNS",
+   "color": "#2D6CDF",
+   "roster": [
+    "DNS-TOP",
+    "DNS-JGL",
+    "DNS-MID",
+    "DNS-ADC",
+    "DNS-SUP"
+   ]
+  },
+  {
+   "id": "DRX",
+   "name": "DRX",
+   "short": "DRX",
+   "color": "#3C78D8",
+   "roster": [
+    "DRX-TOP",
+    "DRX-JGL",
+    "DRX-MID",
+    "DRX-ADC",
+    "DRX-SUP"
+   ]
+  },
+  {
+   "id": "BRO",
+   "name": "HANJIN BRION",
+   "short": "BRO",
+   "color": "#00A862",
+   "roster": [
+    "BRO-TOP",
+    "BRO-JGL",
+    "BRO-MID",
+    "BRO-ADC",
+    "BRO-SUP"
+   ]
+  }
+ ]
+}

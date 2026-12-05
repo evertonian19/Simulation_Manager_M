@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --font-body: 'Noto Sans KR', 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+  --font-title: 'Cinzel', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+}
+html, body, #root { min-height: 100%; }
+body { margin: 0; background: #0b0d12; color: #e4e4e7; font-family: var(--font-body); font-variant-numeric: tabular-nums; }
+select, input { color: inherit; }

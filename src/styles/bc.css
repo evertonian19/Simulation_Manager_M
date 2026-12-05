@@ -1,0 +1,100 @@
+/* Broadcast-style champion select: champion art fills the "player cam" area, a bottom bar holds ten pick tiles around a match panel. */
+.bc { height: 100vh; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; background: #04070e; }
+.bc-bg { position: fixed; inset: 0; z-index: 0; background: radial-gradient(ellipse at 50% 30%, #1a2742 0%, #070b15 70%); }
+.bc-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4, 7, 14, 0.12) 0%, rgba(4, 7, 14, 0) 30%, rgba(4, 7, 14, 0.5) 64%, #04070e 88%), radial-gradient(ellipse at 50% 35%, transparent 45%, rgba(2, 4, 10, 0.75) 100%); }
+.bc-bg img { position: absolute; left: 50%; top: 0; width: min(100%, 1500px); height: 76vh; object-fit: cover; object-position: center 25%; transform: translateX(-50%); animation: bcBg 0.7s ease both; -webkit-mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); mask-image: linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent); }
+@keyframes bcBg { from { opacity: 0; transform: translateX(-50%) scale(1.06); } to { opacity: 1; transform: translateX(-50%) scale(1); } }
+
+/* picker, shown on the user's turn */
+.bc-picker { position: absolute; z-index: 5; left: 50%; top: 16px; width: min(960px, 94vw); padding: 14px 16px 12px; border-radius: 14px; background: rgba(6, 12, 24, 0.82); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 14px 50px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(200, 170, 110, 0.25); transform: translate(-50%, -14px); opacity: 0; pointer-events: none; transition: opacity 0.3s ease, transform 0.3s ease; }
+.bc-picker.open { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.bc-pickfoot { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.bc-pickfoot .cs-lock { min-width: 220px; padding: 11px 30px; font-size: 14px; }
+
+/* bottom bar: full width, 5 : 2 : 5 like the broadcast overlay */
+.bc-bottom { position: relative; z-index: 2; width: 100%; padding: 0; }
+.bc-pill-wrap { display: flex; justify-content: center; margin-bottom: 8px; }
+.bc-banner { display: flex; flex-direction: column; align-items: center; padding: 6px 22px; border-radius: 999px; text-align: center; background: rgba(6, 10, 20, 0.82); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.bc-banner b { font-size: 16px; font-weight: 900; letter-spacing: 0.1em; color: #f0e6d2; }
+.bc-banner.blue b { color: #8fe3f2; } .bc-banner.red b { color: #ff9aa8; }
+.bc-banner small { font-size: 11px; color: #c4beae; }
+.bc-row, .bc-bar { display: grid; grid-template-columns: 5fr 2fr 5fr; }
+.bc-row { align-items: end; }
+.bc-banbox { display: flex; flex-direction: column; background: rgba(4, 6, 12, 0.88); }
+.bc-banbox.left { justify-self: start; } .bc-banbox.right { justify-self: end; align-items: flex-end; } .bc-banbox.mid { justify-self: center; align-items: center; min-width: 78%; max-width: 100%; }
+.bc-banbox .lab { padding: 3px 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; color: #e8e2d2; }
+.bc-banrow { display: flex; gap: 2px; padding: 0 4px 4px; }
+.bc .ban-slot { width: clamp(26px, 2.3vw, 40px); height: clamp(26px, 2.3vw, 40px); border-radius: 2px; border: 0; background: #0a0f18; box-shadow: none; }
+.bc .ban-slot img { filter: none !important; animation: none !important; }
+.bc .ban-slot.filled::after, .bc .ban-slot.skipped::after { display: none; }
+.bc-series { display: flex; flex-wrap: nowrap; width: 100%; justify-content: center; gap: 2px; padding: 0 4px 4px; min-height: clamp(26px, 2.3vw, 40px); }
+.bc-series img { flex: 0 1 clamp(26px, 2.3vw, 40px); min-width: 0; aspect-ratio: 1; object-fit: cover; border-radius: 2px; }
+.bc-series em { align-self: center; color: #7f7a6d; font-style: normal; }
+.bc-timer { height: 3px; background: rgba(255, 255, 255, 0.12); }
+.bc-timer i { display: block; height: 100%; background: #f0e6d2; transition: width 0.2s linear; box-shadow: 0 0 8px rgba(240, 230, 210, 0.7); }
+.bc-timer.low i { background: #ff5c5c; box-shadow: 0 0 8px rgba(255, 92, 92, 0.8); }
+.bc-bar { align-items: stretch; background: #05060a; }
+.bc-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+.bc-tile { position: relative; aspect-ratio: 67 / 125; max-height: 36vh; width: 100%; overflow: hidden; background: linear-gradient(180deg, #14171f, #0a0c12); box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.7); }
+.bc-tile .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.bc-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, transparent 25%, transparent 62%, rgba(2, 4, 10, 0.85) 100%); pointer-events: none; }
+.bc-tile .tag { position: absolute; z-index: 2; left: 5px; top: 4px; padding: 0 3px; font-size: 11px; font-weight: 800; background: rgba(0, 0, 0, 0.55); }
+.bc-tile.blue .tag { color: #5fb8ff; } .bc-tile.red .tag { color: #ff6b73; }
+.bc-tile .name { position: absolute; z-index: 2; left: 7px; right: calc(clamp(14px, 1.4vw, 22px) + 11px); bottom: 8px; font-size: clamp(11px, 1vw, 15px); font-weight: 800; letter-spacing: 0; line-height: 1.1; color: #fff; text-shadow: 0 1px 6px #000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bc-tile .role-ico { position: absolute; z-index: 2; right: 7px; bottom: 7px; width: clamp(14px, 1.4vw, 22px); height: clamp(14px, 1.4vw, 22px); color: #fff; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.9)); }
+.bc-tile .swap-btn { position: absolute; z-index: 3; top: 4px; right: 4px; width: 20px; height: 20px; display: grid; place-items: center; font-size: 12px; color: #f0e6d2; border-radius: 4px; border: 0; background: rgba(1, 10, 19, 0.7); cursor: pointer; }
+.bc-tile .swap-btn:hover { background: rgba(200, 170, 110, 0.4); }
+.bc-tile.preview .art { opacity: 0.6; filter: saturate(0.6); }
+/* the side that is picking: a soft blue / red gradient and glow pulses on its current slot */
+.bc-tile.active { z-index: 1; animation: bcGlowBlue 1.7s ease-in-out infinite; }
+.bc-tile.red.active { animation-name: bcGlowRed; }
+.bc-tile.active:not(.just)::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(60, 160, 255, 0.55), rgba(60, 160, 255, 0.05) 70%); animation: bcFade 1.7s ease-in-out infinite; }
+.bc-tile.red.active:not(.just)::before { background: linear-gradient(180deg, rgba(255, 80, 95, 0.55), rgba(255, 80, 95, 0.05) 70%); }
+@keyframes bcGlowBlue { 0%, 100% { box-shadow: inset 0 0 0 2px rgba(95, 184, 255, 0.35), 0 0 6px rgba(60, 160, 255, 0.15); } 50% { box-shadow: inset 0 0 0 3px rgba(95, 184, 255, 0.95), 0 0 24px rgba(60, 160, 255, 0.55); } }
+@keyframes bcGlowRed { 0%, 100% { box-shadow: inset 0 0 0 2px rgba(255, 107, 115, 0.35), 0 0 6px rgba(255, 80, 95, 0.15); } 50% { box-shadow: inset 0 0 0 3px rgba(255, 107, 115, 0.95), 0 0 24px rgba(255, 80, 95, 0.55); } }
+@keyframes bcFade { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+@media (prefers-reduced-motion: reduce) { .bc-tile.active, .bc-tile.active::before { animation: none !important; } }
+/* the locked pick: the lane player's season record on the champion and its pro pick / ban rate */
+.bc-stat { position: absolute; z-index: 2; left: 6px; right: 6px; bottom: calc(clamp(11px, 1vw, 15px) + 14px); display: flex; flex-direction: column; gap: 1px; font-size: clamp(9px, 0.78vw, 12px); line-height: 1.25; color: #e9e2cf; text-shadow: 0 1px 4px #000, 0 0 8px #000; animation: bcStatIn 0.6s ease-out both; pointer-events: none; }
+.bc-stat span:last-child { color: #a9c8e8; }
+.bc-tile.red .bc-stat span:last-child { color: #f0b3b8; }
+@keyframes bcStatIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.bc-tile.swap-from { box-shadow: inset 0 0 0 3px #0ac8b9; }
+.bc-tile.swapped { animation: swapFlip 0.6s ease; }
+/* the "촹~" moment: art revealed by a travelling gradient mask + light sweep + bloom */
+.bc-tile.just { animation: csBloom 1.1s ease-out; }
+.bc-tile.just .art { animation: csArt 0.85s cubic-bezier(0.16, 0.84, 0.28, 1) both; -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--m) - 30%), transparent var(--m)); mask-image: linear-gradient(90deg, #000 calc(var(--m) - 30%), transparent var(--m)); }
+.bc-tile.red.just .art { -webkit-mask-image: linear-gradient(270deg, #000 calc(var(--m) - 30%), transparent var(--m)); mask-image: linear-gradient(270deg, #000 calc(var(--m) - 30%), transparent var(--m)); }
+.bc-tile.just::before { content: ''; position: absolute; inset: -20%; z-index: 3; background: linear-gradient(115deg, transparent 36%, rgba(255, 245, 210, 0.9) 50%, transparent 64%); transform: translateX(-120%); animation: shine 0.8s ease-out 0.05s forwards; pointer-events: none; }
+
+/* match panel: black, set pips, big logos, patch */
+.bc-center { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 8px; text-align: center; background: #05060a; color: #e8e6ff; box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.08), inset -1px 0 0 rgba(255, 255, 255, 0.08); }
+.bc-pips { display: flex; justify-content: space-between; width: 82%; }
+.bc-pips span { display: flex; gap: 3px; }
+.bc-pips i { width: 14px; height: 9px; border: 1px solid rgba(255, 255, 255, 0.6); }
+.bc-pips i.on { background: #f0e6d2; }
+.bc-logos { display: flex; justify-content: space-around; align-items: flex-start; width: 100%; }
+.bc-logos > div { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.bc-logos b { font-size: clamp(15px, 1.6vw, 22px); font-weight: 900; color: #fff; }
+.bc-center small { font-size: 11px; letter-spacing: 0.1em; color: #c9c6ea; }
+@media (max-width: 1000px) {
+  .bc-bar, .bc-row { grid-template-columns: 1fr; }
+  .bc-tile { aspect-ratio: auto; height: 110px; }
+  .bc-banbox.mid { min-width: 0; }
+  .bc { height: auto; min-height: 100vh; }
+}
+
+/* keep the global volume control out of the pick bar */
+body:has(.bc) .fixed.bottom-4.right-4 { bottom: auto; top: 12px; right: 12px; }
+.bc-tile .off-role { position: absolute; z-index: 3; bottom: 4px; left: 50%; transform: translateX(-50%); font-size: 12px; color: #f0b232; text-shadow: 0 0 4px #000; }
+.bc-pill-wrap { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.bc-pill-wrap .final-ok { min-width: 150px; }
+
+/* the opponent's turn: the same champion grid stays up (read-only) so the screen is never empty */
+.cs .bc-picker.waiting .champ-tile:disabled:not(.taken) { opacity: 1; }
+.cs .bc-picker.waiting .champ-tile:disabled:not(.taken) img { filter: none; }
+.bc-picker.waiting .cs-grid { opacity: 0.92; }
+.bc-picker.waiting .cs-grid button { cursor: default; }
+.bc-picker .think .dots::after { content: ''; display: inline-block; width: 1.4em; text-align: left; animation: bc-dots 1.2s steps(4, end) infinite; }
+@keyframes bc-dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } }

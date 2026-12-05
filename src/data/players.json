@@ -1,0 +1,8403 @@
+{
+ "players": [
+  {
+   "id": "T1-TOP",
+   "ign": "Zeus",
+   "team": "T1",
+   "role": "TOP",
+   "overall": 87,
+   "attrs": {
+    "laning": 85,
+    "teamfight": 86,
+    "macro": 80,
+    "mechanics": 82,
+    "mental": 75,
+    "consistency": 77,
+    "aggression": 88
+   },
+   "pool": {
+    "Ambessa": 81,
+    "Gnar": 82,
+    "Jayce": 95,
+    "Rumble": 79,
+    "Sion": 91,
+    "Yorick": 80,
+    "Olaf": 68,
+    "Anivia": 67,
+    "KSante": 72,
+    "RekSai": 74,
+    "DrMundo": 72,
+    "Camille": 69,
+    "Renekton": 59,
+    "Jax": 63,
+    "Vayne": 66,
+    "Gwen": 65,
+    "Aatrox": 78,
+    "Swain": 65,
+    "Zaahen": 51,
+    "Galio": 67,
+    "Kennen": 58,
+    "Sejuani": 51,
+    "Fiora": 49,
+    "Nasus": 49,
+    "Gragas": 65,
+    "Chogath": 57,
+    "Varus": 49,
+    "Ornn": 58,
+    "Shen": 59,
+    "Yone": 64,
+    "Tristana": 50,
+    "Annie": 56,
+    "Vladimir": 50,
+    "Aurora": 49,
+    "Nidalee": 49
+   },
+   "poolStats": {
+    "Ambessa": {
+     "games": 18,
+     "wins": 11,
+     "kda": 3.1
+    },
+    "Gnar": {
+     "games": 18,
+     "wins": 12,
+     "kda": 2.9
+    },
+    "Jayce": {
+     "games": 17,
+     "wins": 16,
+     "kda": 5.1
+    },
+    "Rumble": {
+     "games": 14,
+     "wins": 8,
+     "kda": 3.5
+    },
+    "Sion": {
+     "games": 10,
+     "wins": 8,
+     "kda": 12.2
+    },
+    "Yorick": {
+     "games": 9,
+     "wins": 7,
+     "kda": 2.9
+    },
+    "Olaf": {
+     "games": 8,
+     "wins": 3,
+     "kda": 2.7
+    },
+    "Anivia": {
+     "games": 8,
+     "wins": 3,
+     "kda": 1.8
+    },
+    "KSante": {
+     "games": 7,
+     "wins": 4,
+     "kda": 2.6
+    },
+    "RekSai": {
+     "games": 6,
+     "wins": 4,
+     "kda": 3.5
+    },
+    "DrMundo": {
+     "games": 6,
+     "wins": 3,
+     "kda": 5.1
+    },
+    "Camille": {
+     "games": 5,
+     "wins": 3,
+     "kda": 2.6
+    },
+    "Renekton": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Jax": {
+     "games": 4,
+     "wins": 2,
+     "kda": 1.6
+    },
+    "Vayne": {
+     "games": 4,
+     "wins": 2,
+     "kda": 4.1
+    },
+    "Gwen": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.4
+    },
+    "Aatrox": {
+     "games": 3,
+     "wins": 3,
+     "kda": 13.5
+    },
+    "Swain": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.3
+    },
+    "Zaahen": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Galio": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6.3
+    },
+    "Kennen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.2
+    },
+    "Sejuani": {
+     "games": 1,
+     "wins": 0,
+     "kda": 3.3
+    },
+    "Fiora": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Nasus": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.4
+    },
+    "Gragas": {
+     "games": 1,
+     "wins": 1,
+     "kda": 18
+    },
+    "Chogath": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.2
+    },
+    "Varus": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.7
+    },
+    "Ornn": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5
+    },
+    "Shen": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    },
+    "Yone": {
+     "games": 1,
+     "wins": 1,
+     "kda": 15
+    },
+    "Tristana": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "Annie": {
+     "games": 1,
+     "wins": 1,
+     "kda": 1.4
+    },
+    "Vladimir": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Aurora": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Nidalee": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    }
+   },
+   "stats": {
+    "games": 167,
+    "winRate": 61.7,
+    "kda": 3.3,
+    "kills": 3.2,
+    "deaths": 2.9,
+    "assists": 6.4,
+    "csm": 8.2,
+    "gpm": 402,
+    "kp": 54.1,
+    "dmgPct": 22.6,
+    "goldPct": 19.9,
+    "dpm": 659,
+    "vspm": 1.19,
+    "gd15": 167,
+    "csd15": 4,
+    "xpd15": 156,
+    "fb": 19.8,
+    "fbVictim": 6.6,
+    "solo": 0.335
+   },
+   "sampleSize": 167,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/T1LoL/status/2125533615476150694",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Zeus",
+   "golId": "3658",
+   "eccentricity": 57,
+   "traitBias": {
+    "temper": 1,
+    "resilience": 5,
+    "ambition": -4,
+    "ego": 8
+   }
+  },
+  {
+   "id": "T1-JGL",
+   "ign": "Oner",
+   "team": "T1",
+   "role": "JGL",
+   "overall": 77,
+   "attrs": {
+    "laning": 81,
+    "teamfight": 70,
+    "macro": 78,
+    "mechanics": 74,
+    "mental": 72,
+    "consistency": 71,
+    "aggression": 75
+   },
+   "pool": {
+    "XinZhao": 86,
+    "Vi": 89,
+    "JarvanIV": 78,
+    "Nocturne": 79,
+    "Pantheon": 69,
+    "LeeSin": 81,
+    "MonkeyKing": 75,
+    "Naafiri": 68,
+    "Trundle": 73,
+    "Skarner": 69,
+    "Qiyana": 62,
+    "Poppy": 70,
+    "Jayce": 54,
+    "Sylas": 48,
+    "Sejuani": 62,
+    "Maokai": 46,
+    "Aatrox": 47,
+    "Zaahen": 48,
+    "Khazix": 46,
+    "Malphite": 47,
+    "Ambessa": 56,
+    "DrMundo": 53
+   },
+   "poolStats": {
+    "XinZhao": {
+     "games": 29,
+     "wins": 22,
+     "kda": 4.9
+    },
+    "Vi": {
+     "games": 27,
+     "wins": 24,
+     "kda": 3.8
+    },
+    "JarvanIV": {
+     "games": 22,
+     "wins": 13,
+     "kda": 3.8
+    },
+    "Nocturne": {
+     "games": 19,
+     "wins": 12,
+     "kda": 3.8
+    },
+    "Pantheon": {
+     "games": 16,
+     "wins": 6,
+     "kda": 2.7
+    },
+    "LeeSin": {
+     "games": 16,
+     "wins": 11,
+     "kda": 4.5
+    },
+    "MonkeyKing": {
+     "games": 12,
+     "wins": 7,
+     "kda": 3.6
+    },
+    "Naafiri": {
+     "games": 9,
+     "wins": 4,
+     "kda": 3.1
+    },
+    "Trundle": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4
+    },
+    "Skarner": {
+     "games": 6,
+     "wins": 4,
+     "kda": 2.9
+    },
+    "Qiyana": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4.4
+    },
+    "Poppy": {
+     "games": 3,
+     "wins": 2,
+     "kda": 12.3
+    },
+    "Jayce": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2
+    },
+    "Sylas": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2.2
+    },
+    "Sejuani": {
+     "games": 2,
+     "wins": 1,
+     "kda": 12
+    },
+    "Maokai": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Zaahen": {
+     "games": 1,
+     "wins": 0,
+     "kda": 5
+    },
+    "Khazix": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Malphite": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "Ambessa": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7.5
+    },
+    "DrMundo": {
+     "games": 1,
+     "wins": 1,
+     "kda": 1.7
+    }
+   },
+   "stats": {
+    "games": 183,
+    "winRate": 63.4,
+    "kda": 3.8,
+    "kills": 3.9,
+    "deaths": 3.2,
+    "assists": 8.1,
+    "csm": 7,
+    "gpm": 408,
+    "kp": 67.8,
+    "dmgPct": 16.9,
+    "goldPct": 20.2,
+    "dpm": 495,
+    "vspm": 1.87,
+    "gd15": 3,
+    "csd15": 0,
+    "xpd15": -16,
+    "fb": 30.1,
+    "fbVictim": 8.7,
+    "solo": 0.202
+   },
+   "sampleSize": 183,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Oner",
+   "golId": "3741",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": 6,
+    "resilience": 0,
+    "ambition": 1,
+    "ego": -2
+   }
+  },
+  {
+   "id": "T1-MID",
+   "ign": "Faker",
+   "team": "T1",
+   "role": "MID",
+   "overall": 70,
+   "attrs": {
+    "laning": 71,
+    "teamfight": 64,
+    "macro": 74,
+    "mechanics": 69,
+    "mental": 69,
+    "consistency": 70,
+    "aggression": 60
+   },
+   "pool": {
+    "Ryze": 79,
+    "Anivia": 80,
+    "Orianna": 80,
+    "Azir": 81,
+    "Akali": 81,
+    "Cassiopeia": 74,
+    "Galio": 69,
+    "Taliyah": 69,
+    "TwistedFate": 72,
+    "Annie": 73,
+    "Syndra": 67,
+    "Viktor": 59,
+    "Sylas": 71,
+    "Ahri": 61,
+    "Aurora": 54,
+    "Lissandra": 59,
+    "Locke": 62,
+    "Yone": 53,
+    "Yasuo": 45,
+    "Mel": 44,
+    "Sion": 53,
+    "Rumble": 55
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 25,
+     "wins": 16,
+     "kda": 3.8
+    },
+    "Anivia": {
+     "games": 19,
+     "wins": 13,
+     "kda": 4
+    },
+    "Orianna": {
+     "games": 18,
+     "wins": 12,
+     "kda": 4.5
+    },
+    "Azir": {
+     "games": 16,
+     "wins": 13,
+     "kda": 2.9
+    },
+    "Akali": {
+     "games": 14,
+     "wins": 11,
+     "kda": 3.6
+    },
+    "Cassiopeia": {
+     "games": 13,
+     "wins": 8,
+     "kda": 2.9
+    },
+    "Galio": {
+     "games": 12,
+     "wins": 6,
+     "kda": 2.6
+    },
+    "Taliyah": {
+     "games": 10,
+     "wins": 5,
+     "kda": 3.3
+    },
+    "TwistedFate": {
+     "games": 9,
+     "wins": 6,
+     "kda": 3.1
+    },
+    "Annie": {
+     "games": 8,
+     "wins": 6,
+     "kda": 2.8
+    },
+    "Syndra": {
+     "games": 7,
+     "wins": 4,
+     "kda": 3
+    },
+    "Viktor": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Sylas": {
+     "games": 5,
+     "wins": 4,
+     "kda": 5.2
+    },
+    "Ahri": {
+     "games": 5,
+     "wins": 2,
+     "kda": 3.4
+    },
+    "Aurora": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Lissandra": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.6
+    },
+    "Locke": {
+     "games": 4,
+     "wins": 2,
+     "kda": 4.5
+    },
+    "Yone": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.2
+    },
+    "Yasuo": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.6
+    },
+    "Mel": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Sion": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.7
+    },
+    "Rumble": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7
+    }
+   },
+   "stats": {
+    "games": 186,
+    "winRate": 62.9,
+    "kda": 3.3,
+    "kills": 3.7,
+    "deaths": 3,
+    "assists": 6.5,
+    "csm": 8.9,
+    "gpm": 415,
+    "kp": 57.7,
+    "dmgPct": 23,
+    "goldPct": 20.6,
+    "dpm": 668,
+    "vspm": 1.35,
+    "gd15": -111,
+    "csd15": -3,
+    "xpd15": -75,
+    "fb": 15.1,
+    "fbVictim": 15.6,
+    "solo": 0.312
+   },
+   "sampleSize": 186,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Faker",
+   "golId": "48",
+   "eccentricity": 30,
+   "traitBias": {
+    "temper": 9,
+    "resilience": -11,
+    "ambition": -12,
+    "ego": -12
+   }
+  },
+  {
+   "id": "T1-ADC",
+   "ign": "Peyz",
+   "team": "T1",
+   "role": "ADC",
+   "overall": 92,
+   "attrs": {
+    "laning": 90,
+    "teamfight": 89,
+    "macro": 87,
+    "mechanics": 87,
+    "mental": 85,
+    "consistency": 80,
+    "aggression": 93
+   },
+   "pool": {
+    "Jhin": 88,
+    "Lucian": 80,
+    "Ezreal": 78,
+    "Caitlyn": 86,
+    "Ashe": 84,
+    "Yunara": 76,
+    "Sivir": 82,
+    "Kalista": 83,
+    "Kaisa": 76,
+    "Zeri": 82,
+    "Aphelios": 75,
+    "Mel": 77,
+    "Varus": 80,
+    "Taliyah": 80,
+    "Xayah": 74,
+    "Ziggs": 63,
+    "Jinx": 53,
+    "Senna": 63,
+    "Syndra": 59,
+    "Corki": 60,
+    "MissFortune": 67,
+    "KogMaw": 61,
+    "Cassiopeia": 58,
+    "Seraphine": 59,
+    "Sylas": 51,
+    "Viktor": 51
+   },
+   "poolStats": {
+    "Jhin": {
+     "games": 21,
+     "wins": 15,
+     "kda": 5.8
+    },
+    "Lucian": {
+     "games": 17,
+     "wins": 10,
+     "kda": 3.5
+    },
+    "Ezreal": {
+     "games": 16,
+     "wins": 8,
+     "kda": 4
+    },
+    "Caitlyn": {
+     "games": 16,
+     "wins": 11,
+     "kda": 5.8
+    },
+    "Ashe": {
+     "games": 12,
+     "wins": 9,
+     "kda": 4.3
+    },
+    "Yunara": {
+     "games": 11,
+     "wins": 5,
+     "kda": 5
+    },
+    "Sivir": {
+     "games": 11,
+     "wins": 7,
+     "kda": 5.5
+    },
+    "Kalista": {
+     "games": 10,
+     "wins": 8,
+     "kda": 4.1
+    },
+    "Kaisa": {
+     "games": 9,
+     "wins": 5,
+     "kda": 4.4
+    },
+    "Zeri": {
+     "games": 8,
+     "wins": 6,
+     "kda": 5.9
+    },
+    "Aphelios": {
+     "games": 8,
+     "wins": 5,
+     "kda": 3.2
+    },
+    "Mel": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.5
+    },
+    "Varus": {
+     "games": 7,
+     "wins": 5,
+     "kda": 6.1
+    },
+    "Taliyah": {
+     "games": 6,
+     "wins": 5,
+     "kda": 6.4
+    },
+    "Xayah": {
+     "games": 6,
+     "wins": 4,
+     "kda": 4.1
+    },
+    "Ziggs": {
+     "games": 4,
+     "wins": 1,
+     "kda": 5.4
+    },
+    "Jinx": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Senna": {
+     "games": 2,
+     "wins": 1,
+     "kda": 8.5
+    },
+    "Syndra": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.5
+    },
+    "Corki": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.7
+    },
+    "MissFortune": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6.5
+    },
+    "KogMaw": {
+     "games": 1,
+     "wins": 1,
+     "kda": 10
+    },
+    "Cassiopeia": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    },
+    "Seraphine": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.4
+    },
+    "Sylas": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Viktor": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.7
+    }
+   },
+   "stats": {
+    "games": 186,
+    "winRate": 62.9,
+    "kda": 4.6,
+    "kills": 6,
+    "deaths": 2.7,
+    "assists": 6.4,
+    "csm": 10.3,
+    "gpm": 514,
+    "kp": 68.7,
+    "dmgPct": 29.3,
+    "goldPct": 25.5,
+    "dpm": 858,
+    "vspm": 1.29,
+    "gd15": 532,
+    "csd15": 7,
+    "xpd15": 150,
+    "fb": 31.7,
+    "fbVictim": 5.4,
+    "solo": 0.183
+   },
+   "sampleSize": 186,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Peyz",
+   "golId": "4247",
+   "eccentricity": 39,
+   "traitBias": {
+    "temper": 4,
+    "resilience": 12,
+    "ambition": 12,
+    "ego": 12
+   }
+  },
+  {
+   "id": "T1-SUP",
+   "ign": "Keria",
+   "team": "T1",
+   "role": "SUP",
+   "overall": 84,
+   "attrs": {
+    "laning": 86,
+    "teamfight": 77,
+    "macro": 81,
+    "mechanics": 85,
+    "mental": 82,
+    "consistency": 75,
+    "aggression": 76
+   },
+   "pool": {
+    "Milio": 81,
+    "Lulu": 81,
+    "Neeko": 81,
+    "Camille": 76,
+    "Bard": 83,
+    "Rakan": 81,
+    "Renata": 81,
+    "Karma": 82,
+    "Alistar": 79,
+    "Seraphine": 82,
+    "Lux": 81,
+    "Pyke": 68,
+    "Nautilus": 76,
+    "Shen": 62,
+    "Yuumi": 78,
+    "Poppy": 69,
+    "Thresh": 58,
+    "Nami": 63,
+    "Leona": 57,
+    "Blitzcrank": 72,
+    "Braum": 50,
+    "TahmKench": 49,
+    "Skarner": 58,
+    "Morgana": 58,
+    "Anivia": 48,
+    "Rell": 57,
+    "Lissandra": 60
+   },
+   "poolStats": {
+    "Milio": {
+     "games": 16,
+     "wins": 10,
+     "kda": 5.3
+    },
+    "Lulu": {
+     "games": 15,
+     "wins": 8,
+     "kda": 7
+    },
+    "Neeko": {
+     "games": 14,
+     "wins": 10,
+     "kda": 3.8
+    },
+    "Camille": {
+     "games": 13,
+     "wins": 8,
+     "kda": 2.6
+    },
+    "Bard": {
+     "games": 13,
+     "wins": 9,
+     "kda": 5.7
+    },
+    "Rakan": {
+     "games": 12,
+     "wins": 8,
+     "kda": 5.7
+    },
+    "Renata": {
+     "games": 12,
+     "wins": 9,
+     "kda": 4
+    },
+    "Karma": {
+     "games": 12,
+     "wins": 6,
+     "kda": 9.4
+    },
+    "Alistar": {
+     "games": 11,
+     "wins": 8,
+     "kda": 3.6
+    },
+    "Seraphine": {
+     "games": 9,
+     "wins": 7,
+     "kda": 5.9
+    },
+    "Lux": {
+     "games": 9,
+     "wins": 6,
+     "kda": 7.3
+    },
+    "Pyke": {
+     "games": 6,
+     "wins": 3,
+     "kda": 3.7
+    },
+    "Nautilus": {
+     "games": 6,
+     "wins": 5,
+     "kda": 4.6
+    },
+    "Shen": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2
+    },
+    "Yuumi": {
+     "games": 5,
+     "wins": 4,
+     "kda": 9.1
+    },
+    "Poppy": {
+     "games": 5,
+     "wins": 3,
+     "kda": 4.7
+    },
+    "Thresh": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.9
+    },
+    "Nami": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4
+    },
+    "Leona": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.5
+    },
+    "Blitzcrank": {
+     "games": 3,
+     "wins": 3,
+     "kda": 8.3
+    },
+    "Braum": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "TahmKench": {
+     "games": 2,
+     "wins": 0,
+     "kda": 0.7
+    },
+    "Skarner": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7.7
+    },
+    "Morgana": {
+     "games": 1,
+     "wins": 1,
+     "kda": 9
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0
+    },
+    "Rell": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6.8
+    },
+    "Lissandra": {
+     "games": 1,
+     "wins": 1,
+     "kda": 12
+    }
+   },
+   "stats": {
+    "games": 186,
+    "winRate": 62.9,
+    "kda": 4.5,
+    "kills": 1,
+    "deaths": 2.9,
+    "assists": 12.1,
+    "csm": 1,
+    "gpm": 276,
+    "kp": 73.2,
+    "dmgPct": 9,
+    "goldPct": 13.7,
+    "dpm": 262,
+    "vspm": 4.18,
+    "gd15": 107,
+    "csd15": -1,
+    "xpd15": 275,
+    "fb": 34.9,
+    "fbVictim": 7.5,
+    "solo": 0.054
+   },
+   "sampleSize": 186,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Keria",
+   "golId": "1258",
+   "eccentricity": 52,
+   "traitBias": {
+    "temper": -2,
+    "resilience": 5,
+    "ambition": -1,
+    "ego": 7
+   }
+  },
+  {
+   "id": "GEN-TOP",
+   "ign": "Siwoo",
+   "team": "GEN",
+   "role": "TOP",
+   "overall": 72,
+   "attrs": {
+    "laning": 77,
+    "teamfight": 68,
+    "macro": 74,
+    "mechanics": 70,
+    "mental": 64,
+    "consistency": 70,
+    "aggression": 67
+   },
+   "pool": {
+    "KSante": 84,
+    "Jayce": 71,
+    "Gnar": 85,
+    "Ambessa": 68,
+    "Sion": 74,
+    "Jax": 62,
+    "Rumble": 72,
+    "Olaf": 66,
+    "Renekton": 65,
+    "Aurora": 61,
+    "Gwen": 70,
+    "Ornn": 70,
+    "Tristana": 64,
+    "Illaoi": 63,
+    "Vayne": 67,
+    "Varus": 59,
+    "Irelia": 58,
+    "Yorick": 54,
+    "Zaahen": 56,
+    "Aatrox": 61,
+    "Kennen": 60,
+    "Anivia": 45,
+    "Fiora": 45,
+    "Galio": 56,
+    "RekSai": 58,
+    "Kled": 61,
+    "Trundle": 45
+   },
+   "poolStats": {
+    "KSante": {
+     "games": 25,
+     "wins": 18,
+     "kda": 2.9
+    },
+    "Jayce": {
+     "games": 21,
+     "wins": 9,
+     "kda": 1.9
+    },
+    "Gnar": {
+     "games": 16,
+     "wins": 13,
+     "kda": 2.8
+    },
+    "Ambessa": {
+     "games": 13,
+     "wins": 5,
+     "kda": 1.9
+    },
+    "Sion": {
+     "games": 12,
+     "wins": 6,
+     "kda": 3
+    },
+    "Jax": {
+     "games": 10,
+     "wins": 3,
+     "kda": 1.2
+    },
+    "Rumble": {
+     "games": 9,
+     "wins": 5,
+     "kda": 2.5
+    },
+    "Olaf": {
+     "games": 8,
+     "wins": 4,
+     "kda": 1.5
+    },
+    "Renekton": {
+     "games": 8,
+     "wins": 3,
+     "kda": 2
+    },
+    "Aurora": {
+     "games": 6,
+     "wins": 2,
+     "kda": 1.8
+    },
+    "Gwen": {
+     "games": 5,
+     "wins": 4,
+     "kda": 2.7
+    },
+    "Ornn": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4.5
+    },
+    "Tristana": {
+     "games": 4,
+     "wins": 3,
+     "kda": 1.5
+    },
+    "Illaoi": {
+     "games": 4,
+     "wins": 3,
+     "kda": 1.3
+    },
+    "Vayne": {
+     "games": 3,
+     "wins": 3,
+     "kda": 2.9
+    },
+    "Varus": {
+     "games": 3,
+     "wins": 2,
+     "kda": 1.5
+    },
+    "Irelia": {
+     "games": 3,
+     "wins": 2,
+     "kda": 0.9
+    },
+    "Yorick": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.5
+    },
+    "Zaahen": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Aatrox": {
+     "games": 3,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Kennen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 6.3
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.5
+    },
+    "Fiora": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.7
+    },
+    "Galio": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5
+    },
+    "RekSai": {
+     "games": 1,
+     "wins": 1,
+     "kda": 8
+    },
+    "Kled": {
+     "games": 1,
+     "wins": 1,
+     "kda": 11
+    },
+    "Trundle": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.6
+    }
+   },
+   "stats": {
+    "games": 171,
+    "winRate": 56.1,
+    "kda": 2.1,
+    "kills": 2.3,
+    "deaths": 3,
+    "assists": 4.1,
+    "csm": 9,
+    "gpm": 396,
+    "kp": 43.3,
+    "dmgPct": 21.8,
+    "goldPct": 20,
+    "dpm": 603,
+    "vspm": 1.36,
+    "gd15": -16,
+    "csd15": 3,
+    "xpd15": 0,
+    "fb": 9.9,
+    "fbVictim": 11.7,
+    "solo": 0.503
+   },
+   "sampleSize": 171,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/GenG/status/2125167546345439402",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Siwoo",
+   "golId": "5392",
+   "eccentricity": 24,
+   "traitBias": {
+    "temper": 9,
+    "resilience": -8,
+    "ambition": -7,
+    "ego": -7
+   }
+  },
+  {
+   "id": "GEN-JGL",
+   "ign": "Sharvel",
+   "team": "GEN",
+   "role": "JGL",
+   "overall": 87,
+   "attrs": {
+    "laning": 83,
+    "teamfight": 85,
+    "macro": 79,
+    "mechanics": 82,
+    "mental": 80,
+    "consistency": 77,
+    "aggression": 81
+   },
+   "pool": {
+    "LeeSin": 83,
+    "Pantheon": 78,
+    "JarvanIV": 76,
+    "Vi": 85,
+    "XinZhao": 66,
+    "Naafiri": 79,
+    "Skarner": 73,
+    "MonkeyKing": 84,
+    "Qiyana": 72,
+    "Trundle": 70,
+    "Poppy": 58,
+    "Nocturne": 58,
+    "Camille": 61,
+    "DrMundo": 57,
+    "Jayce": 58,
+    "Malphite": 50,
+    "Lillia": 49,
+    "Aatrox": 58
+   },
+   "poolStats": {
+    "LeeSin": {
+     "games": 15,
+     "wins": 9,
+     "kda": 5.7
+    },
+    "Pantheon": {
+     "games": 14,
+     "wins": 8,
+     "kda": 3.7
+    },
+    "JarvanIV": {
+     "games": 9,
+     "wins": 5,
+     "kda": 4.7
+    },
+    "Vi": {
+     "games": 9,
+     "wins": 8,
+     "kda": 5.2
+    },
+    "XinZhao": {
+     "games": 9,
+     "wins": 3,
+     "kda": 2
+    },
+    "Naafiri": {
+     "games": 8,
+     "wins": 6,
+     "kda": 3.9
+    },
+    "Skarner": {
+     "games": 8,
+     "wins": 4,
+     "kda": 4.4
+    },
+    "MonkeyKing": {
+     "games": 7,
+     "wins": 6,
+     "kda": 7.2
+    },
+    "Qiyana": {
+     "games": 7,
+     "wins": 4,
+     "kda": 3.3
+    },
+    "Trundle": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4.5
+    },
+    "Poppy": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.9
+    },
+    "Nocturne": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.9
+    },
+    "Camille": {
+     "games": 2,
+     "wins": 1,
+     "kda": 7.3
+    },
+    "DrMundo": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.2
+    },
+    "Jayce": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.6
+    },
+    "Malphite": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Lillia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.7
+    }
+   },
+   "stats": {
+    "games": 103,
+    "winRate": 60.2,
+    "kda": 4,
+    "kills": 3.6,
+    "deaths": 2.9,
+    "assists": 8,
+    "csm": 7.3,
+    "gpm": 412,
+    "kp": 71.1,
+    "dmgPct": 18.4,
+    "goldPct": 20.4,
+    "dpm": 524,
+    "vspm": 1.83,
+    "gd15": 69,
+    "csd15": 3,
+    "xpd15": 94,
+    "fb": 34,
+    "fbVictim": 9.7,
+    "solo": 0.146
+   },
+   "sampleSize": 103,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/GenG/status/2125167546345439402",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0.475,
+   "lpPage": "Sharvel",
+   "golId": "5391",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": -2,
+    "resilience": 2,
+    "ambition": 10,
+    "ego": 12
+   }
+  },
+  {
+   "id": "GEN-MID",
+   "ign": "Chovy",
+   "team": "GEN",
+   "role": "MID",
+   "overall": 97,
+   "attrs": {
+    "laning": 99,
+    "teamfight": 92,
+    "macro": 99,
+    "mechanics": 94,
+    "mental": 92,
+    "consistency": 88,
+    "aggression": 88
+   },
+   "pool": {
+    "Ryze": 89,
+    "Galio": 92,
+    "Anivia": 87,
+    "Annie": 80,
+    "Syndra": 89,
+    "Akali": 78,
+    "Mel": 78,
+    "Azir": 81,
+    "Cassiopeia": 81,
+    "Taliyah": 76,
+    "Ahri": 81,
+    "Aurora": 67,
+    "Orianna": 66,
+    "Yone": 66,
+    "Sylas": 73,
+    "Lissandra": 74,
+    "Viktor": 70,
+    "Vex": 68,
+    "TwistedFate": 61,
+    "Rumble": 62,
+    "Hwei": 60,
+    "Locke": 60
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 19,
+     "wins": 14,
+     "kda": 5.8
+    },
+    "Galio": {
+     "games": 18,
+     "wins": 15,
+     "kda": 5.6
+    },
+    "Anivia": {
+     "games": 15,
+     "wins": 11,
+     "kda": 5.6
+    },
+    "Annie": {
+     "games": 12,
+     "wins": 7,
+     "kda": 4.4
+    },
+    "Syndra": {
+     "games": 8,
+     "wins": 7,
+     "kda": 9.3
+    },
+    "Akali": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.8
+    },
+    "Mel": {
+     "games": 7,
+     "wins": 5,
+     "kda": 4.3
+    },
+    "Azir": {
+     "games": 7,
+     "wins": 6,
+     "kda": 3.8
+    },
+    "Cassiopeia": {
+     "games": 6,
+     "wins": 5,
+     "kda": 6.1
+    },
+    "Taliyah": {
+     "games": 6,
+     "wins": 4,
+     "kda": 4.7
+    },
+    "Ahri": {
+     "games": 6,
+     "wins": 4,
+     "kda": 9.6
+    },
+    "Aurora": {
+     "games": 5,
+     "wins": 2,
+     "kda": 3.5
+    },
+    "Orianna": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.9
+    },
+    "Yone": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.3
+    },
+    "Sylas": {
+     "games": 4,
+     "wins": 3,
+     "kda": 5.3
+    },
+    "Lissandra": {
+     "games": 4,
+     "wins": 3,
+     "kda": 7.3
+    },
+    "Viktor": {
+     "games": 2,
+     "wins": 2,
+     "kda": 10.5
+    },
+    "Vex": {
+     "games": 2,
+     "wins": 2,
+     "kda": 5.8
+    },
+    "TwistedFate": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.5
+    },
+    "Rumble": {
+     "games": 1,
+     "wins": 1,
+     "kda": 9
+    },
+    "Hwei": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.5
+    },
+    "Locke": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5
+    }
+   },
+   "stats": {
+    "games": 144,
+    "winRate": 72.2,
+    "kda": 5.3,
+    "kills": 4.2,
+    "deaths": 2.1,
+    "assists": 7,
+    "csm": 9.7,
+    "gpm": 443,
+    "kp": 64.9,
+    "dmgPct": 25.2,
+    "goldPct": 21.5,
+    "dpm": 736,
+    "vspm": 1.56,
+    "gd15": 265,
+    "csd15": 10,
+    "xpd15": 319,
+    "fb": 14.6,
+    "fbVictim": 6.9,
+    "solo": 0.326
+   },
+   "sampleSize": 144,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Chovy",
+   "golId": "1629",
+   "eccentricity": 30,
+   "traitBias": {
+    "temper": -5,
+    "resilience": 12,
+    "ambition": 8,
+    "ego": 0
+   }
+  },
+  {
+   "id": "GEN-ADC",
+   "ign": "Ruler",
+   "team": "GEN",
+   "role": "ADC",
+   "overall": 92,
+   "attrs": {
+    "laning": 93,
+    "teamfight": 85,
+    "macro": 91,
+    "mechanics": 86,
+    "mental": 83,
+    "consistency": 82,
+    "aggression": 90
+   },
+   "pool": {
+    "Jhin": 90,
+    "Ezreal": 85,
+    "Yunara": 85,
+    "Ashe": 85,
+    "Caitlyn": 84,
+    "Corki": 79,
+    "Ziggs": 76,
+    "Lucian": 70,
+    "Kalista": 73,
+    "Xayah": 70,
+    "Sivir": 78,
+    "MissFortune": 70,
+    "Varus": 76,
+    "Seraphine": 76,
+    "KogMaw": 69,
+    "Senna": 60,
+    "Viktor": 66,
+    "Aphelios": 59,
+    "Jinx": 57,
+    "Syndra": 62,
+    "Zeri": 62
+   },
+   "poolStats": {
+    "Jhin": {
+     "games": 22,
+     "wins": 17,
+     "kda": 6.7
+    },
+    "Ezreal": {
+     "games": 19,
+     "wins": 13,
+     "kda": 4.9
+    },
+    "Yunara": {
+     "games": 16,
+     "wins": 11,
+     "kda": 5.7
+    },
+    "Ashe": {
+     "games": 15,
+     "wins": 11,
+     "kda": 5
+    },
+    "Caitlyn": {
+     "games": 10,
+     "wins": 8,
+     "kda": 5.2
+    },
+    "Corki": {
+     "games": 10,
+     "wins": 7,
+     "kda": 3.5
+    },
+    "Ziggs": {
+     "games": 7,
+     "wins": 5,
+     "kda": 3.7
+    },
+    "Lucian": {
+     "games": 7,
+     "wins": 3,
+     "kda": 4.1
+    },
+    "Kalista": {
+     "games": 6,
+     "wins": 4,
+     "kda": 4.1
+    },
+    "Xayah": {
+     "games": 6,
+     "wins": 3,
+     "kda": 4
+    },
+    "Sivir": {
+     "games": 5,
+     "wins": 4,
+     "kda": 8.1
+    },
+    "MissFortune": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4.2
+    },
+    "Varus": {
+     "games": 3,
+     "wins": 3,
+     "kda": 12
+    },
+    "Seraphine": {
+     "games": 3,
+     "wins": 3,
+     "kda": 11.3
+    },
+    "KogMaw": {
+     "games": 2,
+     "wins": 2,
+     "kda": 11
+    },
+    "Senna": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.8
+    },
+    "Viktor": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6
+    },
+    "Aphelios": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    },
+    "Jinx": {
+     "games": 1,
+     "wins": 1,
+     "kda": 1.5
+    },
+    "Syndra": {
+     "games": 1,
+     "wins": 1,
+     "kda": 13
+    },
+    "Zeri": {
+     "games": 1,
+     "wins": 1,
+     "kda": 14
+    }
+   },
+   "stats": {
+    "games": 144,
+    "winRate": 72.2,
+    "kda": 5.3,
+    "kills": 5.1,
+    "deaths": 2.2,
+    "assists": 6.5,
+    "csm": 10.3,
+    "gpm": 514,
+    "kp": 67.8,
+    "dmgPct": 27.3,
+    "goldPct": 25,
+    "dpm": 794,
+    "vspm": 1.49,
+    "gd15": 112,
+    "csd15": 2,
+    "xpd15": 66,
+    "fb": 28.5,
+    "fbVictim": 8.3,
+    "solo": 0.146
+   },
+   "sampleSize": 144,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Ruler",
+   "golId": "685",
+   "eccentricity": 26,
+   "traitBias": {
+    "temper": -5,
+    "resilience": 4,
+    "ambition": -1,
+    "ego": 2
+   }
+  },
+  {
+   "id": "GEN-SUP",
+   "ign": "Cloud",
+   "team": "GEN",
+   "role": "SUP",
+   "overall": 80,
+   "attrs": {
+    "laning": 83,
+    "teamfight": 78,
+    "macro": 78,
+    "mechanics": 79,
+    "mental": 75,
+    "consistency": 75,
+    "aggression": 77
+   },
+   "pool": {
+    "Bard": 81,
+    "Neeko": 78,
+    "Alistar": 80,
+    "Lulu": 84,
+    "Poppy": 83,
+    "Nami": 73,
+    "Shen": 80,
+    "Seraphine": 78,
+    "Camille": 60,
+    "Milio": 78,
+    "Blitzcrank": 64,
+    "Thresh": 62,
+    "Karma": 70,
+    "Anivia": 62,
+    "Rakan": 63,
+    "Lux": 63,
+    "Senna": 70,
+    "Leona": 48,
+    "Rell": 55,
+    "Pantheon": 48,
+    "Renata": 47,
+    "Skarner": 47,
+    "Pyke": 47,
+    "Nautilus": 48,
+    "Ashe": 55
+   },
+   "poolStats": {
+    "Bard": {
+     "games": 26,
+     "wins": 16,
+     "kda": 4.6
+    },
+    "Neeko": {
+     "games": 13,
+     "wins": 9,
+     "kda": 3.3
+    },
+    "Alistar": {
+     "games": 12,
+     "wins": 8,
+     "kda": 5.2
+    },
+    "Lulu": {
+     "games": 12,
+     "wins": 9,
+     "kda": 6.7
+    },
+    "Poppy": {
+     "games": 11,
+     "wins": 9,
+     "kda": 4.9
+    },
+    "Nami": {
+     "games": 10,
+     "wins": 5,
+     "kda": 4.7
+    },
+    "Shen": {
+     "games": 9,
+     "wins": 7,
+     "kda": 5
+    },
+    "Seraphine": {
+     "games": 7,
+     "wins": 6,
+     "kda": 4.5
+    },
+    "Camille": {
+     "games": 6,
+     "wins": 2,
+     "kda": 1.6
+    },
+    "Milio": {
+     "games": 5,
+     "wins": 4,
+     "kda": 10
+    },
+    "Blitzcrank": {
+     "games": 4,
+     "wins": 2,
+     "kda": 5.7
+    },
+    "Thresh": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.1
+    },
+    "Karma": {
+     "games": 4,
+     "wins": 3,
+     "kda": 6.4
+    },
+    "Anivia": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.3
+    },
+    "Rakan": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4.4
+    },
+    "Lux": {
+     "games": 2,
+     "wins": 1,
+     "kda": 14
+    },
+    "Senna": {
+     "games": 2,
+     "wins": 2,
+     "kda": 18.5
+    },
+    "Leona": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Rell": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.7
+    },
+    "Pantheon": {
+     "games": 1,
+     "wins": 0,
+     "kda": 3
+    },
+    "Renata": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.3
+    },
+    "Skarner": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "Pyke": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Nautilus": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    },
+    "Ashe": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.4
+    }
+   },
+   "stats": {
+    "games": 141,
+    "winRate": 64.5,
+    "kda": 4.4,
+    "kills": 1.3,
+    "deaths": 3.2,
+    "assists": 12.7,
+    "csm": 1.2,
+    "gpm": 295,
+    "kp": 73.6,
+    "dmgPct": 10.2,
+    "goldPct": 14.3,
+    "dpm": 309,
+    "vspm": 4.46,
+    "gd15": 211,
+    "csd15": 1,
+    "xpd15": 225,
+    "fb": 33.3,
+    "fbVictim": 7.8,
+    "solo": 0.078
+   },
+   "sampleSize": 141,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/GenG/status/2125167546345439402",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0.804,
+   "lpPage": "Cloud (Moon Hyeon-ho)",
+   "golId": "5921",
+   "eccentricity": 25,
+   "traitBias": {
+    "temper": 7,
+    "resilience": 10,
+    "ambition": 12,
+    "ego": 11
+   }
+  },
+  {
+   "id": "HLE-TOP",
+   "ign": "Kiin",
+   "team": "HLE",
+   "role": "TOP",
+   "overall": 96,
+   "attrs": {
+    "laning": 93,
+    "teamfight": 91,
+    "macro": 92,
+    "mechanics": 91,
+    "mental": 84,
+    "consistency": 85,
+    "aggression": 88
+   },
+   "pool": {
+    "Ambessa": 88,
+    "Rumble": 83,
+    "Sion": 98,
+    "Olaf": 93,
+    "Gwen": 79,
+    "Renekton": 85,
+    "Gnar": 82,
+    "Vayne": 82,
+    "Jayce": 66,
+    "Varus": 79,
+    "Zaahen": 73,
+    "KSante": 66,
+    "TwistedFate": 72,
+    "Aurora": 68,
+    "Aatrox": 67,
+    "Shen": 69,
+    "Yorick": 61,
+    "Ornn": 74,
+    "Camille": 72,
+    "RekSai": 67,
+    "Naafiri": 59,
+    "Nidalee": 62,
+    "Gangplank": 61,
+    "Heimerdinger": 52,
+    "Gragas": 52
+   },
+   "poolStats": {
+    "Ambessa": {
+     "games": 20,
+     "wins": 15,
+     "kda": 3.4
+    },
+    "Rumble": {
+     "games": 14,
+     "wins": 8,
+     "kda": 5
+    },
+    "Sion": {
+     "games": 13,
+     "wins": 12,
+     "kda": 8
+    },
+    "Olaf": {
+     "games": 10,
+     "wins": 10,
+     "kda": 5.6
+    },
+    "Gwen": {
+     "games": 9,
+     "wins": 6,
+     "kda": 3
+    },
+    "Renekton": {
+     "games": 9,
+     "wins": 7,
+     "kda": 5
+    },
+    "Gnar": {
+     "games": 9,
+     "wins": 7,
+     "kda": 3.2
+    },
+    "Vayne": {
+     "games": 8,
+     "wins": 6,
+     "kda": 4.1
+    },
+    "Jayce": {
+     "games": 7,
+     "wins": 2,
+     "kda": 2.1
+    },
+    "Varus": {
+     "games": 7,
+     "wins": 5,
+     "kda": 4.2
+    },
+    "Zaahen": {
+     "games": 6,
+     "wins": 3,
+     "kda": 4.1
+    },
+    "KSante": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.1
+    },
+    "TwistedFate": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4
+    },
+    "Aurora": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.9
+    },
+    "Aatrox": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4
+    },
+    "Shen": {
+     "games": 3,
+     "wins": 2,
+     "kda": 5.2
+    },
+    "Yorick": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3
+    },
+    "Ornn": {
+     "games": 3,
+     "wins": 3,
+     "kda": 5.8
+    },
+    "Camille": {
+     "games": 3,
+     "wins": 3,
+     "kda": 3.2
+    },
+    "RekSai": {
+     "games": 2,
+     "wins": 2,
+     "kda": 4
+    },
+    "Naafiri": {
+     "games": 1,
+     "wins": 1,
+     "kda": 2
+    },
+    "Nidalee": {
+     "games": 1,
+     "wins": 1,
+     "kda": 8
+    },
+    "Gangplank": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.5
+    },
+    "Heimerdinger": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Gragas": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.8
+    }
+   },
+   "stats": {
+    "games": 148,
+    "winRate": 70.3,
+    "kda": 3.9,
+    "kills": 3.5,
+    "deaths": 2.5,
+    "assists": 6.5,
+    "csm": 8.5,
+    "gpm": 413,
+    "kp": 59.4,
+    "dmgPct": 23.7,
+    "goldPct": 20.2,
+    "dpm": 684,
+    "vspm": 1.39,
+    "gd15": 285,
+    "csd15": 6,
+    "xpd15": 253,
+    "fb": 12.2,
+    "fbVictim": 12.8,
+    "solo": 0.358
+   },
+   "sampleSize": 148,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/HLEofficial/status/2125877587075588343",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Kiin",
+   "golId": "1115",
+   "eccentricity": 47,
+   "traitBias": {
+    "temper": -5,
+    "resilience": 0,
+    "ambition": 6,
+    "ego": 5
+   }
+  },
+  {
+   "id": "HLE-JGL",
+   "ign": "Canyon",
+   "team": "HLE",
+   "role": "JGL",
+   "overall": 83,
+   "attrs": {
+    "laning": 89,
+    "teamfight": 73,
+    "macro": 86,
+    "mechanics": 81,
+    "mental": 77,
+    "consistency": 75,
+    "aggression": 71
+   },
+   "pool": {
+    "Pantheon": 81,
+    "XinZhao": 75,
+    "JarvanIV": 83,
+    "LeeSin": 95,
+    "Vi": 79,
+    "MonkeyKing": 77,
+    "Skarner": 91,
+    "Nocturne": 87,
+    "Qiyana": 73,
+    "Naafiri": 68,
+    "Aatrox": 63,
+    "Maokai": 67,
+    "Trundle": 73,
+    "Ambessa": 65,
+    "Chogath": 57,
+    "Nidalee": 57,
+    "Jayce": 58
+   },
+   "poolStats": {
+    "Pantheon": {
+     "games": 18,
+     "wins": 12,
+     "kda": 4.5
+    },
+    "XinZhao": {
+     "games": 16,
+     "wins": 9,
+     "kda": 2.9
+    },
+    "JarvanIV": {
+     "games": 16,
+     "wins": 12,
+     "kda": 4.5
+    },
+    "LeeSin": {
+     "games": 15,
+     "wins": 14,
+     "kda": 9.4
+    },
+    "Vi": {
+     "games": 14,
+     "wins": 9,
+     "kda": 4.2
+    },
+    "MonkeyKing": {
+     "games": 13,
+     "wins": 8,
+     "kda": 3.7
+    },
+    "Skarner": {
+     "games": 12,
+     "wins": 11,
+     "kda": 8.2
+    },
+    "Nocturne": {
+     "games": 12,
+     "wins": 10,
+     "kda": 7.5
+    },
+    "Qiyana": {
+     "games": 6,
+     "wins": 4,
+     "kda": 5.8
+    },
+    "Naafiri": {
+     "games": 5,
+     "wins": 3,
+     "kda": 5
+    },
+    "Aatrox": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4
+    },
+    "Maokai": {
+     "games": 3,
+     "wins": 2,
+     "kda": 9.7
+    },
+    "Trundle": {
+     "games": 3,
+     "wins": 3,
+     "kda": 11.3
+    },
+    "Ambessa": {
+     "games": 3,
+     "wins": 2,
+     "kda": 6.8
+    },
+    "Chogath": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.8
+    },
+    "Nidalee": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.8
+    },
+    "Jayce": {
+     "games": 2,
+     "wins": 1,
+     "kda": 6
+    }
+   },
+   "stats": {
+    "games": 146,
+    "winRate": 71.2,
+    "kda": 5,
+    "kills": 3.4,
+    "deaths": 2.4,
+    "assists": 8.6,
+    "csm": 7.4,
+    "gpm": 410,
+    "kp": 71,
+    "dmgPct": 16.4,
+    "goldPct": 20,
+    "dpm": 482,
+    "vspm": 1.92,
+    "gd15": 48,
+    "csd15": 1,
+    "xpd15": 88,
+    "fb": 28.8,
+    "fbVictim": 8.9,
+    "solo": 0.171
+   },
+   "sampleSize": 146,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/HLEofficial/status/2125153445934219775",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Canyon",
+   "golId": "1909",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": -7,
+    "resilience": 2,
+    "ambition": -5,
+    "ego": -7
+   }
+  },
+  {
+   "id": "HLE-MID",
+   "ign": "Zeka",
+   "team": "HLE",
+   "role": "MID",
+   "overall": 85,
+   "attrs": {
+    "laning": 82,
+    "teamfight": 80,
+    "macro": 83,
+    "mechanics": 82,
+    "mental": 89,
+    "consistency": 76,
+    "aggression": 84
+   },
+   "pool": {
+    "Ryze": 81,
+    "Ahri": 83,
+    "Orianna": 85,
+    "Aurora": 82,
+    "Azir": 74,
+    "Cassiopeia": 78,
+    "Taliyah": 74,
+    "Yone": 81,
+    "Syndra": 73,
+    "Akali": 82,
+    "Annie": 67,
+    "Viktor": 81,
+    "TwistedFate": 75,
+    "Locke": 70,
+    "Sylas": 68,
+    "Leblanc": 57,
+    "Ziggs": 56,
+    "Mel": 65,
+    "Galio": 50,
+    "Anivia": 49,
+    "Fizz": 55,
+    "Lissandra": 49
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 20,
+     "wins": 13,
+     "kda": 4
+    },
+    "Ahri": {
+     "games": 16,
+     "wins": 10,
+     "kda": 7.1
+    },
+    "Orianna": {
+     "games": 16,
+     "wins": 11,
+     "kda": 7.1
+    },
+    "Aurora": {
+     "games": 16,
+     "wins": 10,
+     "kda": 6.6
+    },
+    "Azir": {
+     "games": 11,
+     "wins": 6,
+     "kda": 3.7
+    },
+    "Cassiopeia": {
+     "games": 11,
+     "wins": 7,
+     "kda": 4.9
+    },
+    "Taliyah": {
+     "games": 9,
+     "wins": 5,
+     "kda": 5.2
+    },
+    "Yone": {
+     "games": 9,
+     "wins": 7,
+     "kda": 5.7
+    },
+    "Syndra": {
+     "games": 8,
+     "wins": 4,
+     "kda": 5.9
+    },
+    "Akali": {
+     "games": 8,
+     "wins": 6,
+     "kda": 8.9
+    },
+    "Annie": {
+     "games": 8,
+     "wins": 3,
+     "kda": 3.3
+    },
+    "Viktor": {
+     "games": 7,
+     "wins": 5,
+     "kda": 10.6
+    },
+    "TwistedFate": {
+     "games": 5,
+     "wins": 4,
+     "kda": 7.7
+    },
+    "Locke": {
+     "games": 5,
+     "wins": 3,
+     "kda": 6.6
+    },
+    "Sylas": {
+     "games": 5,
+     "wins": 3,
+     "kda": 4.3
+    },
+    "Leblanc": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.7
+    },
+    "Ziggs": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.6
+    },
+    "Mel": {
+     "games": 2,
+     "wins": 2,
+     "kda": 7.6
+    },
+    "Galio": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    },
+    "Fizz": {
+     "games": 1,
+     "wins": 1,
+     "kda": 0
+    },
+    "Lissandra": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.6
+    }
+   },
+   "stats": {
+    "games": 167,
+    "winRate": 61.7,
+    "kda": 5.3,
+    "kills": 5.1,
+    "deaths": 2.2,
+    "assists": 6.7,
+    "csm": 9,
+    "gpm": 433,
+    "kp": 66.4,
+    "dmgPct": 24.2,
+    "goldPct": 21.3,
+    "dpm": 704,
+    "vspm": 1.3,
+    "gd15": 196,
+    "csd15": 2,
+    "xpd15": 69,
+    "fb": 24.6,
+    "fbVictim": 9,
+    "solo": 0.341
+   },
+   "sampleSize": 167,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Zeka (Kim Geon-woo)",
+   "golId": "2906",
+   "eccentricity": 10,
+   "traitBias": {
+    "temper": -2,
+    "resilience": 7,
+    "ambition": -1,
+    "ego": 7
+   }
+  },
+  {
+   "id": "HLE-ADC",
+   "ign": "Gumayusi",
+   "team": "HLE",
+   "role": "ADC",
+   "overall": 79,
+   "attrs": {
+    "laning": 80,
+    "teamfight": 75,
+    "macro": 82,
+    "mechanics": 77,
+    "mental": 75,
+    "consistency": 75,
+    "aggression": 72
+   },
+   "pool": {
+    "Jhin": 73,
+    "Ziggs": 83,
+    "Ashe": 81,
+    "Caitlyn": 88,
+    "Corki": 79,
+    "Lucian": 80,
+    "Yunara": 70,
+    "MissFortune": 78,
+    "Varus": 76,
+    "Xayah": 73,
+    "Sivir": 57,
+    "Kalista": 62,
+    "Senna": 63,
+    "KogMaw": 61,
+    "Ezreal": 69,
+    "Cassiopeia": 47,
+    "Xerath": 57,
+    "Seraphine": 55,
+    "Draven": 47,
+    "Aphelios": 48
+   },
+   "poolStats": {
+    "Jhin": {
+     "games": 21,
+     "wins": 8,
+     "kda": 4.2
+    },
+    "Ziggs": {
+     "games": 19,
+     "wins": 14,
+     "kda": 3.8
+    },
+    "Ashe": {
+     "games": 17,
+     "wins": 12,
+     "kda": 3.3
+    },
+    "Caitlyn": {
+     "games": 16,
+     "wins": 13,
+     "kda": 5.5
+    },
+    "Corki": {
+     "games": 14,
+     "wins": 9,
+     "kda": 4
+    },
+    "Lucian": {
+     "games": 14,
+     "wins": 10,
+     "kda": 3.4
+    },
+    "Yunara": {
+     "games": 13,
+     "wins": 6,
+     "kda": 2.1
+    },
+    "MissFortune": {
+     "games": 13,
+     "wins": 8,
+     "kda": 4.1
+    },
+    "Varus": {
+     "games": 9,
+     "wins": 6,
+     "kda": 3.6
+    },
+    "Xayah": {
+     "games": 8,
+     "wins": 5,
+     "kda": 3.6
+    },
+    "Sivir": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2
+    },
+    "Kalista": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.8
+    },
+    "Senna": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4.6
+    },
+    "KogMaw": {
+     "games": 3,
+     "wins": 2,
+     "kda": 2.7
+    },
+    "Ezreal": {
+     "games": 2,
+     "wins": 2,
+     "kda": 12
+    },
+    "Cassiopeia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Xerath": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7
+    },
+    "Seraphine": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.5
+    },
+    "Draven": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Aphelios": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.8
+    }
+   },
+   "stats": {
+    "games": 167,
+    "winRate": 61.7,
+    "kda": 3.6,
+    "kills": 4.5,
+    "deaths": 3.2,
+    "assists": 7,
+    "csm": 10,
+    "gpm": 495,
+    "kp": 64.3,
+    "dmgPct": 27.2,
+    "goldPct": 24.5,
+    "dpm": 797,
+    "vspm": 1.45,
+    "gd15": 46,
+    "csd15": 4,
+    "xpd15": 43,
+    "fb": 19.8,
+    "fbVictim": 12,
+    "solo": 0.114
+   },
+   "sampleSize": 167,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Gumayusi",
+   "golId": "3247",
+   "eccentricity": 20,
+   "traitBias": {
+    "temper": 5,
+    "resilience": -1,
+    "ambition": -5,
+    "ego": -8
+   }
+  },
+  {
+   "id": "HLE-SUP",
+   "ign": "Career",
+   "team": "HLE",
+   "role": "SUP",
+   "overall": 84,
+   "attrs": {
+    "laning": 80,
+    "teamfight": 81,
+    "macro": 80,
+    "mechanics": 84,
+    "mental": 84,
+    "consistency": 76,
+    "aggression": 77
+   },
+   "pool": {
+    "Lulu": 80,
+    "Bard": 86,
+    "Karma": 87,
+    "Seraphine": 69,
+    "Milio": 82,
+    "Rakan": 76,
+    "Nautilus": 70,
+    "Nami": 71,
+    "Shen": 84,
+    "Leona": 62,
+    "Lux": 72,
+    "Braum": 78,
+    "Camille": 75,
+    "Thresh": 65,
+    "Alistar": 58,
+    "Rell": 58,
+    "Pyke": 62,
+    "Renata": 69,
+    "Poppy": 76,
+    "Yuumi": 58,
+    "Neeko": 63,
+    "Anivia": 58,
+    "Blitzcrank": 48,
+    "Trundle": 49
+   },
+   "poolStats": {
+    "Lulu": {
+     "games": 22,
+     "wins": 11,
+     "kda": 5.8
+    },
+    "Bard": {
+     "games": 19,
+     "wins": 13,
+     "kda": 6
+    },
+    "Karma": {
+     "games": 14,
+     "wins": 10,
+     "kda": 6.8
+    },
+    "Seraphine": {
+     "games": 14,
+     "wins": 4,
+     "kda": 3.9
+    },
+    "Milio": {
+     "games": 11,
+     "wins": 7,
+     "kda": 6.7
+    },
+    "Rakan": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.6
+    },
+    "Nautilus": {
+     "games": 8,
+     "wins": 4,
+     "kda": 2.6
+    },
+    "Nami": {
+     "games": 8,
+     "wins": 4,
+     "kda": 3.4
+    },
+    "Shen": {
+     "games": 7,
+     "wins": 6,
+     "kda": 7.5
+    },
+    "Leona": {
+     "games": 6,
+     "wins": 2,
+     "kda": 1.9
+    },
+    "Lux": {
+     "games": 6,
+     "wins": 3,
+     "kda": 6.5
+    },
+    "Braum": {
+     "games": 5,
+     "wins": 5,
+     "kda": 5.3
+    },
+    "Camille": {
+     "games": 5,
+     "wins": 5,
+     "kda": 2.7
+    },
+    "Thresh": {
+     "games": 5,
+     "wins": 2,
+     "kda": 4
+    },
+    "Alistar": {
+     "games": 5,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Rell": {
+     "games": 5,
+     "wins": 1,
+     "kda": 1.6
+    },
+    "Pyke": {
+     "games": 5,
+     "wins": 2,
+     "kda": 1.6
+    },
+    "Renata": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4
+    },
+    "Poppy": {
+     "games": 4,
+     "wins": 4,
+     "kda": 6.1
+    },
+    "Yuumi": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3.1
+    },
+    "Neeko": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.6
+    },
+    "Anivia": {
+     "games": 2,
+     "wins": 1,
+     "kda": 5
+    },
+    "Blitzcrank": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.3
+    },
+    "Trundle": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.8
+    }
+   },
+   "stats": {
+    "games": 171,
+    "winRate": 56.1,
+    "kda": 4,
+    "kills": 0.8,
+    "deaths": 2.7,
+    "assists": 10.3,
+    "csm": 1.2,
+    "gpm": 269,
+    "kp": 75.7,
+    "dmgPct": 8.5,
+    "goldPct": 13.6,
+    "dpm": 234,
+    "vspm": 4.15,
+    "gd15": 64,
+    "csd15": 3,
+    "xpd15": 168,
+    "fb": 32.2,
+    "fbVictim": 8.2,
+    "solo": 0.023
+   },
+   "sampleSize": 171,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/HLEofficial/status/2126588934419583250",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Career",
+   "golId": "5204",
+   "eccentricity": 36,
+   "traitBias": {
+    "temper": -10,
+    "resilience": 3,
+    "ambition": -6,
+    "ego": 1
+   }
+  },
+  {
+   "id": "KT-TOP",
+   "ign": "PerfecT",
+   "team": "KT",
+   "role": "TOP",
+   "overall": 59,
+   "attrs": {
+    "laning": 59,
+    "teamfight": 60,
+    "macro": 65,
+    "mechanics": 62,
+    "mental": 66,
+    "consistency": 62,
+    "aggression": 52
+   },
+   "pool": {
+    "Renekton": 59,
+    "Jayce": 65,
+    "KSante": 65,
+    "Olaf": 66,
+    "Zaahen": 85,
+    "Gnar": 75,
+    "Rumble": 64,
+    "Yorick": 64,
+    "Ambessa": 60,
+    "Sion": 51,
+    "Vayne": 61,
+    "RekSai": 62,
+    "Kennen": 50,
+    "Kled": 42,
+    "Jax": 50,
+    "Galio": 56,
+    "Gwen": 42,
+    "Trundle": 50,
+    "Ornn": 41,
+    "Gragas": 41,
+    "Tristana": 49,
+    "Naafiri": 50
+   },
+   "poolStats": {
+    "Renekton": {
+     "games": 15,
+     "wins": 4,
+     "kda": 1.6
+    },
+    "Jayce": {
+     "games": 15,
+     "wins": 6,
+     "kda": 2.4
+    },
+    "KSante": {
+     "games": 14,
+     "wins": 6,
+     "kda": 2.3
+    },
+    "Olaf": {
+     "games": 10,
+     "wins": 5,
+     "kda": 2.7
+    },
+    "Zaahen": {
+     "games": 10,
+     "wins": 9,
+     "kda": 6.8
+    },
+    "Gnar": {
+     "games": 9,
+     "wins": 7,
+     "kda": 3.8
+    },
+    "Rumble": {
+     "games": 9,
+     "wins": 4,
+     "kda": 2.7
+    },
+    "Yorick": {
+     "games": 9,
+     "wins": 4,
+     "kda": 2.6
+    },
+    "Ambessa": {
+     "games": 8,
+     "wins": 3,
+     "kda": 2.4
+    },
+    "Sion": {
+     "games": 5,
+     "wins": 1,
+     "kda": 1.5
+    },
+    "Vayne": {
+     "games": 4,
+     "wins": 2,
+     "kda": 5.3
+    },
+    "RekSai": {
+     "games": 3,
+     "wins": 2,
+     "kda": 6.5
+    },
+    "Kennen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3
+    },
+    "Kled": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1
+    },
+    "Jax": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3
+    },
+    "Galio": {
+     "games": 1,
+     "wins": 1,
+     "kda": 12
+    },
+    "Gwen": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Trundle": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.5
+    },
+    "Ornn": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.7
+    },
+    "Gragas": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Tristana": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    },
+    "Naafiri": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.7
+    }
+   },
+   "stats": {
+    "games": 124,
+    "winRate": 47.6,
+    "kda": 2.7,
+    "kills": 2.2,
+    "deaths": 2.6,
+    "assists": 4.8,
+    "csm": 8.4,
+    "gpm": 379,
+    "kp": 49.3,
+    "dmgPct": 22,
+    "goldPct": 19.8,
+    "dpm": 574,
+    "vspm": 1.3,
+    "gd15": 21,
+    "csd15": -1,
+    "xpd15": -33,
+    "fb": 15.3,
+    "fbVictim": 6.5,
+    "solo": 0.298
+   },
+   "sampleSize": 124,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "PerfecT (Lee Seung-min)",
+   "golId": "5122",
+   "eccentricity": 21,
+   "traitBias": {
+    "temper": -6,
+    "resilience": 0,
+    "ambition": -8,
+    "ego": 0
+   }
+  },
+  {
+   "id": "KT-JGL",
+   "ign": "Raptor",
+   "team": "KT",
+   "role": "JGL",
+   "overall": 76,
+   "attrs": {
+    "laning": 73,
+    "teamfight": 80,
+    "macro": 72,
+    "mechanics": 77,
+    "mental": 67,
+    "consistency": 74,
+    "aggression": 78
+   },
+   "pool": {
+    "JarvanIV": 72,
+    "Pantheon": 79,
+    "XinZhao": 68,
+    "LeeSin": 83,
+    "Naafiri": 69,
+    "Nocturne": 67,
+    "Vi": 67,
+    "Qiyana": 69,
+    "Trundle": 66,
+    "MonkeyKing": 62,
+    "Maokai": 67,
+    "Poppy": 61,
+    "Olaf": 66,
+    "Nidalee": 69,
+    "Aatrox": 56,
+    "DrMundo": 58,
+    "Hecarim": 46,
+    "Chogath": 46,
+    "Zac": 56,
+    "Jayce": 53,
+    "Lillia": 56,
+    "Nautilus": 58,
+    "Ambessa": 46
+   },
+   "poolStats": {
+    "JarvanIV": {
+     "games": 22,
+     "wins": 9,
+     "kda": 3.3
+    },
+    "Pantheon": {
+     "games": 20,
+     "wins": 12,
+     "kda": 3.5
+    },
+    "XinZhao": {
+     "games": 17,
+     "wins": 6,
+     "kda": 2.3
+    },
+    "LeeSin": {
+     "games": 16,
+     "wins": 11,
+     "kda": 4.4
+    },
+    "Naafiri": {
+     "games": 13,
+     "wins": 5,
+     "kda": 2.7
+    },
+    "Nocturne": {
+     "games": 10,
+     "wins": 4,
+     "kda": 2.5
+    },
+    "Vi": {
+     "games": 9,
+     "wins": 4,
+     "kda": 2.1
+    },
+    "Qiyana": {
+     "games": 7,
+     "wins": 4,
+     "kda": 2.7
+    },
+    "Trundle": {
+     "games": 7,
+     "wins": 3,
+     "kda": 3.1
+    },
+    "MonkeyKing": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.6
+    },
+    "Maokai": {
+     "games": 6,
+     "wins": 3,
+     "kda": 3.6
+    },
+    "Poppy": {
+     "games": 2,
+     "wins": 1,
+     "kda": 8.5
+    },
+    "Olaf": {
+     "games": 2,
+     "wins": 2,
+     "kda": 8
+    },
+    "Nidalee": {
+     "games": 2,
+     "wins": 2,
+     "kda": 25
+    },
+    "Aatrox": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4
+    },
+    "DrMundo": {
+     "games": 2,
+     "wins": 1,
+     "kda": 6
+    },
+    "Hecarim": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Chogath": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Zac": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.8
+    },
+    "Jayce": {
+     "games": 1,
+     "wins": 1,
+     "kda": 1.3
+    },
+    "Lillia": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6.5
+    },
+    "Nautilus": {
+     "games": 1,
+     "wins": 1,
+     "kda": 8.5
+    },
+    "Ambessa": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.6
+    }
+   },
+   "stats": {
+    "games": 151,
+    "winRate": 49,
+    "kda": 3.1,
+    "kills": 3.7,
+    "deaths": 3.5,
+    "assists": 7.3,
+    "csm": 6.7,
+    "gpm": 397,
+    "kp": 73.6,
+    "dmgPct": 17.8,
+    "goldPct": 20.3,
+    "dpm": 501,
+    "vspm": 1.79,
+    "gd15": 44,
+    "csd15": -1,
+    "xpd15": -104,
+    "fb": 31.8,
+    "fbVictim": 7.3,
+    "solo": 0.146
+   },
+   "sampleSize": 151,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://www.facebook.com/share/p/1ChZb4SfU5/",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Raptor (Jeon Eo-jin)",
+   "golId": "4233",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": 6,
+    "resilience": 6,
+    "ambition": 6,
+    "ego": 5
+   }
+  },
+  {
+   "id": "KT-MID",
+   "ign": "Bdd",
+   "team": "KT",
+   "role": "MID",
+   "overall": 77,
+   "attrs": {
+    "laning": 74,
+    "teamfight": 81,
+    "macro": 73,
+    "mechanics": 76,
+    "mental": 77,
+    "consistency": 73,
+    "aggression": 77
+   },
+   "pool": {
+    "Ryze": 75,
+    "Taliyah": 70,
+    "Ahri": 79,
+    "Annie": 73,
+    "Syndra": 69,
+    "Cassiopeia": 66,
+    "Viktor": 60,
+    "Akali": 73,
+    "Zoe": 76,
+    "Azir": 57,
+    "Orianna": 58,
+    "Galio": 57,
+    "Mel": 58,
+    "Yone": 55,
+    "Hwei": 62,
+    "Lissandra": 56,
+    "Locke": 63,
+    "Anivia": 48,
+    "TwistedFate": 46,
+    "Vex": 54
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 24,
+     "wins": 12,
+     "kda": 3.7
+    },
+    "Taliyah": {
+     "games": 14,
+     "wins": 6,
+     "kda": 3
+    },
+    "Ahri": {
+     "games": 11,
+     "wins": 7,
+     "kda": 5.6
+    },
+    "Annie": {
+     "games": 11,
+     "wins": 6,
+     "kda": 3.7
+    },
+    "Syndra": {
+     "games": 9,
+     "wins": 4,
+     "kda": 3.8
+    },
+    "Cassiopeia": {
+     "games": 7,
+     "wins": 3,
+     "kda": 3.2
+    },
+    "Viktor": {
+     "games": 7,
+     "wins": 1,
+     "kda": 4
+    },
+    "Akali": {
+     "games": 6,
+     "wins": 4,
+     "kda": 5.7
+    },
+    "Zoe": {
+     "games": 5,
+     "wins": 4,
+     "kda": 8.3
+    },
+    "Azir": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.5
+    },
+    "Orianna": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.7
+    },
+    "Galio": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.6
+    },
+    "Mel": {
+     "games": 3,
+     "wins": 1,
+     "kda": 4.7
+    },
+    "Yone": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.1
+    },
+    "Hwei": {
+     "games": 2,
+     "wins": 2,
+     "kda": 4.4
+    },
+    "Lissandra": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.4
+    },
+    "Locke": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6
+    },
+    "Anivia": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2
+    },
+    "TwistedFate": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.5
+    },
+    "Vex": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.3
+    }
+   },
+   "stats": {
+    "games": 125,
+    "winRate": 47.2,
+    "kda": 3.8,
+    "kills": 3.6,
+    "deaths": 2.6,
+    "assists": 6.2,
+    "csm": 9.2,
+    "gpm": 402,
+    "kp": 67.8,
+    "dmgPct": 25,
+    "goldPct": 21,
+    "dpm": 650,
+    "vspm": 1.26,
+    "gd15": 74,
+    "csd15": 1,
+    "xpd15": -2,
+    "fb": 21.6,
+    "fbVictim": 7.2,
+    "solo": 0.176
+   },
+   "sampleSize": 125,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Bdd",
+   "golId": "650",
+   "eccentricity": 30,
+   "traitBias": {
+    "temper": -5,
+    "resilience": 6,
+    "ambition": 3,
+    "ego": 8
+   }
+  },
+  {
+   "id": "KT-ADC",
+   "ign": "Taeyoon",
+   "team": "KT",
+   "role": "ADC",
+   "overall": 68,
+   "attrs": {
+    "laning": 70,
+    "teamfight": 69,
+    "macro": 75,
+    "mechanics": 66,
+    "mental": 65,
+    "consistency": 68,
+    "aggression": 71
+   },
+   "pool": {
+    "Yunara": 76,
+    "Ezreal": 69,
+    "Caitlyn": 69,
+    "Kalista": 65,
+    "Jhin": 75,
+    "Corki": 72,
+    "Lucian": 65,
+    "Kaisa": 76,
+    "Sivir": 69,
+    "Ashe": 69,
+    "Varus": 58,
+    "Ziggs": 60,
+    "Zeri": 54,
+    "Aphelios": 45,
+    "Cassiopeia": 44,
+    "MissFortune": 44,
+    "Mel": 57,
+    "Jinx": 44
+   },
+   "poolStats": {
+    "Yunara": {
+     "games": 22,
+     "wins": 13,
+     "kda": 3.5
+    },
+    "Ezreal": {
+     "games": 17,
+     "wins": 7,
+     "kda": 3
+    },
+    "Caitlyn": {
+     "games": 15,
+     "wins": 7,
+     "kda": 2.5
+    },
+    "Kalista": {
+     "games": 12,
+     "wins": 5,
+     "kda": 1.9
+    },
+    "Jhin": {
+     "games": 12,
+     "wins": 6,
+     "kda": 5.5
+    },
+    "Corki": {
+     "games": 11,
+     "wins": 6,
+     "kda": 3.6
+    },
+    "Lucian": {
+     "games": 11,
+     "wins": 4,
+     "kda": 2.6
+    },
+    "Kaisa": {
+     "games": 8,
+     "wins": 6,
+     "kda": 4.6
+    },
+    "Sivir": {
+     "games": 6,
+     "wins": 4,
+     "kda": 3.8
+    },
+    "Ashe": {
+     "games": 6,
+     "wins": 4,
+     "kda": 4.1
+    },
+    "Varus": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.2
+    },
+    "Ziggs": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.5
+    },
+    "Zeri": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3.3
+    },
+    "Aphelios": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.1
+    },
+    "Cassiopeia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "MissFortune": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.7
+    },
+    "Mel": {
+     "games": 1,
+     "wins": 1,
+     "kda": 11
+    },
+    "Jinx": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.6
+    }
+   },
+   "stats": {
+    "games": 138,
+    "winRate": 49.3,
+    "kda": 3.1,
+    "kills": 4.6,
+    "deaths": 3.4,
+    "assists": 5.7,
+    "csm": 9.8,
+    "gpm": 484,
+    "kp": 65.4,
+    "dmgPct": 27,
+    "goldPct": 24.7,
+    "dpm": 777,
+    "vspm": 1.62,
+    "gd15": 120,
+    "csd15": 5,
+    "xpd15": 50,
+    "fb": 22.5,
+    "fbVictim": 10.1,
+    "solo": 0.058
+   },
+   "sampleSize": 138,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://www.facebook.com/share/p/19rsPaKDUo/",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Taeyoon (Kim Tae-yoon)",
+   "golId": "3424",
+   "eccentricity": 6,
+   "traitBias": {
+    "temper": 3,
+    "resilience": 2,
+    "ambition": -4,
+    "ego": -6
+   }
+  },
+  {
+   "id": "KT-SUP",
+   "ign": "Kellin",
+   "team": "KT",
+   "role": "SUP",
+   "overall": 75,
+   "attrs": {
+    "laning": 72,
+    "teamfight": 78,
+    "macro": 71,
+    "mechanics": 77,
+    "mental": 79,
+    "consistency": 72,
+    "aggression": 70
+   },
+   "pool": {
+    "Bard": 71,
+    "Lulu": 82,
+    "Neeko": 70,
+    "Milio": 79,
+    "Karma": 81,
+    "Seraphine": 81,
+    "Renata": 64,
+    "Shen": 78,
+    "Rakan": 62,
+    "Rell": 60,
+    "Camille": 65,
+    "Poppy": 55,
+    "Yuumi": 57,
+    "Nami": 62,
+    "Thresh": 56,
+    "Nautilus": 54,
+    "Leona": 60,
+    "Alistar": 61,
+    "Soraka": 56,
+    "Skarner": 57,
+    "Lux": 54,
+    "Braum": 46
+   },
+   "poolStats": {
+    "Bard": {
+     "games": 16,
+     "wins": 7,
+     "kda": 3.3
+    },
+    "Lulu": {
+     "games": 15,
+     "wins": 9,
+     "kda": 6.8
+    },
+    "Neeko": {
+     "games": 15,
+     "wins": 7,
+     "kda": 2.2
+    },
+    "Milio": {
+     "games": 15,
+     "wins": 8,
+     "kda": 6.5
+    },
+    "Karma": {
+     "games": 13,
+     "wins": 7,
+     "kda": 7.8
+    },
+    "Seraphine": {
+     "games": 11,
+     "wins": 7,
+     "kda": 7.4
+    },
+    "Renata": {
+     "games": 10,
+     "wins": 3,
+     "kda": 2.6
+    },
+    "Shen": {
+     "games": 9,
+     "wins": 6,
+     "kda": 6.4
+    },
+    "Rakan": {
+     "games": 7,
+     "wins": 2,
+     "kda": 3.2
+    },
+    "Rell": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.2
+    },
+    "Camille": {
+     "games": 5,
+     "wins": 3,
+     "kda": 2.8
+    },
+    "Poppy": {
+     "games": 4,
+     "wins": 1,
+     "kda": 1.9
+    },
+    "Yuumi": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.5
+    },
+    "Nami": {
+     "games": 4,
+     "wins": 2,
+     "kda": 4.2
+    },
+    "Thresh": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3.3
+    },
+    "Nautilus": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Leona": {
+     "games": 3,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Alistar": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.4
+    },
+    "Soraka": {
+     "games": 2,
+     "wins": 1,
+     "kda": 5.2
+    },
+    "Skarner": {
+     "games": 1,
+     "wins": 1,
+     "kda": 10
+    },
+    "Lux": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.7
+    },
+    "Braum": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.1
+    }
+   },
+   "stats": {
+    "games": 151,
+    "winRate": 49,
+    "kda": 3.8,
+    "kills": 0.7,
+    "deaths": 3,
+    "assists": 10.8,
+    "csm": 0.9,
+    "gpm": 267,
+    "kp": 74.8,
+    "dmgPct": 8.4,
+    "goldPct": 13.7,
+    "dpm": 236,
+    "vspm": 3.98,
+    "gd15": -3,
+    "csd15": -1,
+    "xpd15": -31,
+    "fb": 25.2,
+    "fbVictim": 6,
+    "solo": 0.04
+   },
+   "sampleSize": 151,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://www.facebook.com/ktesports/posts/pfbid0hVTMRxhRHaQMLrXo47GiDDFF1Lj8T613zQyzkKXZcSWyzDKvVF5LzRQnuSuZVsYil",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Kellin",
+   "golId": "1971",
+   "eccentricity": 32,
+   "traitBias": {
+    "temper": -3,
+    "resilience": 3,
+    "ambition": -4,
+    "ego": -9
+   }
+  },
+  {
+   "id": "DK-TOP",
+   "ign": "Doran",
+   "team": "DK",
+   "role": "TOP",
+   "overall": 76,
+   "attrs": {
+    "laning": 79,
+    "teamfight": 74,
+    "macro": 76,
+    "mechanics": 73,
+    "mental": 64,
+    "consistency": 74,
+    "aggression": 70
+   },
+   "pool": {
+    "Jayce": 85,
+    "Ambessa": 75,
+    "Gnar": 74,
+    "Rumble": 79,
+    "Sion": 82,
+    "KSante": 81,
+    "Olaf": 79,
+    "Renekton": 76,
+    "Yorick": 69,
+    "Gwen": 69,
+    "Kennen": 61,
+    "Vayne": 62,
+    "Jax": 55,
+    "Zaahen": 65,
+    "RekSai": 65,
+    "Ornn": 61,
+    "Aurora": 56,
+    "Gragas": 62,
+    "Varus": 54,
+    "Galio": 65,
+    "Akali": 57,
+    "Shen": 54,
+    "Anivia": 60,
+    "Irelia": 56,
+    "Nasus": 61,
+    "Aatrox": 46
+   },
+   "poolStats": {
+    "Jayce": {
+     "games": 24,
+     "wins": 18,
+     "kda": 3.5
+    },
+    "Ambessa": {
+     "games": 23,
+     "wins": 12,
+     "kda": 2.6
+    },
+    "Gnar": {
+     "games": 15,
+     "wins": 8,
+     "kda": 2.4
+    },
+    "Rumble": {
+     "games": 15,
+     "wins": 10,
+     "kda": 2.9
+    },
+    "Sion": {
+     "games": 14,
+     "wins": 10,
+     "kda": 3.8
+    },
+    "KSante": {
+     "games": 11,
+     "wins": 9,
+     "kda": 3
+    },
+    "Olaf": {
+     "games": 11,
+     "wins": 8,
+     "kda": 3.3
+    },
+    "Renekton": {
+     "games": 10,
+     "wins": 7,
+     "kda": 2.7
+    },
+    "Yorick": {
+     "games": 8,
+     "wins": 5,
+     "kda": 1.4
+    },
+    "Gwen": {
+     "games": 6,
+     "wins": 4,
+     "kda": 2.5
+    },
+    "Kennen": {
+     "games": 5,
+     "wins": 2,
+     "kda": 1.9
+    },
+    "Vayne": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Jax": {
+     "games": 5,
+     "wins": 1,
+     "kda": 1.2
+    },
+    "Zaahen": {
+     "games": 4,
+     "wins": 3,
+     "kda": 2.2
+    },
+    "RekSai": {
+     "games": 4,
+     "wins": 3,
+     "kda": 2.3
+    },
+    "Ornn": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.3
+    },
+    "Aurora": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.1
+    },
+    "Gragas": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.1
+    },
+    "Varus": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.4
+    },
+    "Galio": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6.7
+    },
+    "Akali": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6.3
+    },
+    "Shen": {
+     "games": 1,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 1,
+     "kda": 11
+    },
+    "Irelia": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.3
+    },
+    "Nasus": {
+     "games": 1,
+     "wins": 1,
+     "kda": 12
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    }
+   },
+   "stats": {
+    "games": 186,
+    "winRate": 62.9,
+    "kda": 2.8,
+    "kills": 3,
+    "deaths": 3.2,
+    "assists": 5.8,
+    "csm": 8.6,
+    "gpm": 404,
+    "kp": 49.4,
+    "dmgPct": 21.8,
+    "goldPct": 20.1,
+    "dpm": 638,
+    "vspm": 1.23,
+    "gd15": -37,
+    "csd15": 0,
+    "xpd15": -79,
+    "fb": 9.7,
+    "fbVictim": 11.3,
+    "solo": 0.425
+   },
+   "sampleSize": 186,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/dpluskia/status/2123745977987473551",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Doran (Choi Hyeon-jun)",
+   "golId": "1242",
+   "eccentricity": 37,
+   "traitBias": {
+    "temper": 10,
+    "resilience": -9,
+    "ambition": -5,
+    "ego": -8
+   }
+  },
+  {
+   "id": "DK-JGL",
+   "ign": "Kanavi",
+   "team": "DK",
+   "role": "JGL",
+   "overall": 77,
+   "attrs": {
+    "laning": 80,
+    "teamfight": 77,
+    "macro": 79,
+    "mechanics": 76,
+    "mental": 65,
+    "consistency": 74,
+    "aggression": 71
+   },
+   "pool": {
+    "JarvanIV": 77,
+    "Vi": 85,
+    "Pantheon": 79,
+    "XinZhao": 76,
+    "LeeSin": 80,
+    "Naafiri": 82,
+    "Qiyana": 66,
+    "Trundle": 76,
+    "Nocturne": 75,
+    "MonkeyKing": 61,
+    "Skarner": 61,
+    "Chogath": 60,
+    "Shyvana": 55,
+    "Aatrox": 56,
+    "Sejuani": 68,
+    "Ambessa": 46,
+    "Khazix": 55,
+    "DrMundo": 46,
+    "Maokai": 55,
+    "Nidalee": 60,
+    "Poppy": 55,
+    "Jayce": 54
+   },
+   "poolStats": {
+    "JarvanIV": {
+     "games": 29,
+     "wins": 15,
+     "kda": 3.6
+    },
+    "Vi": {
+     "games": 25,
+     "wins": 19,
+     "kda": 3.8
+    },
+    "Pantheon": {
+     "games": 17,
+     "wins": 11,
+     "kda": 3.1
+    },
+    "XinZhao": {
+     "games": 16,
+     "wins": 9,
+     "kda": 2.9
+    },
+    "LeeSin": {
+     "games": 15,
+     "wins": 10,
+     "kda": 3.7
+    },
+    "Naafiri": {
+     "games": 11,
+     "wins": 9,
+     "kda": 3.8
+    },
+    "Qiyana": {
+     "games": 10,
+     "wins": 4,
+     "kda": 1.8
+    },
+    "Trundle": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.9
+    },
+    "Nocturne": {
+     "games": 8,
+     "wins": 6,
+     "kda": 2.7
+    },
+    "MonkeyKing": {
+     "games": 6,
+     "wins": 2,
+     "kda": 1.8
+    },
+    "Skarner": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.6
+    },
+    "Chogath": {
+     "games": 3,
+     "wins": 2,
+     "kda": 2.1
+    },
+    "Shyvana": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Aatrox": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3
+    },
+    "Sejuani": {
+     "games": 2,
+     "wins": 2,
+     "kda": 10.3
+    },
+    "Ambessa": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Khazix": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.7
+    },
+    "DrMundo": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0
+    },
+    "Maokai": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5
+    },
+    "Nidalee": {
+     "games": 1,
+     "wins": 1,
+     "kda": 12
+    },
+    "Poppy": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4.3
+    },
+    "Jayce": {
+     "games": 1,
+     "wins": 1,
+     "kda": 2.5
+    }
+   },
+   "stats": {
+    "games": 167,
+    "winRate": 61.7,
+    "kda": 3.2,
+    "kills": 3.9,
+    "deaths": 3.9,
+    "assists": 8.7,
+    "csm": 7.2,
+    "gpm": 415,
+    "kp": 71.2,
+    "dmgPct": 18.7,
+    "goldPct": 20.5,
+    "dpm": 550,
+    "vspm": 1.85,
+    "gd15": 155,
+    "csd15": 1,
+    "xpd15": 101,
+    "fb": 31.7,
+    "fbVictim": 9.6,
+    "solo": 0.192
+   },
+   "sampleSize": 167,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/dpluskia/status/2123745977987473551",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Kanavi",
+   "golId": "2360",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": 12,
+    "resilience": 7,
+    "ambition": 12,
+    "ego": 8
+   }
+  },
+  {
+   "id": "DK-MID",
+   "ign": "ShowMaker",
+   "team": "DK",
+   "role": "MID",
+   "overall": 74,
+   "attrs": {
+    "laning": 70,
+    "teamfight": 73,
+    "macro": 76,
+    "mechanics": 74,
+    "mental": 77,
+    "consistency": 68,
+    "aggression": 73
+   },
+   "pool": {
+    "Ryze": 76,
+    "Viktor": 80,
+    "Orianna": 81,
+    "Ahri": 85,
+    "Cassiopeia": 83,
+    "Syndra": 72,
+    "Annie": 78,
+    "Taliyah": 80,
+    "TwistedFate": 71,
+    "Azir": 56,
+    "Anivia": 59,
+    "Leblanc": 60,
+    "Zoe": 60,
+    "Aurora": 57,
+    "Yone": 53,
+    "Malzahar": 55,
+    "Akali": 54,
+    "Ekko": 53,
+    "Sylas": 46,
+    "Zyra": 46,
+    "KogMaw": 48,
+    "Locke": 46
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 20,
+     "wins": 11,
+     "kda": 3.7
+    },
+    "Viktor": {
+     "games": 20,
+     "wins": 13,
+     "kda": 4.2
+    },
+    "Orianna": {
+     "games": 15,
+     "wins": 9,
+     "kda": 6.1
+    },
+    "Ahri": {
+     "games": 14,
+     "wins": 10,
+     "kda": 7
+    },
+    "Cassiopeia": {
+     "games": 14,
+     "wins": 12,
+     "kda": 3.7
+    },
+    "Syndra": {
+     "games": 13,
+     "wins": 6,
+     "kda": 4
+    },
+    "Annie": {
+     "games": 13,
+     "wins": 9,
+     "kda": 3.7
+    },
+    "Taliyah": {
+     "games": 11,
+     "wins": 7,
+     "kda": 6.4
+    },
+    "TwistedFate": {
+     "games": 11,
+     "wins": 6,
+     "kda": 2.7
+    },
+    "Azir": {
+     "games": 7,
+     "wins": 1,
+     "kda": 1.7
+    },
+    "Anivia": {
+     "games": 6,
+     "wins": 2,
+     "kda": 1.8
+    },
+    "Leblanc": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.6
+    },
+    "Zoe": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Aurora": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.7
+    },
+    "Yone": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.6
+    },
+    "Malzahar": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.6
+    },
+    "Akali": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3
+    },
+    "Ekko": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    },
+    "Sylas": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Zyra": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "KogMaw": {
+     "games": 1,
+     "wins": 0,
+     "kda": 5
+    },
+    "Locke": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    }
+   },
+   "stats": {
+    "games": 171,
+    "winRate": 56.1,
+    "kda": 3.7,
+    "kills": 3.7,
+    "deaths": 2.5,
+    "assists": 5.5,
+    "csm": 9.1,
+    "gpm": 420,
+    "kp": 63.6,
+    "dmgPct": 24.8,
+    "goldPct": 21.1,
+    "dpm": 685,
+    "vspm": 1.32,
+    "gd15": 203,
+    "csd15": 2,
+    "xpd15": 73,
+    "fb": 16.4,
+    "fbVictim": 9.4,
+    "solo": 0.275
+   },
+   "sampleSize": 171,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/DplusKia/status/2123408492333842753",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "ShowMaker",
+   "golId": "1250",
+   "eccentricity": 48,
+   "traitBias": {
+    "temper": -1,
+    "resilience": 7,
+    "ambition": 2,
+    "ego": 0
+   }
+  },
+  {
+   "id": "DK-ADC",
+   "ign": "Smash",
+   "team": "DK",
+   "role": "ADC",
+   "overall": 83,
+   "attrs": {
+    "laning": 87,
+    "teamfight": 77,
+    "macro": 80,
+    "mechanics": 75,
+    "mental": 81,
+    "consistency": 76,
+    "aggression": 82
+   },
+   "pool": {
+    "Lucian": 85,
+    "Yunara": 76,
+    "Jhin": 81,
+    "Ezreal": 71,
+    "Caitlyn": 78,
+    "Ashe": 74,
+    "Sivir": 86,
+    "Ziggs": 75,
+    "Corki": 64,
+    "MissFortune": 69,
+    "Mel": 68,
+    "Aphelios": 62,
+    "Varus": 65,
+    "Kalista": 73,
+    "Kaisa": 75,
+    "Viktor": 74,
+    "Xayah": 51,
+    "Jinx": 57,
+    "Zeri": 65,
+    "Taliyah": 60,
+    "Syndra": 56
+   },
+   "poolStats": {
+    "Lucian": {
+     "games": 21,
+     "wins": 15,
+     "kda": 5.3
+    },
+    "Yunara": {
+     "games": 19,
+     "wins": 10,
+     "kda": 3.6
+    },
+    "Jhin": {
+     "games": 17,
+     "wins": 9,
+     "kda": 6.8
+    },
+    "Ezreal": {
+     "games": 16,
+     "wins": 6,
+     "kda": 3.2
+    },
+    "Caitlyn": {
+     "games": 14,
+     "wins": 9,
+     "kda": 3.2
+    },
+    "Ashe": {
+     "games": 14,
+     "wins": 7,
+     "kda": 3.4
+    },
+    "Sivir": {
+     "games": 10,
+     "wins": 7,
+     "kda": 9.9
+    },
+    "Ziggs": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.7
+    },
+    "Corki": {
+     "games": 8,
+     "wins": 2,
+     "kda": 3.3
+    },
+    "MissFortune": {
+     "games": 6,
+     "wins": 3,
+     "kda": 4.8
+    },
+    "Mel": {
+     "games": 5,
+     "wins": 3,
+     "kda": 4.2
+    },
+    "Aphelios": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.5
+    },
+    "Varus": {
+     "games": 5,
+     "wins": 2,
+     "kda": 5.2
+    },
+    "Kalista": {
+     "games": 4,
+     "wins": 3,
+     "kda": 9.3
+    },
+    "Kaisa": {
+     "games": 4,
+     "wins": 4,
+     "kda": 6.5
+    },
+    "Viktor": {
+     "games": 4,
+     "wins": 3,
+     "kda": 10
+    },
+    "Xayah": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Jinx": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4
+    },
+    "Zeri": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6.5
+    },
+    "Taliyah": {
+     "games": 2,
+     "wins": 1,
+     "kda": 8.3
+    },
+    "Syndra": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.2
+    }
+   },
+   "stats": {
+    "games": 171,
+    "winRate": 56.1,
+    "kda": 4.4,
+    "kills": 4.8,
+    "deaths": 2.3,
+    "assists": 5.3,
+    "csm": 10.5,
+    "gpm": 508,
+    "kp": 68.1,
+    "dmgPct": 27.7,
+    "goldPct": 25.6,
+    "dpm": 771,
+    "vspm": 1.33,
+    "gd15": 201,
+    "csd15": 3,
+    "xpd15": 134,
+    "fb": 28.1,
+    "fbVictim": 15.2,
+    "solo": 0.105
+   },
+   "sampleSize": 171,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/DplusKia/status/2123408492333842753",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Smash (Shin Geum-jae)",
+   "golId": "4940",
+   "eccentricity": 20,
+   "traitBias": {
+    "temper": -7,
+    "resilience": -2,
+    "ambition": 5,
+    "ego": 3
+   }
+  },
+  {
+   "id": "DK-SUP",
+   "ign": "Delight",
+   "team": "DK",
+   "role": "SUP",
+   "overall": 80,
+   "attrs": {
+    "laning": 85,
+    "teamfight": 78,
+    "macro": 79,
+    "mechanics": 82,
+    "mental": 77,
+    "consistency": 76,
+    "aggression": 72
+   },
+   "pool": {
+    "Alistar": 82,
+    "Bard": 87,
+    "Seraphine": 82,
+    "Lulu": 74,
+    "Milio": 87,
+    "Rakan": 76,
+    "Nautilus": 70,
+    "Karma": 77,
+    "Camille": 72,
+    "Rell": 73,
+    "Shen": 69,
+    "Renata": 56,
+    "Nami": 69,
+    "Pyke": 68,
+    "Leona": 55,
+    "Blitzcrank": 70,
+    "Poppy": 49,
+    "Neeko": 64,
+    "Braum": 48
+   },
+   "poolStats": {
+    "Alistar": {
+     "games": 20,
+     "wins": 14,
+     "kda": 4
+    },
+    "Bard": {
+     "games": 19,
+     "wins": 14,
+     "kda": 5.9
+    },
+    "Seraphine": {
+     "games": 15,
+     "wins": 10,
+     "kda": 5.1
+    },
+    "Lulu": {
+     "games": 15,
+     "wins": 7,
+     "kda": 3.9
+    },
+    "Milio": {
+     "games": 13,
+     "wins": 10,
+     "kda": 6.9
+    },
+    "Rakan": {
+     "games": 11,
+     "wins": 6,
+     "kda": 4.7
+    },
+    "Nautilus": {
+     "games": 11,
+     "wins": 5,
+     "kda": 2.5
+    },
+    "Karma": {
+     "games": 10,
+     "wins": 6,
+     "kda": 5.3
+    },
+    "Camille": {
+     "games": 10,
+     "wins": 6,
+     "kda": 2
+    },
+    "Rell": {
+     "games": 8,
+     "wins": 5,
+     "kda": 3.3
+    },
+    "Shen": {
+     "games": 8,
+     "wins": 4,
+     "kda": 2.8
+    },
+    "Renata": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.1
+    },
+    "Nami": {
+     "games": 4,
+     "wins": 3,
+     "kda": 5.6
+    },
+    "Pyke": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4.5
+    },
+    "Leona": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Blitzcrank": {
+     "games": 2,
+     "wins": 2,
+     "kda": 14.5
+    },
+    "Poppy": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Neeko": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6.3
+    },
+    "Braum": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    }
+   },
+   "stats": {
+    "games": 161,
+    "winRate": 61.5,
+    "kda": 4,
+    "kills": 1,
+    "deaths": 3.3,
+    "assists": 12.2,
+    "csm": 1.2,
+    "gpm": 281,
+    "kp": 74.3,
+    "dmgPct": 7.3,
+    "goldPct": 13.9,
+    "dpm": 213,
+    "vspm": 4.25,
+    "gd15": 91,
+    "csd15": 4,
+    "xpd15": -9,
+    "fb": 30.4,
+    "fbVictim": 7.5,
+    "solo": 0.037
+   },
+   "sampleSize": 161,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/DplusKia/status/2124829090662523220",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Delight",
+   "golId": "3411",
+   "eccentricity": 37,
+   "traitBias": {
+    "temper": 0,
+    "resilience": 5,
+    "ambition": -6,
+    "ego": -8
+   }
+  },
+  {
+   "id": "NS-TOP",
+   "ign": "Kingen",
+   "team": "NS",
+   "role": "TOP",
+   "overall": 74,
+   "attrs": {
+    "laning": 72,
+    "teamfight": 76,
+    "macro": 68,
+    "mechanics": 73,
+    "mental": 74,
+    "consistency": 68,
+    "aggression": 73
+   },
+   "pool": {
+    "Rumble": 75,
+    "Sion": 66,
+    "Gnar": 75,
+    "Ambessa": 68,
+    "Jayce": 62,
+    "Renekton": 68,
+    "Olaf": 69,
+    "KSante": 62,
+    "Zaahen": 70,
+    "Yorick": 50,
+    "Galio": 55,
+    "Gwen": 54,
+    "Kled": 68,
+    "Varus": 61,
+    "Camille": 57,
+    "Jax": 46,
+    "DrMundo": 45,
+    "Anivia": 52,
+    "Vayne": 46,
+    "Gragas": 46,
+    "Aatrox": 56,
+    "Gangplank": 45,
+    "RekSai": 60
+   },
+   "poolStats": {
+    "Rumble": {
+     "games": 16,
+     "wins": 8,
+     "kda": 2.8
+    },
+    "Sion": {
+     "games": 16,
+     "wins": 4,
+     "kda": 2.6
+    },
+    "Gnar": {
+     "games": 15,
+     "wins": 8,
+     "kda": 2.6
+    },
+    "Ambessa": {
+     "games": 14,
+     "wins": 5,
+     "kda": 2.3
+    },
+    "Jayce": {
+     "games": 13,
+     "wins": 3,
+     "kda": 1.3
+    },
+    "Renekton": {
+     "games": 9,
+     "wins": 4,
+     "kda": 2.2
+    },
+    "Olaf": {
+     "games": 6,
+     "wins": 4,
+     "kda": 2.3
+    },
+    "KSante": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.5
+    },
+    "Zaahen": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4.6
+    },
+    "Yorick": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1.7
+    },
+    "Galio": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.6
+    },
+    "Gwen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Kled": {
+     "games": 2,
+     "wins": 2,
+     "kda": 8
+    },
+    "Varus": {
+     "games": 2,
+     "wins": 2,
+     "kda": 2.9
+    },
+    "Camille": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7
+    },
+    "Jax": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "DrMundo": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 1,
+     "kda": 0.5
+    },
+    "Vayne": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Gragas": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5
+    },
+    "Gangplank": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.3
+    },
+    "RekSai": {
+     "games": 1,
+     "wins": 1,
+     "kda": 10
+    }
+   },
+   "stats": {
+    "games": 119,
+    "winRate": 42.9,
+    "kda": 2.4,
+    "kills": 2.9,
+    "deaths": 3.4,
+    "assists": 5.3,
+    "csm": 8.4,
+    "gpm": 393,
+    "kp": 51.1,
+    "dmgPct": 23.2,
+    "goldPct": 20.2,
+    "dpm": 701,
+    "vspm": 1.24,
+    "gd15": -112,
+    "csd15": -3,
+    "xpd15": -58,
+    "fb": 5.9,
+    "fbVictim": 10.9,
+    "solo": 0.361
+   },
+   "sampleSize": 119,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/ns_redforce/status/2122965531816841534",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Kingen",
+   "golId": "1229",
+   "eccentricity": 53,
+   "traitBias": {
+    "temper": 11,
+    "resilience": -11,
+    "ambition": 3,
+    "ego": -4
+   }
+  },
+  {
+   "id": "NS-JGL",
+   "ign": "Pyosik",
+   "team": "NS",
+   "role": "JGL",
+   "overall": 54,
+   "attrs": {
+    "laning": 54,
+    "teamfight": 59,
+    "macro": 59,
+    "mechanics": 54,
+    "mental": 66,
+    "consistency": 60,
+    "aggression": 59
+   },
+   "pool": {
+    "MonkeyKing": 66,
+    "LeeSin": 68,
+    "JarvanIV": 53,
+    "Vi": 51,
+    "Pantheon": 51,
+    "Naafiri": 60,
+    "Nocturne": 52,
+    "XinZhao": 44,
+    "DrMundo": 49,
+    "Jayce": 48,
+    "Sejuani": 45,
+    "Hecarim": 40,
+    "Ambessa": 50,
+    "Rammus": 41,
+    "Skarner": 40
+   },
+   "poolStats": {
+    "MonkeyKing": {
+     "games": 13,
+     "wins": 5,
+     "kda": 3.8
+    },
+    "LeeSin": {
+     "games": 12,
+     "wins": 6,
+     "kda": 3.3
+    },
+    "JarvanIV": {
+     "games": 10,
+     "wins": 1,
+     "kda": 2.1
+    },
+    "Vi": {
+     "games": 9,
+     "wins": 1,
+     "kda": 1.5
+    },
+    "Pantheon": {
+     "games": 6,
+     "wins": 1,
+     "kda": 2
+    },
+    "Naafiri": {
+     "games": 6,
+     "wins": 2,
+     "kda": 4.6
+    },
+    "Nocturne": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.6
+    },
+    "XinZhao": {
+     "games": 4,
+     "wins": 0,
+     "kda": 1.1
+    },
+    "DrMundo": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.3
+    },
+    "Jayce": {
+     "games": 2,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Sejuani": {
+     "games": 2,
+     "wins": 0,
+     "kda": 4.2
+    },
+    "Hecarim": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Ambessa": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.7
+    },
+    "Rammus": {
+     "games": 1,
+     "wins": 0,
+     "kda": 3.3
+    },
+    "Skarner": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    }
+   },
+   "stats": {
+    "games": 75,
+    "winRate": 26.7,
+    "kda": 2.6,
+    "kills": 2.7,
+    "deaths": 3.4,
+    "assists": 6,
+    "csm": 6.8,
+    "gpm": 370,
+    "kp": 72.1,
+    "dmgPct": 15.5,
+    "goldPct": 19.9,
+    "dpm": 402,
+    "vspm": 1.94,
+    "gd15": -127,
+    "csd15": 0,
+    "xpd15": -30,
+    "fb": 32,
+    "fbVictim": 13.3,
+    "solo": 0.107
+   },
+   "sampleSize": 75,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/NS_RedForce/status/2123373218912444889",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Pyosik",
+   "golId": "2664",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": 1,
+    "resilience": -12,
+    "ambition": -10,
+    "ego": -4
+   }
+  },
+  {
+   "id": "NS-MID",
+   "ign": "Calix",
+   "team": "NS",
+   "role": "MID",
+   "overall": 62,
+   "attrs": {
+    "laning": 65,
+    "teamfight": 61,
+    "macro": 61,
+    "mechanics": 59,
+    "mental": 73,
+    "consistency": 65,
+    "aggression": 65
+   },
+   "pool": {
+    "Azir": 68,
+    "Ryze": 66,
+    "Yone": 63,
+    "Taliyah": 69,
+    "Orianna": 54,
+    "Ahri": 58,
+    "Corki": 58,
+    "Galio": 63,
+    "Sylas": 57,
+    "Akali": 58,
+    "Annie": 48,
+    "Viktor": 43,
+    "Smolder": 42
+   },
+   "poolStats": {
+    "Azir": {
+     "games": 17,
+     "wins": 7,
+     "kda": 3.2
+    },
+    "Ryze": {
+     "games": 12,
+     "wins": 5,
+     "kda": 2.9
+    },
+    "Yone": {
+     "games": 11,
+     "wins": 4,
+     "kda": 2.4
+    },
+    "Taliyah": {
+     "games": 10,
+     "wins": 5,
+     "kda": 3.7
+    },
+    "Orianna": {
+     "games": 10,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Ahri": {
+     "games": 9,
+     "wins": 1,
+     "kda": 3.8
+    },
+    "Corki": {
+     "games": 7,
+     "wins": 2,
+     "kda": 2.3
+    },
+    "Galio": {
+     "games": 7,
+     "wins": 3,
+     "kda": 3.5
+    },
+    "Sylas": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.3
+    },
+    "Akali": {
+     "games": 5,
+     "wins": 1,
+     "kda": 5
+    },
+    "Annie": {
+     "games": 5,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "Viktor": {
+     "games": 2,
+     "wins": 0,
+     "kda": 0.4
+    },
+    "Smolder": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.5
+    }
+   },
+   "stats": {
+    "games": 102,
+    "winRate": 30.4,
+    "kda": 2.8,
+    "kills": 2.9,
+    "deaths": 2.7,
+    "assists": 4.5,
+    "csm": 8.8,
+    "gpm": 406,
+    "kp": 61.2,
+    "dmgPct": 23.9,
+    "goldPct": 22.6,
+    "dpm": 615,
+    "vspm": 1.13,
+    "gd15": -9,
+    "csd15": 0,
+    "xpd15": 45,
+    "fb": 21.6,
+    "fbVictim": 10.8,
+    "solo": 0.294
+   },
+   "sampleSize": 102,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/ns_redforce/status/2122965531816841534",
+   "placeholder": false,
+   "statsSeason": "S15",
+   "noRecord": false,
+   "clShare": 0.205,
+   "lpPage": "Calix (Syun Hyun-bin)",
+   "golId": "5058",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": 3,
+    "resilience": -2,
+    "ambition": 7,
+    "ego": 1
+   }
+  },
+  {
+   "id": "NS-ADC",
+   "ign": "Deft",
+   "team": "NS",
+   "role": "ADC",
+   "overall": 75,
+   "attrs": {
+    "laning": 72,
+    "teamfight": 77,
+    "macro": 77,
+    "mechanics": 76,
+    "mental": 72,
+    "consistency": 70,
+    "aggression": 73
+   },
+   "pool": {
+    "Kalista": 82,
+    "Ezreal": 77,
+    "Senna": 87,
+    "Ashe": 64,
+    "Varus": 68,
+    "MissFortune": 57,
+    "Zeri": 65,
+    "Jinx": 61,
+    "Lucian": 66,
+    "Smolder": 56,
+    "Jhin": 73,
+    "Caitlyn": 64,
+    "Draven": 48,
+    "Xayah": 48,
+    "Kaisa": 56,
+    "Ziggs": 71,
+    "Aphelios": 53,
+    "Sivir": 47,
+    "Nilah": 45,
+    "Seraphine": 54
+   },
+   "poolStats": {
+    "Kalista": {
+     "games": 15,
+     "wins": 11,
+     "kda": 5.4
+    },
+    "Ezreal": {
+     "games": 14,
+     "wins": 8,
+     "kda": 5.6
+    },
+    "Senna": {
+     "games": 10,
+     "wins": 8,
+     "kda": 13
+    },
+    "Ashe": {
+     "games": 8,
+     "wins": 3,
+     "kda": 3.2
+    },
+    "Varus": {
+     "games": 8,
+     "wins": 4,
+     "kda": 4.1
+    },
+    "MissFortune": {
+     "games": 7,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Zeri": {
+     "games": 6,
+     "wins": 3,
+     "kda": 3.4
+    },
+    "Jinx": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.6
+    },
+    "Lucian": {
+     "games": 4,
+     "wins": 3,
+     "kda": 4.7
+    },
+    "Smolder": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.1
+    },
+    "Jhin": {
+     "games": 4,
+     "wins": 3,
+     "kda": 11.2
+    },
+    "Caitlyn": {
+     "games": 3,
+     "wins": 2,
+     "kda": 7.5
+    },
+    "Draven": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1
+    },
+    "Xayah": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1.1
+    },
+    "Kaisa": {
+     "games": 3,
+     "wins": 1,
+     "kda": 4.5
+    },
+    "Ziggs": {
+     "games": 3,
+     "wins": 3,
+     "kda": 9.7
+    },
+    "Aphelios": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.4
+    },
+    "Sivir": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Nilah": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.6
+    },
+    "Seraphine": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5
+    }
+   },
+   "stats": {
+    "games": 105,
+    "winRate": 52.4,
+    "kda": 4.5,
+    "kills": 3.8,
+    "deaths": 2.2,
+    "assists": 5.8,
+    "csm": 8.8,
+    "gpm": 426,
+    "kp": 69.8,
+    "dmgPct": 29,
+    "goldPct": 23.4,
+    "dpm": 695,
+    "vspm": 1.59,
+    "gd15": 86,
+    "csd15": 1,
+    "xpd15": -38,
+    "fb": 28.6,
+    "fbVictim": 8.6,
+    "solo": 0.067
+   },
+   "sampleSize": 105,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/NS_RedForce/status/2123373218912444889",
+   "placeholder": false,
+   "statsSeason": "S14",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Deft",
+   "golId": "44",
+   "traitBias": {
+    "temper": -11,
+    "resilience": 3,
+    "ambition": -3,
+    "ego": 10
+   }
+  },
+  {
+   "id": "NS-SUP",
+   "ign": "Andil",
+   "team": "NS",
+   "role": "SUP",
+   "overall": 54,
+   "attrs": {
+    "laning": 56,
+    "teamfight": 60,
+    "macro": 55,
+    "mechanics": 56,
+    "mental": 54,
+    "consistency": 63,
+    "aggression": 58
+   },
+   "pool": {
+    "Nautilus": 64,
+    "Bard": 68,
+    "Karma": 65,
+    "Neeko": 60,
+    "Alistar": 65,
+    "Lulu": 60,
+    "Shen": 64,
+    "Leona": 48,
+    "Poppy": 55,
+    "Milio": 61,
+    "Camille": 54,
+    "Rakan": 49,
+    "Anivia": 42,
+    "Braum": 50,
+    "Nami": 42,
+    "Renata": 53,
+    "Seraphine": 50,
+    "Sona": 55,
+    "Lux": 41,
+    "Rell": 40
+   },
+   "poolStats": {
+    "Nautilus": {
+     "games": 21,
+     "wins": 8,
+     "kda": 2.3
+    },
+    "Bard": {
+     "games": 14,
+     "wins": 7,
+     "kda": 2.9
+    },
+    "Karma": {
+     "games": 13,
+     "wins": 5,
+     "kda": 3.5
+    },
+    "Neeko": {
+     "games": 10,
+     "wins": 4,
+     "kda": 1.7
+    },
+    "Alistar": {
+     "games": 10,
+     "wins": 5,
+     "kda": 2.9
+    },
+    "Lulu": {
+     "games": 7,
+     "wins": 2,
+     "kda": 4.2
+    },
+    "Shen": {
+     "games": 7,
+     "wins": 4,
+     "kda": 3.2
+    },
+    "Leona": {
+     "games": 4,
+     "wins": 1,
+     "kda": 1.2
+    },
+    "Poppy": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.3
+    },
+    "Milio": {
+     "games": 4,
+     "wins": 2,
+     "kda": 5.9
+    },
+    "Camille": {
+     "games": 4,
+     "wins": 2,
+     "kda": 1.9
+    },
+    "Rakan": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2
+    },
+    "Anivia": {
+     "games": 3,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Braum": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.5
+    },
+    "Nami": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "Renata": {
+     "games": 2,
+     "wins": 1,
+     "kda": 6.3
+    },
+    "Seraphine": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.4
+    },
+    "Sona": {
+     "games": 1,
+     "wins": 1,
+     "kda": 19
+    },
+    "Lux": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Rell": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.5
+    }
+   },
+   "stats": {
+    "games": 115,
+    "winRate": 40.9,
+    "kda": 2.6,
+    "kills": 0.7,
+    "deaths": 4.2,
+    "assists": 10.3,
+    "csm": 1,
+    "gpm": 256,
+    "kp": 73.4,
+    "dmgPct": 8.3,
+    "goldPct": 13.5,
+    "dpm": 231,
+    "vspm": 3.82,
+    "gd15": -162,
+    "csd15": -1,
+    "xpd15": -62,
+    "fb": 29.6,
+    "fbVictim": 17.4,
+    "solo": 0.043
+   },
+   "sampleSize": 115,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/NS_RedForce/status/2123373218912444889",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Andil",
+   "golId": "4938",
+   "eccentricity": 29,
+   "traitBias": {
+    "temper": 12,
+    "resilience": -12,
+    "ambition": -9,
+    "ego": -4
+   }
+  },
+  {
+   "id": "BNK-TOP",
+   "ign": "Thanatos",
+   "team": "BNK",
+   "role": "TOP",
+   "overall": 73,
+   "attrs": {
+    "laning": 79,
+    "teamfight": 72,
+    "macro": 70,
+    "mechanics": 61,
+    "mental": 82,
+    "consistency": 78,
+    "aggression": 64
+   },
+   "pool": {
+    "Renekton": 69,
+    "KSante": 71,
+    "Rumble": 73,
+    "Gnar": 84,
+    "Ambessa": 66,
+    "Sion": 77,
+    "Aurora": 70,
+    "RekSai": 72,
+    "Gwen": 65,
+    "Camille": 61,
+    "Olaf": 60,
+    "Varus": 53,
+    "Jayce": 55,
+    "Aatrox": 58,
+    "Malphite": 48,
+    "Zaahen": 60,
+    "TwistedFate": 45,
+    "Corki": 48,
+    "Yorick": 55,
+    "Ornn": 53,
+    "Vayne": 53,
+    "Kennen": 51
+   },
+   "poolStats": {
+    "Renekton": {
+     "games": 18,
+     "wins": 8,
+     "kda": 1.9
+    },
+    "KSante": {
+     "games": 17,
+     "wins": 8,
+     "kda": 2.6
+    },
+    "Rumble": {
+     "games": 16,
+     "wins": 8,
+     "kda": 3.2
+    },
+    "Gnar": {
+     "games": 14,
+     "wins": 11,
+     "kda": 4.7
+    },
+    "Ambessa": {
+     "games": 8,
+     "wins": 4,
+     "kda": 2
+    },
+    "Sion": {
+     "games": 6,
+     "wins": 4,
+     "kda": 11.2
+    },
+    "Aurora": {
+     "games": 5,
+     "wins": 4,
+     "kda": 3.5
+    },
+    "RekSai": {
+     "games": 4,
+     "wins": 3,
+     "kda": 7.6
+    },
+    "Gwen": {
+     "games": 4,
+     "wins": 3,
+     "kda": 2.8
+    },
+    "Camille": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.3
+    },
+    "Olaf": {
+     "games": 3,
+     "wins": 2,
+     "kda": 2.7
+    },
+    "Varus": {
+     "games": 2,
+     "wins": 1,
+     "kda": 1.6
+    },
+    "Jayce": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.8
+    },
+    "Aatrox": {
+     "games": 2,
+     "wins": 1,
+     "kda": 7
+    },
+    "Malphite": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Zaahen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 9
+    },
+    "TwistedFate": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.3
+    },
+    "Corki": {
+     "games": 1,
+     "wins": 0,
+     "kda": 5
+    },
+    "Yorick": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    },
+    "Ornn": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    },
+    "Vayne": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    },
+    "Kennen": {
+     "games": 1,
+     "wins": 1,
+     "kda": 0.3
+    }
+   },
+   "stats": {
+    "games": 116,
+    "winRate": 56,
+    "kda": 3.1,
+    "kills": 2.7,
+    "deaths": 2.4,
+    "assists": 4.7,
+    "csm": 8.8,
+    "gpm": 397,
+    "kp": 54.3,
+    "dmgPct": 22.3,
+    "goldPct": 20.4,
+    "dpm": 585,
+    "vspm": 1.34,
+    "gd15": 244,
+    "csd15": 10,
+    "xpd15": 223,
+    "fb": 14.7,
+    "fbVictim": 4.3,
+    "solo": 0.267
+   },
+   "sampleSize": 116,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/BNKFEARXLoL/status/2125499742805266442",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Thanatos (Park Seung-gyu)",
+   "golId": "3434",
+   "traitBias": {
+    "temper": -10,
+    "resilience": 11,
+    "ambition": 1,
+    "ego": 1
+   }
+  },
+  {
+   "id": "BNK-JGL",
+   "ign": "Vincenzo",
+   "team": "BNK",
+   "role": "JGL",
+   "overall": 68,
+   "attrs": {
+    "laning": 67,
+    "teamfight": 65,
+    "macro": 67,
+    "mechanics": 66,
+    "mental": 64,
+    "consistency": 71,
+    "aggression": 63
+   },
+   "pool": {
+    "Vi": 74,
+    "XinZhao": 75,
+    "Viego": 66,
+    "MonkeyKing": 83,
+    "Skarner": 68,
+    "Sejuani": 61,
+    "Lillia": 77,
+    "Nocturne": 55,
+    "Trundle": 73,
+    "JarvanIV": 60,
+    "Poppy": 70,
+    "Pantheon": 66,
+    "Ambessa": 67,
+    "Kindred": 61,
+    "Zyra": 54,
+    "Naafiri": 44,
+    "LeeSin": 52,
+    "Maokai": 45,
+    "Ivern": 44,
+    "Sylas": 50
+   },
+   "poolStats": {
+    "Vi": {
+     "games": 16,
+     "wins": 10,
+     "kda": 3.1
+    },
+    "XinZhao": {
+     "games": 15,
+     "wins": 9,
+     "kda": 4.4
+    },
+    "Viego": {
+     "games": 14,
+     "wins": 5,
+     "kda": 3.6
+    },
+    "MonkeyKing": {
+     "games": 14,
+     "wins": 11,
+     "kda": 6
+    },
+    "Skarner": {
+     "games": 10,
+     "wins": 5,
+     "kda": 3.3
+    },
+    "Sejuani": {
+     "games": 10,
+     "wins": 3,
+     "kda": 2.6
+    },
+    "Lillia": {
+     "games": 9,
+     "wins": 7,
+     "kda": 5.1
+    },
+    "Nocturne": {
+     "games": 7,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Trundle": {
+     "games": 7,
+     "wins": 5,
+     "kda": 5.3
+    },
+    "JarvanIV": {
+     "games": 6,
+     "wins": 2,
+     "kda": 3.6
+    },
+    "Poppy": {
+     "games": 5,
+     "wins": 4,
+     "kda": 5.4
+    },
+    "Pantheon": {
+     "games": 4,
+     "wins": 3,
+     "kda": 5.5
+    },
+    "Ambessa": {
+     "games": 4,
+     "wins": 3,
+     "kda": 6.9
+    },
+    "Kindred": {
+     "games": 2,
+     "wins": 2,
+     "kda": 7
+    },
+    "Zyra": {
+     "games": 2,
+     "wins": 1,
+     "kda": 5.5
+    },
+    "Naafiri": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "LeeSin": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4
+    },
+    "Maokai": {
+     "games": 1,
+     "wins": 0,
+     "kda": 3.4
+    },
+    "Ivern": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Sylas": {
+     "games": 1,
+     "wins": 1,
+     "kda": 1.6
+    }
+   },
+   "stats": {
+    "games": 130,
+    "winRate": 56.2,
+    "kda": 3.9,
+    "kills": 3.5,
+    "deaths": 2.9,
+    "assists": 8,
+    "csm": 6.8,
+    "gpm": 382,
+    "kp": 73.7,
+    "dmgPct": 16,
+    "goldPct": 20,
+    "dpm": 441,
+    "vspm": 1.55,
+    "gd15": -13,
+    "csd15": 0,
+    "xpd15": 40,
+    "fb": 26.9,
+    "fbVictim": 10,
+    "solo": 0.092
+   },
+   "sampleSize": 130,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/BNKFEARXLoL/status/2122963019109945538",
+   "placeholder": false,
+   "statsSeason": "S15",
+   "noRecord": false,
+   "clShare": 0.808,
+   "lpPage": "Vincenzo (Ha Seung-min)",
+   "golId": "4942",
+   "eccentricity": 51,
+   "traitBias": {
+    "temper": -7,
+    "resilience": -4,
+    "ambition": -6,
+    "ego": -12
+   }
+  },
+  {
+   "id": "BNK-MID",
+   "ign": "VicLa",
+   "team": "BNK",
+   "role": "MID",
+   "overall": 64,
+   "attrs": {
+    "laning": 64,
+    "teamfight": 67,
+    "macro": 64,
+    "mechanics": 67,
+    "mental": 60,
+    "consistency": 67,
+    "aggression": 57
+   },
+   "pool": {
+    "Ryze": 69,
+    "Ahri": 78,
+    "Taliyah": 64,
+    "Syndra": 64,
+    "Annie": 72,
+    "Viktor": 69,
+    "Galio": 57,
+    "Azir": 68,
+    "Orianna": 74,
+    "Akali": 49,
+    "Cassiopeia": 78,
+    "Mel": 54,
+    "Aurora": 57,
+    "TwistedFate": 58,
+    "Sylas": 57,
+    "Lissandra": 61,
+    "Locke": 60,
+    "Anivia": 51,
+    "Hwei": 58,
+    "Zoe": 42,
+    "Yone": 51,
+    "Tristana": 43,
+    "Jayce": 50
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 19,
+     "wins": 9,
+     "kda": 2.6
+    },
+    "Ahri": {
+     "games": 13,
+     "wins": 8,
+     "kda": 5.4
+    },
+    "Taliyah": {
+     "games": 11,
+     "wins": 4,
+     "kda": 2.9
+    },
+    "Syndra": {
+     "games": 10,
+     "wins": 4,
+     "kda": 2.3
+    },
+    "Annie": {
+     "games": 10,
+     "wins": 7,
+     "kda": 2.4
+    },
+    "Viktor": {
+     "games": 10,
+     "wins": 5,
+     "kda": 3.8
+    },
+    "Galio": {
+     "games": 9,
+     "wins": 2,
+     "kda": 1.5
+    },
+    "Azir": {
+     "games": 9,
+     "wins": 5,
+     "kda": 2.9
+    },
+    "Orianna": {
+     "games": 8,
+     "wins": 5,
+     "kda": 5.9
+    },
+    "Akali": {
+     "games": 6,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Cassiopeia": {
+     "games": 6,
+     "wins": 6,
+     "kda": 5.3
+    },
+    "Mel": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.5
+    },
+    "Aurora": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.3
+    },
+    "TwistedFate": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.9
+    },
+    "Sylas": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2
+    },
+    "Lissandra": {
+     "games": 3,
+     "wins": 2,
+     "kda": 5.1
+    },
+    "Locke": {
+     "games": 2,
+     "wins": 2,
+     "kda": 5.8
+    },
+    "Anivia": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2
+    },
+    "Hwei": {
+     "games": 2,
+     "wins": 1,
+     "kda": 9
+    },
+    "Zoe": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Yone": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4
+    },
+    "Tristana": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    },
+    "Jayce": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    }
+   },
+   "stats": {
+    "games": 141,
+    "winRate": 49.6,
+    "kda": 3,
+    "kills": 3.5,
+    "deaths": 3.3,
+    "assists": 6.2,
+    "csm": 9,
+    "gpm": 406,
+    "kp": 62.7,
+    "dmgPct": 25,
+    "goldPct": 20.9,
+    "dpm": 709,
+    "vspm": 1.19,
+    "gd15": -107,
+    "csd15": 1,
+    "xpd15": 42,
+    "fb": 18.4,
+    "fbVictim": 16.3,
+    "solo": 0.241
+   },
+   "sampleSize": 141,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/bnkfearxlol/status/2122487767267721678",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "VicLa",
+   "golId": "3326",
+   "eccentricity": 21,
+   "traitBias": {
+    "temper": 9,
+    "resilience": -12,
+    "ambition": 2,
+    "ego": 4
+   }
+  },
+  {
+   "id": "BNK-ADC",
+   "ign": "Noah",
+   "team": "BNK",
+   "role": "ADC",
+   "overall": 61,
+   "attrs": {
+    "laning": 51,
+    "teamfight": 76,
+    "macro": 81,
+    "mechanics": 50,
+    "mental": 62,
+    "consistency": 56,
+    "aggression": 52
+   },
+   "pool": {
+    "Ezreal": 72,
+    "Ashe": 64,
+    "Kaisa": 73,
+    "Varus": 68,
+    "Lucian": 58,
+    "Jhin": 52,
+    "Aphelios": 52,
+    "Corki": 50,
+    "Caitlyn": 58,
+    "Yunara": 49,
+    "Xayah": 43,
+    "Ziggs": 54,
+    "MissFortune": 41,
+    "Mel": 42,
+    "Vayne": 41
+   },
+   "poolStats": {
+    "Ezreal": {
+     "games": 11,
+     "wins": 6,
+     "kda": 4.2
+    },
+    "Ashe": {
+     "games": 7,
+     "wins": 4,
+     "kda": 2.5
+    },
+    "Kaisa": {
+     "games": 6,
+     "wins": 5,
+     "kda": 4.9
+    },
+    "Varus": {
+     "games": 6,
+     "wins": 4,
+     "kda": 4.1
+    },
+    "Lucian": {
+     "games": 5,
+     "wins": 2,
+     "kda": 3.1
+    },
+    "Jhin": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.4
+    },
+    "Aphelios": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.2
+    },
+    "Corki": {
+     "games": 4,
+     "wins": 1,
+     "kda": 1.1
+    },
+    "Caitlyn": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.6
+    },
+    "Yunara": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.1
+    },
+    "Xayah": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Ziggs": {
+     "games": 1,
+     "wins": 1,
+     "kda": 10
+    },
+    "MissFortune": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Mel": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Vayne": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.3
+    }
+   },
+   "stats": {
+    "games": 58,
+    "winRate": 48.3,
+    "kda": 2.9,
+    "kills": 3.6,
+    "deaths": 2.9,
+    "assists": 4.9,
+    "csm": 9.7,
+    "gpm": 466,
+    "kp": 64.6,
+    "dmgPct": 28.2,
+    "goldPct": 24.3,
+    "dpm": 724,
+    "vspm": 1.44,
+    "gd15": -265,
+    "csd15": -2,
+    "xpd15": -137,
+    "fb": 20.7,
+    "fbVictim": 12.1,
+    "solo": 0.086
+   },
+   "sampleSize": 58,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/BNKFEARXLoL/status/2123687797978497254",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Noah (Oh Hyeon-taek)",
+   "golId": "3320",
+   "traitBias": {
+    "temper": -1,
+    "resilience": -7,
+    "ambition": -1,
+    "ego": -2
+   }
+  },
+  {
+   "id": "BNK-SUP",
+   "ign": "미정",
+   "team": "BNK",
+   "role": "SUP",
+   "overall": 73,
+   "attrs": {
+    "laning": 73,
+    "teamfight": 73,
+    "macro": 76,
+    "mechanics": 76,
+    "mental": 70,
+    "consistency": 67,
+    "aggression": 70
+   },
+   "pool": {
+    "Bard": 65,
+    "Lulu": 65,
+    "Neeko": 65,
+    "Milio": 65,
+    "Karma": 65,
+    "Alistar": 65,
+    "Nautilus": 65,
+    "Seraphine": 65
+   },
+   "poolStats": {},
+   "stats": null,
+   "sampleSize": 0,
+   "form": 50,
+   "confirmed": false,
+   "rosterSource": "no player announced",
+   "placeholder": true,
+   "statsSeason": null,
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": null,
+   "golId": null
+  },
+  {
+   "id": "DNS-TOP",
+   "ign": "DuDu",
+   "team": "DNS",
+   "role": "TOP",
+   "overall": 72,
+   "attrs": {
+    "laning": 72,
+    "teamfight": 75,
+    "macro": 65,
+    "mechanics": 69,
+    "mental": 75,
+    "consistency": 68,
+    "aggression": 78
+   },
+   "pool": {
+    "Ambessa": 68,
+    "Rumble": 69,
+    "KSante": 75,
+    "Yorick": 76,
+    "Renekton": 60,
+    "Olaf": 71,
+    "Gwen": 65,
+    "Gnar": 52,
+    "Sion": 51,
+    "RekSai": 57,
+    "Jayce": 64,
+    "Jax": 56,
+    "Zaahen": 60,
+    "Sylas": 56,
+    "Kennen": 53,
+    "Tristana": 68,
+    "Varus": 45,
+    "Aatrox": 45,
+    "Vayne": 55,
+    "Camille": 52
+   },
+   "poolStats": {
+    "Ambessa": {
+     "games": 18,
+     "wins": 5,
+     "kda": 3.1
+    },
+    "Rumble": {
+     "games": 15,
+     "wins": 6,
+     "kda": 2.2
+    },
+    "KSante": {
+     "games": 11,
+     "wins": 6,
+     "kda": 3.5
+    },
+    "Yorick": {
+     "games": 10,
+     "wins": 6,
+     "kda": 3.8
+    },
+    "Renekton": {
+     "games": 9,
+     "wins": 2,
+     "kda": 1.5
+    },
+    "Olaf": {
+     "games": 8,
+     "wins": 5,
+     "kda": 2.6
+    },
+    "Gwen": {
+     "games": 7,
+     "wins": 3,
+     "kda": 2.4
+    },
+    "Gnar": {
+     "games": 7,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Sion": {
+     "games": 5,
+     "wins": 0,
+     "kda": 1.6
+    },
+    "RekSai": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.5
+    },
+    "Jayce": {
+     "games": 5,
+     "wins": 3,
+     "kda": 2.2
+    },
+    "Jax": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.6
+    },
+    "Zaahen": {
+     "games": 4,
+     "wins": 2,
+     "kda": 2.3
+    },
+    "Sylas": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.8
+    },
+    "Kennen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2
+    },
+    "Tristana": {
+     "games": 2,
+     "wins": 2,
+     "kda": 13.5
+    },
+    "Varus": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Vayne": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.5
+    },
+    "Camille": {
+     "games": 1,
+     "wins": 1,
+     "kda": 1.3
+    }
+   },
+   "stats": {
+    "games": 120,
+    "winRate": 39.2,
+    "kda": 2.5,
+    "kills": 2.7,
+    "deaths": 2.8,
+    "assists": 4.3,
+    "csm": 8.9,
+    "gpm": 401,
+    "kp": 48.8,
+    "dmgPct": 24.3,
+    "goldPct": 21,
+    "dpm": 644,
+    "vspm": 1.39,
+    "gd15": 192,
+    "csd15": 4,
+    "xpd15": 160,
+    "fb": 9.2,
+    "fbVictim": 5,
+    "solo": 0.392
+   },
+   "sampleSize": 120,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/soopers_lol/status/2122555710232039426",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "DuDu (Lee Dong-ju)",
+   "golId": "3082",
+   "eccentricity": 9,
+   "traitBias": {
+    "temper": 1,
+    "resilience": 8,
+    "ambition": 12,
+    "ego": 5
+   }
+  },
+  {
+   "id": "DNS-JGL",
+   "ign": "Cuzz",
+   "team": "DNS",
+   "role": "JGL",
+   "overall": 78,
+   "attrs": {
+    "laning": 75,
+    "teamfight": 76,
+    "macro": 79,
+    "mechanics": 76,
+    "mental": 76,
+    "consistency": 71,
+    "aggression": 74
+   },
+   "pool": {
+    "Pantheon": 75,
+    "JarvanIV": 80,
+    "MonkeyKing": 58,
+    "Nocturne": 78,
+    "Vi": 65,
+    "XinZhao": 71,
+    "Skarner": 73,
+    "Naafiri": 68,
+    "Trundle": 75,
+    "LeeSin": 58,
+    "Qiyana": 66,
+    "Chogath": 54,
+    "DrMundo": 64,
+    "Jayce": 46,
+    "Poppy": 55,
+    "Aatrox": 47,
+    "Malphite": 47,
+    "Jax": 56,
+    "Sejuani": 50
+   },
+   "poolStats": {
+    "Pantheon": {
+     "games": 21,
+     "wins": 10,
+     "kda": 3.4
+    },
+    "JarvanIV": {
+     "games": 12,
+     "wins": 8,
+     "kda": 4.4
+    },
+    "MonkeyKing": {
+     "games": 11,
+     "wins": 1,
+     "kda": 1.7
+    },
+    "Nocturne": {
+     "games": 11,
+     "wins": 7,
+     "kda": 4
+    },
+    "Vi": {
+     "games": 10,
+     "wins": 3,
+     "kda": 2.5
+    },
+    "XinZhao": {
+     "games": 10,
+     "wins": 5,
+     "kda": 2.8
+    },
+    "Skarner": {
+     "games": 10,
+     "wins": 5,
+     "kda": 3.8
+    },
+    "Naafiri": {
+     "games": 9,
+     "wins": 4,
+     "kda": 2.6
+    },
+    "Trundle": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.4
+    },
+    "LeeSin": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.9
+    },
+    "Qiyana": {
+     "games": 2,
+     "wins": 2,
+     "kda": 8
+    },
+    "Chogath": {
+     "games": 2,
+     "wins": 1,
+     "kda": 1.7
+    },
+    "DrMundo": {
+     "games": 2,
+     "wins": 2,
+     "kda": 5.3
+    },
+    "Jayce": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.5
+    },
+    "Poppy": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Malphite": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Jax": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.5
+    },
+    "Sejuani": {
+     "games": 1,
+     "wins": 0,
+     "kda": 7
+    }
+   },
+   "stats": {
+    "games": 120,
+    "winRate": 47.5,
+    "kda": 3.2,
+    "kills": 2.9,
+    "deaths": 3.1,
+    "assists": 7.1,
+    "csm": 6.6,
+    "gpm": 378,
+    "kp": 71.2,
+    "dmgPct": 16.7,
+    "goldPct": 19.7,
+    "dpm": 435,
+    "vspm": 1.96,
+    "gd15": 3,
+    "csd15": -2,
+    "xpd15": -124,
+    "fb": 33.3,
+    "fbVictim": 6.7,
+    "solo": 0.067
+   },
+   "sampleSize": 120,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/SOOPers_LoL/status/2122645987386864037",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Cuzz",
+   "golId": "983",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": -6,
+    "resilience": 5,
+    "ambition": -8,
+    "ego": 4
+   }
+  },
+  {
+   "id": "DNS-MID",
+   "ign": "Ucal",
+   "team": "DNS",
+   "role": "MID",
+   "overall": 70,
+   "attrs": {
+    "laning": 71,
+    "teamfight": 70,
+    "macro": 66,
+    "mechanics": 66,
+    "mental": 80,
+    "consistency": 67,
+    "aggression": 75
+   },
+   "pool": {
+    "Ryze": 81,
+    "Orianna": 69,
+    "Aurora": 61,
+    "Annie": 74,
+    "Cassiopeia": 58,
+    "Azir": 59,
+    "Taliyah": 75,
+    "Syndra": 64,
+    "Viktor": 74,
+    "Mel": 55,
+    "Locke": 57,
+    "Galio": 55,
+    "Sylas": 54,
+    "Ahri": 46,
+    "Tristana": 44,
+    "TwistedFate": 45,
+    "Akali": 45
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 18,
+     "wins": 11,
+     "kda": 6.1
+    },
+    "Orianna": {
+     "games": 17,
+     "wins": 6,
+     "kda": 4
+    },
+    "Aurora": {
+     "games": 13,
+     "wins": 3,
+     "kda": 2.5
+    },
+    "Annie": {
+     "games": 13,
+     "wins": 7,
+     "kda": 4.5
+    },
+    "Cassiopeia": {
+     "games": 11,
+     "wins": 2,
+     "kda": 1.9
+    },
+    "Azir": {
+     "games": 8,
+     "wins": 2,
+     "kda": 2.5
+    },
+    "Taliyah": {
+     "games": 7,
+     "wins": 5,
+     "kda": 6.1
+    },
+    "Syndra": {
+     "games": 6,
+     "wins": 3,
+     "kda": 3.3
+    },
+    "Viktor": {
+     "games": 6,
+     "wins": 4,
+     "kda": 8.1
+    },
+    "Mel": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.3
+    },
+    "Locke": {
+     "games": 3,
+     "wins": 1,
+     "kda": 6.3
+    },
+    "Galio": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3.7
+    },
+    "Sylas": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.6
+    },
+    "Ahri": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2
+    },
+    "Tristana": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "TwistedFate": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    },
+    "Akali": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    }
+   },
+   "stats": {
+    "games": 116,
+    "winRate": 40.5,
+    "kda": 3.7,
+    "kills": 4.2,
+    "deaths": 2.6,
+    "assists": 5.6,
+    "csm": 9.4,
+    "gpm": 413,
+    "kp": 66.9,
+    "dmgPct": 24,
+    "goldPct": 21.7,
+    "dpm": 669,
+    "vspm": 1.24,
+    "gd15": -60,
+    "csd15": -1,
+    "xpd15": -34,
+    "fb": 19,
+    "fbVictim": 6.9,
+    "solo": 0.19
+   },
+   "sampleSize": 116,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/SOOPers_LoL/status/2123008346878013600",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Ucal",
+   "golId": "1504",
+   "eccentricity": 35,
+   "traitBias": {
+    "temper": -5,
+    "resilience": 2,
+    "ambition": 1,
+    "ego": -2
+   }
+  },
+  {
+   "id": "DNS-ADC",
+   "ign": "deokdam",
+   "team": "DNS",
+   "role": "ADC",
+   "overall": 60,
+   "attrs": {
+    "laning": 55,
+    "teamfight": 66,
+    "macro": 60,
+    "mechanics": 64,
+    "mental": 61,
+    "consistency": 67,
+    "aggression": 63
+   },
+   "pool": {
+    "Jhin": 68,
+    "Yunara": 63,
+    "Corki": 60,
+    "Ziggs": 70,
+    "Caitlyn": 71,
+    "Ezreal": 69,
+    "Sivir": 58,
+    "Ashe": 53,
+    "Kaisa": 58,
+    "Xayah": 63,
+    "MissFortune": 47,
+    "Kalista": 57,
+    "Varus": 59,
+    "Aphelios": 51,
+    "Lucian": 42,
+    "Syndra": 44,
+    "Viktor": 50,
+    "Taliyah": 51,
+    "Mel": 43,
+    "Senna": 43,
+    "Zeri": 41
+   },
+   "poolStats": {
+    "Jhin": {
+     "games": 15,
+     "wins": 6,
+     "kda": 3.5
+    },
+    "Yunara": {
+     "games": 12,
+     "wins": 4,
+     "kda": 2.8
+    },
+    "Corki": {
+     "games": 11,
+     "wins": 3,
+     "kda": 2.3
+    },
+    "Ziggs": {
+     "games": 11,
+     "wins": 6,
+     "kda": 3.7
+    },
+    "Caitlyn": {
+     "games": 11,
+     "wins": 7,
+     "kda": 2.8
+    },
+    "Ezreal": {
+     "games": 10,
+     "wins": 6,
+     "kda": 2.7
+    },
+    "Sivir": {
+     "games": 8,
+     "wins": 2,
+     "kda": 2.5
+    },
+    "Ashe": {
+     "games": 7,
+     "wins": 1,
+     "kda": 1.7
+    },
+    "Kaisa": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.3
+    },
+    "Xayah": {
+     "games": 4,
+     "wins": 3,
+     "kda": 3.5
+    },
+    "MissFortune": {
+     "games": 4,
+     "wins": 0,
+     "kda": 1.9
+    },
+    "Kalista": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.2
+    },
+    "Varus": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4.3
+    },
+    "Aphelios": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3
+    },
+    "Lucian": {
+     "games": 2,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Syndra": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2
+    },
+    "Viktor": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.1
+    },
+    "Taliyah": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.4
+    },
+    "Mel": {
+     "games": 1,
+     "wins": 0,
+     "kda": 3.7
+    },
+    "Senna": {
+     "games": 1,
+     "wins": 0,
+     "kda": 3.3
+    },
+    "Zeri": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.6
+    }
+   },
+   "stats": {
+    "games": 116,
+    "winRate": 40.5,
+    "kda": 2.8,
+    "kills": 3.7,
+    "deaths": 3.2,
+    "assists": 5.2,
+    "csm": 9.2,
+    "gpm": 464,
+    "kp": 62.4,
+    "dmgPct": 26.2,
+    "goldPct": 24.1,
+    "dpm": 705,
+    "vspm": 1.19,
+    "gd15": -429,
+    "csd15": -12,
+    "xpd15": -354,
+    "fb": 18.1,
+    "fbVictim": 19,
+    "solo": 0.181
+   },
+   "sampleSize": 116,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Deokdam",
+   "golId": "2508",
+   "eccentricity": 30,
+   "traitBias": {
+    "temper": 10,
+    "resilience": -12,
+    "ambition": -12,
+    "ego": -12
+   }
+  },
+  {
+   "id": "DNS-SUP",
+   "ign": "Bluffing",
+   "team": "DNS",
+   "role": "SUP",
+   "overall": 64,
+   "attrs": {
+    "laning": 61,
+    "teamfight": 68,
+    "macro": 66,
+    "mechanics": 64,
+    "mental": 64,
+    "consistency": 64,
+    "aggression": 62
+   },
+   "pool": {
+    "Bard": 66,
+    "Nautilus": 63,
+    "Neeko": 66,
+    "Milio": 71,
+    "Lulu": 64,
+    "Alistar": 68,
+    "Shen": 64,
+    "Camille": 52,
+    "Seraphine": 63,
+    "Rakan": 62,
+    "Leona": 62,
+    "Nami": 62,
+    "Thresh": 51,
+    "Braum": 44,
+    "Karma": 44,
+    "Rell": 44,
+    "Blitzcrank": 55,
+    "Renata": 42,
+    "Anivia": 43
+   },
+   "poolStats": {
+    "Bard": {
+     "games": 16,
+     "wins": 5,
+     "kda": 4.2
+    },
+    "Nautilus": {
+     "games": 11,
+     "wins": 4,
+     "kda": 2.7
+    },
+    "Neeko": {
+     "games": 11,
+     "wins": 5,
+     "kda": 3.1
+    },
+    "Milio": {
+     "games": 10,
+     "wins": 5,
+     "kda": 5.5
+    },
+    "Lulu": {
+     "games": 8,
+     "wins": 3,
+     "kda": 4.4
+    },
+    "Alistar": {
+     "games": 7,
+     "wins": 4,
+     "kda": 4.6
+    },
+    "Shen": {
+     "games": 6,
+     "wins": 3,
+     "kda": 4.4
+    },
+    "Camille": {
+     "games": 4,
+     "wins": 1,
+     "kda": 2.4
+    },
+    "Seraphine": {
+     "games": 4,
+     "wins": 3,
+     "kda": 3.8
+    },
+    "Rakan": {
+     "games": 4,
+     "wins": 2,
+     "kda": 6.3
+    },
+    "Leona": {
+     "games": 3,
+     "wins": 2,
+     "kda": 7.2
+    },
+    "Nami": {
+     "games": 3,
+     "wins": 2,
+     "kda": 7.2
+    },
+    "Thresh": {
+     "games": 3,
+     "wins": 1,
+     "kda": 2.2
+    },
+    "Braum": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Karma": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.7
+    },
+    "Rell": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1
+    },
+    "Blitzcrank": {
+     "games": 1,
+     "wins": 1,
+     "kda": 11
+    },
+    "Renata": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.2
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    }
+   },
+   "stats": {
+    "games": 99,
+    "winRate": 41.4,
+    "kda": 3.6,
+    "kills": 0.8,
+    "deaths": 3.2,
+    "assists": 10.8,
+    "csm": 1.1,
+    "gpm": 268,
+    "kp": 76.7,
+    "dmgPct": 9.5,
+    "goldPct": 14,
+    "dpm": 252,
+    "vspm": 4.17,
+    "gd15": 35,
+    "csd15": -1,
+    "xpd15": -52,
+    "fb": 29.3,
+    "fbVictim": 10.1,
+    "solo": 0.03
+   },
+   "sampleSize": 99,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "https://x.com/soopers_lol/status/2123355631793180874",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0.859,
+   "lpPage": "Bluffing",
+   "golId": "5935",
+   "eccentricity": 5,
+   "traitBias": {
+    "temper": -2,
+    "resilience": -1,
+    "ambition": 7,
+    "ego": 2
+   }
+  },
+  {
+   "id": "DRX-TOP",
+   "ign": "미정",
+   "team": "DRX",
+   "role": "TOP",
+   "overall": 70,
+   "attrs": {
+    "laning": 74,
+    "teamfight": 68,
+    "macro": 73,
+    "mechanics": 69,
+    "mental": 72,
+    "consistency": 66,
+    "aggression": 67
+   },
+   "pool": {
+    "Ambessa": 62,
+    "Jayce": 62,
+    "Rumble": 62,
+    "Gnar": 62,
+    "KSante": 62,
+    "Renekton": 62,
+    "Sion": 62,
+    "Olaf": 62
+   },
+   "poolStats": {},
+   "stats": null,
+   "sampleSize": 0,
+   "form": 50,
+   "confirmed": false,
+   "rosterSource": "no player announced",
+   "placeholder": true,
+   "statsSeason": null,
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": null,
+   "golId": null
+  },
+  {
+   "id": "DRX-JGL",
+   "ign": "미정",
+   "team": "DRX",
+   "role": "JGL",
+   "overall": 67,
+   "attrs": {
+    "laning": 66,
+    "teamfight": 66,
+    "macro": 72,
+    "mechanics": 68,
+    "mental": 60,
+    "consistency": 67,
+    "aggression": 67
+   },
+   "pool": {
+    "JarvanIV": 59,
+    "XinZhao": 59,
+    "Pantheon": 59,
+    "Vi": 59,
+    "LeeSin": 59,
+    "MonkeyKing": 59,
+    "Nocturne": 59,
+    "Naafiri": 59
+   },
+   "poolStats": {},
+   "stats": null,
+   "sampleSize": 0,
+   "form": 50,
+   "confirmed": false,
+   "rosterSource": "no player announced",
+   "placeholder": true,
+   "statsSeason": null,
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": null,
+   "golId": null
+  },
+  {
+   "id": "DRX-MID",
+   "ign": "미정",
+   "team": "DRX",
+   "role": "MID",
+   "overall": 66,
+   "attrs": {
+    "laning": 63,
+    "teamfight": 64,
+    "macro": 66,
+    "mechanics": 68,
+    "mental": 72,
+    "consistency": 63,
+    "aggression": 65
+   },
+   "pool": {
+    "Ryze": 58,
+    "Orianna": 58,
+    "Annie": 58,
+    "Taliyah": 58,
+    "Ahri": 58,
+    "Azir": 58,
+    "Cassiopeia": 58,
+    "Syndra": 58
+   },
+   "poolStats": {},
+   "stats": null,
+   "sampleSize": 0,
+   "form": 50,
+   "confirmed": false,
+   "rosterSource": "no player announced",
+   "placeholder": true,
+   "statsSeason": null,
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": null,
+   "golId": null
+  },
+  {
+   "id": "DRX-ADC",
+   "ign": "미정",
+   "team": "DRX",
+   "role": "ADC",
+   "overall": 69,
+   "attrs": {
+    "laning": 69,
+    "teamfight": 68,
+    "macro": 78,
+    "mechanics": 69,
+    "mental": 66,
+    "consistency": 68,
+    "aggression": 69
+   },
+   "pool": {
+    "Jhin": 61,
+    "Ezreal": 61,
+    "Yunara": 61,
+    "Caitlyn": 61,
+    "Lucian": 61,
+    "Ashe": 61,
+    "Corki": 61,
+    "Kalista": 61
+   },
+   "poolStats": {},
+   "stats": null,
+   "sampleSize": 0,
+   "form": 50,
+   "confirmed": false,
+   "rosterSource": "no player announced",
+   "placeholder": true,
+   "statsSeason": null,
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": null,
+   "golId": null
+  },
+  {
+   "id": "DRX-SUP",
+   "ign": "미정",
+   "team": "DRX",
+   "role": "SUP",
+   "overall": 71,
+   "attrs": {
+    "laning": 77,
+    "teamfight": 76,
+    "macro": 70,
+    "mechanics": 78,
+    "mental": 68,
+    "consistency": 68,
+    "aggression": 63
+   },
+   "pool": {
+    "Bard": 63,
+    "Lulu": 63,
+    "Neeko": 63,
+    "Milio": 63,
+    "Karma": 63,
+    "Alistar": 63,
+    "Nautilus": 63,
+    "Seraphine": 63
+   },
+   "poolStats": {},
+   "stats": null,
+   "sampleSize": 0,
+   "form": 50,
+   "confirmed": false,
+   "rosterSource": "no player announced",
+   "placeholder": true,
+   "statsSeason": null,
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": null,
+   "golId": null
+  },
+  {
+   "id": "BRO-TOP",
+   "ign": "Casting",
+   "team": "BRO",
+   "role": "TOP",
+   "overall": 73,
+   "attrs": {
+    "laning": 71,
+    "teamfight": 73,
+    "macro": 75,
+    "mechanics": 73,
+    "mental": 75,
+    "consistency": 72,
+    "aggression": 66
+   },
+   "pool": {
+    "Jayce": 74,
+    "Renekton": 58,
+    "Rumble": 67,
+    "Gnar": 68,
+    "Ambessa": 71,
+    "KSante": 60,
+    "Sion": 69,
+    "Olaf": 69,
+    "Zaahen": 67,
+    "Gwen": 77,
+    "Yorick": 62,
+    "Aatrox": 68,
+    "Anivia": 58,
+    "RekSai": 46,
+    "TwistedFate": 54,
+    "Vayne": 56,
+    "Aurora": 68,
+    "Kennen": 68,
+    "Tristana": 46,
+    "Ornn": 45,
+    "Kled": 46,
+    "Varus": 53
+   },
+   "poolStats": {
+    "Jayce": {
+     "games": 18,
+     "wins": 9,
+     "kda": 2.8
+    },
+    "Renekton": {
+     "games": 14,
+     "wins": 1,
+     "kda": 1.9
+    },
+    "Rumble": {
+     "games": 14,
+     "wins": 5,
+     "kda": 2.4
+    },
+    "Gnar": {
+     "games": 13,
+     "wins": 5,
+     "kda": 2.3
+    },
+    "Ambessa": {
+     "games": 11,
+     "wins": 5,
+     "kda": 3.2
+    },
+    "KSante": {
+     "games": 9,
+     "wins": 2,
+     "kda": 1.6
+    },
+    "Sion": {
+     "games": 8,
+     "wins": 4,
+     "kda": 3
+    },
+    "Olaf": {
+     "games": 7,
+     "wins": 4,
+     "kda": 3.2
+    },
+    "Zaahen": {
+     "games": 6,
+     "wins": 3,
+     "kda": 3.7
+    },
+    "Gwen": {
+     "games": 5,
+     "wins": 4,
+     "kda": 9.8
+    },
+    "Yorick": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.9
+    },
+    "Aatrox": {
+     "games": 3,
+     "wins": 2,
+     "kda": 8.7
+    },
+    "Anivia": {
+     "games": 3,
+     "wins": 1,
+     "kda": 4.4
+    },
+    "RekSai": {
+     "games": 2,
+     "wins": 0,
+     "kda": 0.7
+    },
+    "TwistedFate": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.7
+    },
+    "Vayne": {
+     "games": 2,
+     "wins": 1,
+     "kda": 4.3
+    },
+    "Aurora": {
+     "games": 2,
+     "wins": 2,
+     "kda": 27
+    },
+    "Kennen": {
+     "games": 2,
+     "wins": 2,
+     "kda": 19
+    },
+    "Tristana": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Ornn": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0
+    },
+    "Kled": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "Varus": {
+     "games": 1,
+     "wins": 1,
+     "kda": 2.6
+    }
+   },
+   "stats": {
+    "games": 130,
+    "winRate": 41.5,
+    "kda": 2.8,
+    "kills": 2.2,
+    "deaths": 2.6,
+    "assists": 5.1,
+    "csm": 8.4,
+    "gpm": 383,
+    "kp": 51,
+    "dmgPct": 22.1,
+    "goldPct": 19.9,
+    "dpm": 575,
+    "vspm": 1.48,
+    "gd15": 41,
+    "csd15": -1,
+    "xpd15": 66,
+    "fb": 16.2,
+    "fbVictim": 4.6,
+    "solo": 0.169
+   },
+   "sampleSize": 130,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Casting",
+   "golId": "4925",
+   "eccentricity": 27,
+   "traitBias": {
+    "temper": -11,
+    "resilience": 3,
+    "ambition": -6,
+    "ego": 1
+   }
+  },
+  {
+   "id": "BRO-JGL",
+   "ign": "GIDEON",
+   "team": "BRO",
+   "role": "JGL",
+   "overall": 60,
+   "attrs": {
+    "laning": 64,
+    "teamfight": 62,
+    "macro": 63,
+    "mechanics": 59,
+    "mental": 67,
+    "consistency": 63,
+    "aggression": 68
+   },
+   "pool": {
+    "XinZhao": 73,
+    "Pantheon": 60,
+    "LeeSin": 68,
+    "JarvanIV": 73,
+    "Nocturne": 65,
+    "Vi": 59,
+    "Naafiri": 62,
+    "Trundle": 75,
+    "MonkeyKing": 56,
+    "Skarner": 51,
+    "Poppy": 44,
+    "Sejuani": 43,
+    "Ambessa": 42,
+    "Chogath": 41,
+    "Malphite": 51,
+    "Zed": 42,
+    "Khazix": 53,
+    "Aatrox": 43,
+    "Qiyana": 42
+   },
+   "poolStats": {
+    "XinZhao": {
+     "games": 23,
+     "wins": 13,
+     "kda": 4.3
+    },
+    "Pantheon": {
+     "games": 18,
+     "wins": 5,
+     "kda": 2.3
+    },
+    "LeeSin": {
+     "games": 17,
+     "wins": 7,
+     "kda": 4.1
+    },
+    "JarvanIV": {
+     "games": 15,
+     "wins": 7,
+     "kda": 6.4
+    },
+    "Nocturne": {
+     "games": 12,
+     "wins": 5,
+     "kda": 3.5
+    },
+    "Vi": {
+     "games": 9,
+     "wins": 3,
+     "kda": 2.6
+    },
+    "Naafiri": {
+     "games": 9,
+     "wins": 3,
+     "kda": 4
+    },
+    "Trundle": {
+     "games": 7,
+     "wins": 6,
+     "kda": 6.3
+    },
+    "MonkeyKing": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Skarner": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3.6
+    },
+    "Poppy": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2.8
+    },
+    "Sejuani": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.6
+    },
+    "Ambessa": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "Chogath": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Malphite": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    },
+    "Zed": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Khazix": {
+     "games": 1,
+     "wins": 1,
+     "kda": 10
+    },
+    "Aatrox": {
+     "games": 1,
+     "wins": 0,
+     "kda": 4.3
+    },
+    "Qiyana": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    }
+   },
+   "stats": {
+    "games": 130,
+    "winRate": 41.5,
+    "kda": 3.7,
+    "kills": 3.5,
+    "deaths": 2.9,
+    "assists": 7.1,
+    "csm": 7.1,
+    "gpm": 395,
+    "kp": 73.3,
+    "dmgPct": 15.3,
+    "goldPct": 20.5,
+    "dpm": 409,
+    "vspm": 1.77,
+    "gd15": 75,
+    "csd15": -1,
+    "xpd15": 11,
+    "fb": 33.1,
+    "fbVictim": 10,
+    "solo": 0.108
+   },
+   "sampleSize": 130,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "GIDEON",
+   "golId": "3327",
+   "eccentricity": 2,
+   "traitBias": {
+    "temper": -5,
+    "resilience": 1,
+    "ambition": 0,
+    "ego": -2
+   }
+  },
+  {
+   "id": "BRO-MID",
+   "ign": "Roamer",
+   "team": "BRO",
+   "role": "MID",
+   "overall": 64,
+   "attrs": {
+    "laning": 62,
+    "teamfight": 65,
+    "macro": 69,
+    "mechanics": 67,
+    "mental": 63,
+    "consistency": 68,
+    "aggression": 62
+   },
+   "pool": {
+    "Ryze": 67,
+    "Orianna": 64,
+    "Aurora": 70,
+    "Annie": 63,
+    "Cassiopeia": 73,
+    "Taliyah": 57,
+    "Syndra": 63,
+    "Anivia": 52,
+    "Locke": 65,
+    "Ahri": 74,
+    "Akali": 53,
+    "Viktor": 53,
+    "Sylas": 65,
+    "Ziggs": 44,
+    "Galio": 60,
+    "Zoe": 43,
+    "Azir": 52,
+    "Leblanc": 52
+   },
+   "poolStats": {
+    "Ryze": {
+     "games": 18,
+     "wins": 7,
+     "kda": 3.3
+    },
+    "Orianna": {
+     "games": 12,
+     "wins": 4,
+     "kda": 3.2
+    },
+    "Aurora": {
+     "games": 11,
+     "wins": 6,
+     "kda": 3.6
+    },
+    "Annie": {
+     "games": 11,
+     "wins": 4,
+     "kda": 2.3
+    },
+    "Cassiopeia": {
+     "games": 7,
+     "wins": 6,
+     "kda": 3.7
+    },
+    "Taliyah": {
+     "games": 7,
+     "wins": 2,
+     "kda": 2.2
+    },
+    "Syndra": {
+     "games": 7,
+     "wins": 3,
+     "kda": 3.4
+    },
+    "Anivia": {
+     "games": 6,
+     "wins": 1,
+     "kda": 1.4
+    },
+    "Locke": {
+     "games": 6,
+     "wins": 3,
+     "kda": 4.5
+    },
+    "Ahri": {
+     "games": 6,
+     "wins": 4,
+     "kda": 9.5
+    },
+    "Akali": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.3
+    },
+    "Viktor": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3.2
+    },
+    "Sylas": {
+     "games": 2,
+     "wins": 2,
+     "kda": 16.5
+    },
+    "Ziggs": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.6
+    },
+    "Galio": {
+     "games": 2,
+     "wins": 2,
+     "kda": 6
+    },
+    "Zoe": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.5
+    },
+    "Azir": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    },
+    "Leblanc": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    }
+   },
+   "stats": {
+    "games": 109,
+    "winRate": 45,
+    "kda": 3.3,
+    "kills": 3.3,
+    "deaths": 2.8,
+    "assists": 6.1,
+    "csm": 8.8,
+    "gpm": 393,
+    "kp": 65.6,
+    "dmgPct": 24.3,
+    "goldPct": 20.3,
+    "dpm": 635,
+    "vspm": 1.33,
+    "gd15": -165,
+    "csd15": -6,
+    "xpd15": -214,
+    "fb": 16.5,
+    "fbVictim": 11.9,
+    "solo": 0.174
+   },
+   "sampleSize": 109,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Roamer",
+   "golId": "3436",
+   "eccentricity": 21,
+   "traitBias": {
+    "temper": -3,
+    "resilience": -8,
+    "ambition": -7,
+    "ego": -4
+   }
+  },
+  {
+   "id": "BRO-ADC",
+   "ign": "Teddy",
+   "team": "BRO",
+   "role": "ADC",
+   "overall": 69,
+   "attrs": {
+    "laning": 70,
+    "teamfight": 73,
+    "macro": 66,
+    "mechanics": 68,
+    "mental": 71,
+    "consistency": 68,
+    "aggression": 76
+   },
+   "pool": {
+    "Ezreal": 76,
+    "Jhin": 61,
+    "Corki": 80,
+    "Lucian": 62,
+    "Caitlyn": 67,
+    "Yunara": 61,
+    "MissFortune": 61,
+    "Ashe": 67,
+    "Kalista": 70,
+    "Xayah": 60,
+    "Varus": 55,
+    "Kaisa": 62,
+    "Aphelios": 51,
+    "Mel": 46,
+    "Sivir": 57,
+    "Draven": 52,
+    "Viktor": 44,
+    "Senna": 46,
+    "Cassiopeia": 45,
+    "Ziggs": 44,
+    "Tristana": 44
+   },
+   "poolStats": {
+    "Ezreal": {
+     "games": 27,
+     "wins": 13,
+     "kda": 5.6
+    },
+    "Jhin": {
+     "games": 16,
+     "wins": 3,
+     "kda": 2.9
+    },
+    "Corki": {
+     "games": 14,
+     "wins": 9,
+     "kda": 6
+    },
+    "Lucian": {
+     "games": 13,
+     "wins": 4,
+     "kda": 1.9
+    },
+    "Caitlyn": {
+     "games": 11,
+     "wins": 5,
+     "kda": 2.9
+    },
+    "Yunara": {
+     "games": 9,
+     "wins": 3,
+     "kda": 2
+    },
+    "MissFortune": {
+     "games": 5,
+     "wins": 2,
+     "kda": 3.9
+    },
+    "Ashe": {
+     "games": 5,
+     "wins": 3,
+     "kda": 5.3
+    },
+    "Kalista": {
+     "games": 5,
+     "wins": 4,
+     "kda": 4.8
+    },
+    "Xayah": {
+     "games": 5,
+     "wins": 2,
+     "kda": 3.7
+    },
+    "Varus": {
+     "games": 4,
+     "wins": 1,
+     "kda": 3.4
+    },
+    "Kaisa": {
+     "games": 4,
+     "wins": 2,
+     "kda": 5.6
+    },
+    "Aphelios": {
+     "games": 2,
+     "wins": 1,
+     "kda": 1.6
+    },
+    "Mel": {
+     "games": 2,
+     "wins": 0,
+     "kda": 2.6
+    },
+    "Sivir": {
+     "games": 2,
+     "wins": 1,
+     "kda": 7.5
+    },
+    "Draven": {
+     "games": 1,
+     "wins": 1,
+     "kda": 4
+    },
+    "Viktor": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Senna": {
+     "games": 1,
+     "wins": 0,
+     "kda": 4
+    },
+    "Cassiopeia": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.2
+    },
+    "Ziggs": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Tristana": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    }
+   },
+   "stats": {
+    "games": 130,
+    "winRate": 41.5,
+    "kda": 3.6,
+    "kills": 4.4,
+    "deaths": 2.6,
+    "assists": 5,
+    "csm": 10.4,
+    "gpm": 495,
+    "kp": 64.8,
+    "dmgPct": 28.6,
+    "goldPct": 25.6,
+    "dpm": 755,
+    "vspm": 1.17,
+    "gd15": 94,
+    "csd15": 3,
+    "xpd15": 104,
+    "fb": 22.3,
+    "fbVictim": 8.5,
+    "solo": 0.192
+   },
+   "sampleSize": 130,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Teddy",
+   "golId": "799",
+   "eccentricity": 20,
+   "traitBias": {
+    "temper": 3,
+    "resilience": 4,
+    "ambition": 9,
+    "ego": 1
+   }
+  },
+  {
+   "id": "BRO-SUP",
+   "ign": "Namgung",
+   "team": "BRO",
+   "role": "SUP",
+   "overall": 68,
+   "attrs": {
+    "laning": 67,
+    "teamfight": 59,
+    "macro": 70,
+    "mechanics": 66,
+    "mental": 68,
+    "consistency": 68,
+    "aggression": 69
+   },
+   "pool": {
+    "Neeko": 74,
+    "Elise": 70,
+    "Milio": 68,
+    "Karma": 69,
+    "Nautilus": 67,
+    "Lulu": 60,
+    "Camille": 68,
+    "Rakan": 62,
+    "Leona": 58,
+    "Bard": 63,
+    "Seraphine": 66,
+    "Renata": 75,
+    "Rell": 49,
+    "Alistar": 52,
+    "Shen": 60,
+    "Pyke": 47,
+    "Braum": 47,
+    "Thresh": 58,
+    "Lux": 55,
+    "TahmKench": 44,
+    "Pantheon": 45,
+    "Maokai": 44
+   },
+   "poolStats": {
+    "Neeko": {
+     "games": 20,
+     "wins": 10,
+     "kda": 3.4
+    },
+    "Elise": {
+     "games": 11,
+     "wins": 6,
+     "kda": 2.6
+    },
+    "Milio": {
+     "games": 11,
+     "wins": 4,
+     "kda": 4.1
+    },
+    "Karma": {
+     "games": 10,
+     "wins": 3,
+     "kda": 5.4
+    },
+    "Nautilus": {
+     "games": 9,
+     "wins": 4,
+     "kda": 3.3
+    },
+    "Lulu": {
+     "games": 9,
+     "wins": 2,
+     "kda": 2.5
+    },
+    "Camille": {
+     "games": 8,
+     "wins": 5,
+     "kda": 1.7
+    },
+    "Rakan": {
+     "games": 7,
+     "wins": 2,
+     "kda": 3.8
+    },
+    "Leona": {
+     "games": 6,
+     "wins": 2,
+     "kda": 1.7
+    },
+    "Bard": {
+     "games": 6,
+     "wins": 3,
+     "kda": 2.2
+    },
+    "Seraphine": {
+     "games": 6,
+     "wins": 3,
+     "kda": 4.1
+    },
+    "Renata": {
+     "games": 5,
+     "wins": 4,
+     "kda": 7
+    },
+    "Rell": {
+     "games": 4,
+     "wins": 0,
+     "kda": 1.9
+    },
+    "Alistar": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.4
+    },
+    "Shen": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.6
+    },
+    "Pyke": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1.5
+    },
+    "Braum": {
+     "games": 3,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Thresh": {
+     "games": 1,
+     "wins": 1,
+     "kda": 11.5
+    },
+    "Lux": {
+     "games": 1,
+     "wins": 1,
+     "kda": 8
+    },
+    "TahmKench": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Pantheon": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Maokai": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    }
+   },
+   "stats": {
+    "games": 130,
+    "winRate": 41.5,
+    "kda": 2.9,
+    "kills": 0.9,
+    "deaths": 3.4,
+    "assists": 9,
+    "csm": 1.2,
+    "gpm": 264,
+    "kp": 68.4,
+    "dmgPct": 9.8,
+    "goldPct": 13.7,
+    "dpm": 257,
+    "vspm": 4.27,
+    "gd15": -3,
+    "csd15": 0,
+    "xpd15": 3,
+    "fb": 25.4,
+    "fbVictim": 10.8,
+    "solo": 0.008
+   },
+   "sampleSize": 130,
+   "form": 50,
+   "confirmed": true,
+   "rosterSource": "no departure recorded (contract continues)",
+   "placeholder": false,
+   "statsSeason": "S16",
+   "noRecord": false,
+   "clShare": 0,
+   "lpPage": "Namgung",
+   "golId": "5382",
+   "eccentricity": 19,
+   "traitBias": {
+    "temper": -4,
+    "resilience": -4,
+    "ambition": 3,
+    "ego": -2
+   }
+  }
+ ]
+}

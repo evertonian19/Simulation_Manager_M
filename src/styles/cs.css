@@ -1,0 +1,34 @@
+/* LoL-client style champion select: no boxes, soft layered background, strips instead of cards, a centred lock-in button. */
+@property --m { syntax: '<percentage>'; inherits: false; initial-value: 130%; }
+.cs { position: relative; min-height: 100vh; background: #050a14; overflow-x: hidden; }
+.cs-wrap { position: relative; z-index: 1; }
+.cs .lol-frame { background: transparent; border: 0; box-shadow: none; }
+
+/* ban slots: thin rounded squares */
+.cs .ban-slot { width: 34px; height: 34px; border: 0; border-radius: 6px; background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); overflow: hidden; }
+.cs .ban-slot img { filter: grayscale(1) brightness(0.7); }
+.cs .ban-slot.active { box-shadow: inset 0 0 0 2px var(--gold), 0 0 12px rgba(200, 170, 110, 0.6); }
+
+/* centre: bare grid, underline tabs, rounded search, centred lock-in */
+.cs-center { background: transparent; }
+.cs-tab { padding: 6px 14px; font-size: 13px; color: #a09b8c; background: none; border: 0; border-bottom: 2px solid transparent; cursor: pointer; transition: color 0.15s, border-color 0.15s; }
+.cs-tab:hover { color: #f0e6d2; }
+.cs-tab.on { color: var(--gold-hi); border-bottom-color: var(--gold); }
+.cs-search { width: 200px; padding: 6px 14px; font-size: 13px; color: #f0e6d2; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px; background: rgba(255, 255, 255, 0.06); outline: none; transition: border-color 0.15s, background 0.15s; }
+.cs-search:focus { border-color: var(--gold); background: rgba(255, 255, 255, 0.1); }
+.cs-grid { scrollbar-width: thin; scrollbar-color: rgba(200, 170, 110, 0.4) transparent; }
+.cs .champ-tile { border: 0; padding: 0; background: transparent; border-radius: 6px; }
+.cs .champ-tile img { border-radius: 6px; box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.08); transition: transform 0.15s, box-shadow 0.15s; }
+.cs .champ-tile:hover:not(:disabled) img { transform: scale(1.06); box-shadow: 0 0 0 2px var(--gold), 0 4px 16px rgba(0, 0, 0, 0.6); }
+.cs .champ-tile.sel img { box-shadow: 0 0 0 3px var(--gold-hi), 0 0 18px rgba(200, 170, 110, 0.8); transform: scale(1.06); }
+.cs .champ-tile:disabled { opacity: 0.35; }
+.cs .champ-tile:disabled img { filter: grayscale(1); }
+.cs-foot .sel-banner { border: 0; border-radius: 10px; flex: none; width: 440px; max-width: 100%; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(200, 170, 110, 0.3); }
+.cs-lock { position: relative; min-width: 280px; padding: 14px 44px; font-size: 16px; font-weight: 800; letter-spacing: 0.12em; color: var(--gold-hi); border: 0; border-radius: 12px; cursor: pointer; background: linear-gradient(#0b1424, #0b1424) padding-box, linear-gradient(180deg, #f0e0b0, #785a28) border-box; border: 2px solid transparent; transition: transform 0.15s, box-shadow 0.2s, filter 0.2s; }
+.cs-lock:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(200, 170, 110, 0.35); }
+.cs-lock.ready { animation: csReady 1.6s ease-in-out infinite; color: #1a1408; background: linear-gradient(180deg, #f0e0b0, #c8aa6e); }
+.cs-lock.ready.ban { color: #fff; background: linear-gradient(180deg, #e0525e, #9a1f2c); }
+@keyframes csReady { 0%, 100% { box-shadow: 0 0 0 rgba(200, 170, 110, 0) } 50% { box-shadow: 0 0 30px rgba(240, 220, 160, 0.7) } }
+.cs-lock:disabled { cursor: default; filter: grayscale(0.7) brightness(0.7); }
+.cs-lock .dots { display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--gold); animation: csDot 1s infinite; }
+@keyframes csDot { 50% { opacity: 0.2 } }

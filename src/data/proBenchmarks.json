@@ -1,0 +1,47 @@
+{
+ "source": "Leaguepedia ScoreboardGames",
+ "lck": {
+  "games": 1057,
+  "minutes": {
+   "mean": 32.25,
+   "p10": 26.54,
+   "p25": 28.53,
+   "p50": 31.22,
+   "p75": 35.07,
+   "p90": 39.35
+  },
+  "under25": 0.04,
+  "over40": 0.09,
+  "kills": 29.08,
+  "killsPerMin": 0.91,
+  "towers": 11.51,
+  "dragons": 4.44,
+  "barons": 1.17,
+  "inhibitors": 1.6,
+  "heralds": 0.99,
+  "goldGap": 10047,
+  "winnerFewerKills": 0.03
+ },
+ "intl": {
+  "games": 952,
+  "minutes": {
+   "mean": 31.48,
+   "p10": 25.54,
+   "p25": 27.7,
+   "p50": 30.51,
+   "p75": 34.74,
+   "p90": 38.78
+  },
+  "under25": 0.08,
+  "over40": 0.08,
+  "kills": 32.09,
+  "killsPerMin": 1.04,
+  "towers": 11.53,
+  "dragons": 4.39,
+  "barons": 1.15,
+  "inhibitors": 1.63,
+  "heralds": 1,
+  "goldGap": 10484,
+  "winnerFewerKills": 0.03
+ }
+}

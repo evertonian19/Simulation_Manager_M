@@ -1,0 +1,51 @@
+/* Softer management UI: rounded glass panels, gentle shadows, smooth transitions. Loaded after lobby.css so it overrides the boxy hextech frames. */
+.lol-app-bg::before { opacity: 0.25; }
+.lol-card { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; background: linear-gradient(180deg, rgba(16, 28, 48, 0.72), rgba(7, 14, 26, 0.82)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28); padding: 18px 20px; transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease; }
+.lol-card::before, .lol-card::after { display: none; }
+.lol-card:hover { transform: translateY(-2px); border-color: rgba(200, 170, 110, 0.35); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.38); }
+.lol-card h2 { font-size: 12px; letter-spacing: 0.1em; text-transform: none; color: #b9a56f; margin-bottom: 14px; }
+
+.lol-chip { clip-path: none; border-radius: 999px; padding: 4px 14px; }
+.lol-sbtn { border-radius: 999px; padding: 7px 18px; border: 1px solid rgba(200, 170, 110, 0.4); background: rgba(255, 255, 255, 0.05); letter-spacing: 0.02em; transition: transform 0.15s, background 0.15s, box-shadow 0.15s, border-color 0.15s; }
+.lol-sbtn:hover:not(:disabled) { background: rgba(200, 170, 110, 0.16); box-shadow: 0 4px 16px rgba(200, 170, 110, 0.2); filter: none; transform: translateY(-1px); }
+.lol-sbtn:active:not(:disabled) { transform: translateY(0) scale(0.98); }
+.lol-sbtn.primary { background: linear-gradient(180deg, #d9c288, #b0925a); color: #1a1408; border-color: transparent; }
+.lol-sbtn.danger { background: rgba(190, 30, 55, 0.2); border-color: rgba(220, 70, 90, 0.7); }
+
+.lol-hero { border: 0; border-radius: 20px; padding: 34px 28px 30px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); background:
+    radial-gradient(ellipse at 16% 50%, var(--hero-a, rgba(3, 151, 171, 0.4)), transparent 58%),
+    radial-gradient(ellipse at 84% 50%, var(--hero-b, rgba(190, 30, 55, 0.4)), transparent 58%),
+    linear-gradient(180deg, #0f1b33, #060d1a); }
+.lol-hero::before { inset: 0; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; }
+.lol-progress { height: 8px; border: 0; border-radius: 999px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+.lol-progress > i { border-radius: 999px; box-shadow: none; transition: width 0.6s ease; }
+.result-chip { border-radius: 999px; padding: 1px 10px; }
+.lol-row { border-bottom: 1px solid rgba(255, 255, 255, 0.05); border-radius: 8px; transition: background 0.15s; padding: 8px 10px; }
+.lol-row:hover { background: rgba(255, 255, 255, 0.05); }
+
+/* shell */
+.lol-side { background: linear-gradient(180deg, #0a1426, #060c18); border-right: 1px solid rgba(255, 255, 255, 0.06); }
+.lol-side-brand { border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.lol-side-item { border-left: 0; border-radius: 10px; margin: 1px 10px; width: calc(100% - 20px); transition: background 0.18s, color 0.18s, transform 0.18s; }
+.lol-side-item:hover { background: rgba(255, 255, 255, 0.06); transform: translateX(2px); }
+.lol-side-item.on { background: linear-gradient(90deg, rgba(200, 170, 110, 0.22), rgba(200, 170, 110, 0.04)); box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.22); }
+.lol-side-foot { border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.lol-top { background: rgba(8, 15, 28, 0.78); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.06); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25); }
+.lol-hist button { border-radius: 8px; border-color: rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.04); }
+.lol-continue { clip-path: none; border: 0; border-radius: 999px; background: linear-gradient(180deg, #d9c288, #b0925a); color: #1a1408; box-shadow: 0 6px 20px rgba(200, 170, 110, 0.28); transition: transform 0.15s, box-shadow 0.15s, filter 0.15s; }
+.lol-continue:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(200, 170, 110, 0.4); filter: brightness(1.05); }
+.lol-continue .s { color: rgba(26, 20, 8, 0.7); }
+.lol-continue .arrow { color: #1a1408; }
+.lol-table th { border-bottom: 1px solid rgba(255, 255, 255, 0.1); letter-spacing: 0.05em; }
+.lol-table td { border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+.lol-table tbody tr { transition: background 0.15s; }
+.lol-table tbody tr:hover { background: rgba(255, 255, 255, 0.05); }
+.lol-table tr.sel { background: rgba(10, 200, 185, 0.14); }
+.lol-frame { border-radius: 14px; }
+
+/* screens glide in */
+.lol-content > * { animation: softIn 0.35s ease both; }
+.lol-content > * > * { animation: softIn 0.45s ease both; }
+.lol-content > * > *:nth-child(2) { animation-delay: 0.05s; } .lol-content > * > *:nth-child(3) { animation-delay: 0.1s; } .lol-content > * > *:nth-child(4) { animation-delay: 0.15s; }
+@keyframes softIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .lol-content > *, .lol-content > * > * { animation: none; } .lol-card:hover { transform: none; } }

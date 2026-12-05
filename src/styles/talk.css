@@ -1,0 +1,35 @@
+/* Conversation scene: faces with speech bubbles. Uses the .lol tokens from draft.css (--gold, --teal, --red). */
+.ts-scene { position: relative; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 20px; align-items: start; padding: 22px 18px 18px; min-height: 300px; }
+.ts-players { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.ts-who { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 14px; transition: opacity 0.25s, transform 0.25s, filter 0.25s; }
+.ts-who b { font-size: 15px; color: var(--gold-hi); }
+.ts-who small { font-size: 11px; color: #a09b8c; }
+.ts-who.dim { opacity: 0.5; filter: saturate(0.6); }
+.ts-who.active { transform: translateY(-4px) scale(1.04); }
+.ts-who.active img, .ts-who.active .ts-nophoto { box-shadow: 0 0 0 3px var(--teal), 0 0 18px rgba(10, 200, 185, 0.6) !important; }
+.ts-coach.active img, .ts-coach.active .ts-nophoto { box-shadow: 0 0 0 3px var(--gold), 0 0 18px rgba(200, 170, 110, 0.7) !important; }
+.ts-who.aimed img { box-shadow: 0 0 0 3px var(--gold) !important; }
+.ts-role { position: absolute; top: 0; left: 50%; transform: translateX(-50%); font-size: 10px; font-weight: 700; letter-spacing: 0.1em; color: var(--gold); }
+.ts-nophoto { display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #3c3c41; color: #fff; font-weight: 700; font-size: 40px; }
+
+.ts-bubble { position: relative; margin-top: 12px; width: 100%; padding: 8px 10px; font-size: 12px; line-height: 1.45; text-align: center; color: #d7cfbd; border: 1px solid var(--gold-dim); border-radius: 10px; background: rgba(1, 10, 19, 0.92); animation: tsPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+.ts-bubble::before { content: ''; position: absolute; top: -7px; left: 50%; width: 12px; height: 12px; margin-left: -6px; transform: rotate(45deg); background: inherit; border-left: 1px solid; border-top: 1px solid; border-color: inherit; }
+.ts-bubble.coach { border-color: var(--gold); color: #f4efe2; font-size: 13px; background: rgba(40, 30, 10, 0.9); }
+.ts-bubble.up { border-color: var(--teal); color: #bff5ee; }
+.ts-bubble.down { border-color: var(--red); color: #ffc7ce; }
+.ts-to { display: block; margin-bottom: 2px; font-style: normal; font-size: 11px; font-weight: 700; color: var(--gold); }
+.ts-delta { display: block; margin-bottom: 3px; font-size: 10px; font-weight: 700; opacity: 0.85; }
+.ts-badge { margin-right: 6px; padding: 1px 6px; border-radius: 4px; font-style: normal; color: #1b1408; background: #e0bf7a; }
+.ts-answer { position: absolute; right: 12px; bottom: 8px; padding: 4px 14px; font-size: 12px; font-weight: 700; color: #1b1408; background: linear-gradient(180deg, #f0e0b0, #c8aa6e); border: 0; cursor: pointer; }
+.ts-answer:hover { filter: brightness(1.1); }
+.ts-bubble p { margin: 0; } .ts-bubble p + p { margin-top: 6px; padding-top: 6px; border-top: 1px dashed rgba(200, 170, 110, 0.35); }
+@keyframes tsPop { from { opacity: 0; transform: translateY(6px) scale(0.94) } to { opacity: 1; transform: none } }
+
+.ts-scene.compact { grid-template-columns: 130px minmax(0, 1fr); gap: 12px; padding: 14px 12px 22px; min-height: 0; }
+.ts-scene.compact .ts-who b { font-size: 13px; }
+.ts-scene.compact .ts-bubble { font-size: 11px; padding: 6px 8px; }
+
+@media (max-width: 860px) {
+  .ts-scene { grid-template-columns: 1fr; }
+  .ts-players { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

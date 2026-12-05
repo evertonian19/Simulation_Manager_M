@@ -1,0 +1,4698 @@
+{
+ "version": "16.23.1",
+ "champions": [
+  {
+   "id": "Aatrox",
+   "name": "아트록스",
+   "title": "다르킨의 검",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 5,
+    "peel": 2,
+    "poke": 3,
+    "pick": 4,
+    "splitPush": 5,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 8,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aatrox.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Aatrox_0.jpg"
+  },
+  {
+   "id": "Ahri",
+   "name": "아리",
+   "title": "구미호",
+   "tags": [
+    "Mage",
+    "Assassin"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 2,
+    "poke": 5,
+    "pick": 8,
+    "splitPush": 1,
+    "scaling": 6,
+    "early": 6,
+    "burst": 7,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ahri.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ahri_0.jpg"
+  },
+  {
+   "id": "Akali",
+   "name": "아칼리",
+   "title": "섬기는 이 없는 암살자",
+   "tags": [
+    "Assassin"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Akali.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Akali_0.jpg"
+  },
+  {
+   "id": "Akshan",
+   "name": "아크샨",
+   "title": "떠도는 감시자",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Akshan.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Akshan_0.jpg"
+  },
+  {
+   "id": "Alistar",
+   "name": "알리스타",
+   "title": "미노타우로스",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 9,
+    "peel": 8,
+    "poke": 0,
+    "pick": 6,
+    "splitPush": 0,
+    "scaling": 5,
+    "early": 6,
+    "burst": 3,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Alistar.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Alistar_0.jpg"
+  },
+  {
+   "id": "Ambessa",
+   "name": "암베사",
+   "title": "전장의 우두머리",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ambessa.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ambessa_0.jpg"
+  },
+  {
+   "id": "Amumu",
+   "name": "아무무",
+   "title": "슬픈 미라",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP",
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 5,
+    "peel": 6,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Amumu.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Amumu_0.jpg"
+  },
+  {
+   "id": "Anivia",
+   "name": "애니비아",
+   "title": "얼음불사조",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "TOP",
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Anivia_0.jpg"
+  },
+  {
+   "id": "Annie",
+   "name": "애니",
+   "title": "어둠의 아이",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Annie.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Annie_0.jpg"
+  },
+  {
+   "id": "Aphelios",
+   "name": "아펠리오스",
+   "title": "신념의 무기",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 1,
+    "peel": 2,
+    "poke": 3,
+    "pick": 1,
+    "splitPush": 1,
+    "scaling": 9,
+    "early": 4,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aphelios.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Aphelios_0.jpg"
+  },
+  {
+   "id": "Ashe",
+   "name": "애쉬",
+   "title": "서리 궁수",
+   "tags": [
+    "Marksman",
+    "Support"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 3,
+    "peel": 1,
+    "poke": 5,
+    "pick": 7,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ashe.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ashe_0.jpg"
+  },
+  {
+   "id": "AurelionSol",
+   "name": "아우렐리온 솔",
+   "title": "별의 창조자",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/AurelionSol.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/AurelionSol_0.jpg"
+  },
+  {
+   "id": "Aurora",
+   "name": "오로라",
+   "title": "세계의 경계에 선 마녀",
+   "tags": [
+    "Mage",
+    "Assassin"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aurora.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Aurora_0.jpg"
+  },
+  {
+   "id": "Azir",
+   "name": "아지르",
+   "title": "사막의 황제",
+   "tags": [
+    "Mage",
+    "Marksman"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 3,
+    "peel": 2,
+    "poke": 5,
+    "pick": 3,
+    "splitPush": 1,
+    "scaling": 9,
+    "early": 3,
+    "burst": 5,
+    "sustain": 2,
+    "objective": 7
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Azir.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Azir_0.jpg"
+  },
+  {
+   "id": "Bard",
+   "name": "바드",
+   "title": "영겁의 수호자",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Bard.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Bard_0.jpg"
+  },
+  {
+   "id": "Belveth",
+   "name": "벨베스",
+   "title": "공허의 여제",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Belveth.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Belveth_0.jpg"
+  },
+  {
+   "id": "Blitzcrank",
+   "name": "블리츠크랭크",
+   "title": "거대 증기 골렘",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 6,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Blitzcrank.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Blitzcrank_0.jpg"
+  },
+  {
+   "id": "Brand",
+   "name": "브랜드",
+   "title": "타오르는 복수",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "JGL",
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Brand.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Brand_0.jpg"
+  },
+  {
+   "id": "Braum",
+   "name": "브라움",
+   "title": "프렐요드의 심장",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 10,
+    "poke": 1,
+    "pick": 3,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 6,
+    "burst": 2,
+    "sustain": 3,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Braum.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Braum_0.jpg"
+  },
+  {
+   "id": "Briar",
+   "name": "브라이어",
+   "title": "억눌린 허기",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Briar.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Briar_0.jpg"
+  },
+  {
+   "id": "Caitlyn",
+   "name": "케이틀린",
+   "title": "필트오버의 보안관",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 0,
+    "peel": 2,
+    "poke": 7,
+    "pick": 3,
+    "splitPush": 1,
+    "scaling": 6,
+    "early": 8,
+    "burst": 5,
+    "sustain": 1,
+    "objective": 7
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Caitlyn.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Caitlyn_0.jpg"
+  },
+  {
+   "id": "Camille",
+   "name": "카밀",
+   "title": "강철의 그림자",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP",
+    "SUP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 2,
+    "poke": 1,
+    "pick": 7,
+    "splitPush": 8,
+    "scaling": 7,
+    "early": 4,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Camille.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Camille_0.jpg"
+  },
+  {
+   "id": "Cassiopeia",
+   "name": "카시오페아",
+   "title": "독사의 포옹",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "ADC"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Cassiopeia.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Cassiopeia_0.jpg"
+  },
+  {
+   "id": "Chogath",
+   "name": "초가스",
+   "title": "공허의 공포",
+   "tags": [
+    "Tank",
+    "Mage"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Chogath.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Chogath_0.jpg"
+  },
+  {
+   "id": "Corki",
+   "name": "코르키",
+   "title": "대담한 폭격수",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC",
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 1,
+    "peel": 1,
+    "poke": 8,
+    "pick": 1,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 4,
+    "burst": 6,
+    "sustain": 1,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Corki.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Corki_0.jpg"
+  },
+  {
+   "id": "Darius",
+   "name": "다리우스",
+   "title": "녹서스의 실력자",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Darius.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Darius_0.jpg"
+  },
+  {
+   "id": "Diana",
+   "name": "다이애나",
+   "title": "차가운 달의 분노",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL",
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Diana.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Diana_0.jpg"
+  },
+  {
+   "id": "Draven",
+   "name": "드레이븐",
+   "title": "화려한 처형자",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 0,
+    "peel": 1,
+    "poke": 2,
+    "pick": 0,
+    "splitPush": 1,
+    "scaling": 6,
+    "early": 9,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Draven.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Draven_0.jpg"
+  },
+  {
+   "id": "DrMundo",
+   "name": "문도 박사",
+   "title": "자운의 광인",
+   "tags": [
+    "Tank",
+    "Fighter"
+   ],
+   "positions": [
+    "JGL",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/DrMundo.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/DrMundo_0.jpg"
+  },
+  {
+   "id": "Ekko",
+   "name": "에코",
+   "title": "시간을 달리는 소년",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ekko.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ekko_0.jpg"
+  },
+  {
+   "id": "Elise",
+   "name": "엘리스",
+   "title": "거미 여왕",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 3,
+    "peel": 0,
+    "poke": 2,
+    "pick": 9,
+    "splitPush": 0,
+    "scaling": 3,
+    "early": 9,
+    "burst": 6,
+    "sustain": 1,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Elise.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Elise_0.jpg"
+  },
+  {
+   "id": "Evelynn",
+   "name": "이블린",
+   "title": "고통스런 포옹",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Evelynn.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Evelynn_0.jpg"
+  },
+  {
+   "id": "Ezreal",
+   "name": "이즈리얼",
+   "title": "무모한 탐험가",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 0,
+    "peel": 1,
+    "poke": 8,
+    "pick": 0,
+    "splitPush": 1,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ezreal.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ezreal_0.jpg"
+  },
+  {
+   "id": "Fiddlesticks",
+   "name": "피들스틱",
+   "title": "오래된 공포",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fiddlesticks.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Fiddlesticks_0.jpg"
+  },
+  {
+   "id": "Fiora",
+   "name": "피오라",
+   "title": "결투의 대가",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fiora.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Fiora_0.jpg"
+  },
+  {
+   "id": "Fizz",
+   "name": "피즈",
+   "title": "대양의 말썽꾸러기",
+   "tags": [
+    "Assassin",
+    "Fighter"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 5,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fizz.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Fizz_0.jpg"
+  },
+  {
+   "id": "Galio",
+   "name": "갈리오",
+   "title": "위대한 석상",
+   "tags": [
+    "Tank",
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 8,
+    "peel": 6,
+    "poke": 3,
+    "pick": 4,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 4,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Galio.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Galio_0.jpg"
+  },
+  {
+   "id": "Gangplank",
+   "name": "갱플랭크",
+   "title": "바다의 무법자",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gangplank.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Gangplank_0.jpg"
+  },
+  {
+   "id": "Garen",
+   "name": "가렌",
+   "title": "데마시아의 힘",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 7,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Garen.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Garen_0.jpg"
+  },
+  {
+   "id": "Gnar",
+   "name": "나르",
+   "title": "잃어버린 고리",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 7,
+    "peel": 3,
+    "poke": 4,
+    "pick": 3,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gnar.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Gnar_0.jpg"
+  },
+  {
+   "id": "Gragas",
+   "name": "그라가스",
+   "title": "술취한 난동꾼",
+   "tags": [
+    "Fighter",
+    "Mage"
+   ],
+   "positions": [
+    "TOP",
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 7,
+    "peel": 4,
+    "poke": 3,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 5,
+    "early": 6,
+    "burst": 5,
+    "sustain": 6,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gragas.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Gragas_0.jpg"
+  },
+  {
+   "id": "Graves",
+   "name": "그레이브즈",
+   "title": "무법자",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 1,
+    "poke": 2,
+    "pick": 3,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 3,
+    "objective": 7
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Graves.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Graves_0.jpg"
+  },
+  {
+   "id": "Gwen",
+   "name": "그웬",
+   "title": "신성한 재봉사",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gwen.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Gwen_0.jpg"
+  },
+  {
+   "id": "Hecarim",
+   "name": "헤카림",
+   "title": "전쟁의 전조",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 9,
+    "peel": 1,
+    "poke": 0,
+    "pick": 6,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 7,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Hecarim.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Hecarim_0.jpg"
+  },
+  {
+   "id": "Heimerdinger",
+   "name": "하이머딩거",
+   "title": "위대한 발명가",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "TOP",
+    "MID",
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Heimerdinger.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Heimerdinger_0.jpg"
+  },
+  {
+   "id": "Hwei",
+   "name": "흐웨이",
+   "title": "몽상가",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Hwei.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Hwei_0.jpg"
+  },
+  {
+   "id": "Illaoi",
+   "name": "일라오이",
+   "title": "크라켄의 여사제",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Illaoi.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Illaoi_0.jpg"
+  },
+  {
+   "id": "Irelia",
+   "name": "이렐리아",
+   "title": "칼날 무희",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP",
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Irelia.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Irelia_0.jpg"
+  },
+  {
+   "id": "Ivern",
+   "name": "아이번",
+   "title": "자연의 아버지",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ivern.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ivern_0.jpg"
+  },
+  {
+   "id": "Janna",
+   "name": "잔나",
+   "title": "폭풍의 분노",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Janna.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Janna_0.jpg"
+  },
+  {
+   "id": "JarvanIV",
+   "name": "자르반 4세",
+   "title": "데마시아의 귀감",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 8,
+    "peel": 3,
+    "poke": 1,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 5,
+    "early": 8,
+    "burst": 4,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/JarvanIV.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/JarvanIV_0.jpg"
+  },
+  {
+   "id": "Jax",
+   "name": "잭스",
+   "title": "무기의 달인",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 5,
+    "peel": 2,
+    "poke": 1,
+    "pick": 2,
+    "splitPush": 9,
+    "scaling": 9,
+    "early": 3,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jax.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Jax_0.jpg"
+  },
+  {
+   "id": "Jayce",
+   "name": "제이스",
+   "title": "미래의 수호자",
+   "tags": [
+    "Fighter",
+    "Marksman"
+   ],
+   "positions": [
+    "TOP",
+    "MID",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 3,
+    "peel": 1,
+    "poke": 9,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 5,
+    "early": 8,
+    "burst": 7,
+    "sustain": 1,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jayce.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Jayce_0.jpg"
+  },
+  {
+   "id": "Jhin",
+   "name": "진",
+   "title": "잔혹극의 거장",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 1,
+    "peel": 2,
+    "poke": 5,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 7,
+    "early": 6,
+    "burst": 6,
+    "sustain": 1,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jhin.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Jhin_0.jpg"
+  },
+  {
+   "id": "Jinx",
+   "name": "징크스",
+   "title": "난폭한 말괄량이",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 0,
+    "peel": 1,
+    "poke": 3,
+    "pick": 0,
+    "splitPush": 1,
+    "scaling": 9,
+    "early": 3,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jinx.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Jinx_0.jpg"
+  },
+  {
+   "id": "Kaisa",
+   "name": "카이사",
+   "title": "공허의 딸",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 0,
+    "peel": 1,
+    "poke": 3,
+    "pick": 1,
+    "splitPush": 2,
+    "scaling": 8,
+    "early": 5,
+    "burst": 7,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kaisa.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kaisa_0.jpg"
+  },
+  {
+   "id": "Kalista",
+   "name": "칼리스타",
+   "title": "복수의 화신",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 9,
+    "burst": 5,
+    "sustain": 2,
+    "objective": 8
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kalista.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kalista_0.jpg"
+  },
+  {
+   "id": "Karma",
+   "name": "카르마",
+   "title": "깨우친 자",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "SUP",
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 7,
+    "poke": 7,
+    "pick": 1,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 5,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karma.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Karma_0.jpg"
+  },
+  {
+   "id": "Karthus",
+   "name": "카서스",
+   "title": "죽음을 노래하는 자",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karthus.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Karthus_0.jpg"
+  },
+  {
+   "id": "Kassadin",
+   "name": "카사딘",
+   "title": "공허의 방랑자",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kassadin.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kassadin_0.jpg"
+  },
+  {
+   "id": "Katarina",
+   "name": "카타리나",
+   "title": "사악한 칼날",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Katarina.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Katarina_0.jpg"
+  },
+  {
+   "id": "Kayle",
+   "name": "케일",
+   "title": "정의로운 자",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kayle.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kayle_0.jpg"
+  },
+  {
+   "id": "Kayn",
+   "name": "케인",
+   "title": "그림자 사신",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kayn.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kayn_0.jpg"
+  },
+  {
+   "id": "Kennen",
+   "name": "케넨",
+   "title": "폭풍의 심장",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kennen.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kennen_0.jpg"
+  },
+  {
+   "id": "Khazix",
+   "name": "카직스",
+   "title": "공허의 약탈자",
+   "tags": [
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Khazix.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Khazix_0.jpg"
+  },
+  {
+   "id": "Kindred",
+   "name": "킨드레드",
+   "title": "영겁의 사냥꾼",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 1,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 0,
+    "scaling": 9,
+    "early": 5,
+    "burst": 5,
+    "sustain": 2,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kindred.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kindred_0.jpg"
+  },
+  {
+   "id": "Kled",
+   "name": "클레드",
+   "title": "망나니 기사",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kled.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Kled_0.jpg"
+  },
+  {
+   "id": "KogMaw",
+   "name": "코그모",
+   "title": "심연의 아귀",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC",
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/KogMaw.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/KogMaw_0.jpg"
+  },
+  {
+   "id": "KSante",
+   "name": "크산테",
+   "title": "나주마의 긍지",
+   "tags": [
+    "Tank",
+    "Fighter"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 6,
+    "poke": 2,
+    "pick": 3,
+    "splitPush": 3,
+    "scaling": 8,
+    "early": 3,
+    "burst": 2,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/KSante.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/KSante_0.jpg"
+  },
+  {
+   "id": "Leblanc",
+   "name": "르블랑",
+   "title": "환술사",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Leblanc.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Leblanc_0.jpg"
+  },
+  {
+   "id": "LeeSin",
+   "name": "리 신",
+   "title": "눈먼 수도승",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 5,
+    "peel": 2,
+    "poke": 1,
+    "pick": 7,
+    "splitPush": 0,
+    "scaling": 3,
+    "early": 9,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/LeeSin.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/LeeSin_0.jpg"
+  },
+  {
+   "id": "Leona",
+   "name": "레오나",
+   "title": "여명의 빛",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 10,
+    "peel": 6,
+    "poke": 0,
+    "pick": 7,
+    "splitPush": 0,
+    "scaling": 5,
+    "early": 7,
+    "burst": 5,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Leona.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Leona_0.jpg"
+  },
+  {
+   "id": "Lillia",
+   "name": "릴리아",
+   "title": "수줍은 꽃",
+   "tags": [
+    "Fighter",
+    "Mage"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 1,
+    "poke": 3,
+    "pick": 3,
+    "splitPush": 1,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lillia.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lillia_0.jpg"
+  },
+  {
+   "id": "Lissandra",
+   "name": "리산드라",
+   "title": "얼음 마녀",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lissandra.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lissandra_0.jpg"
+  },
+  {
+   "id": "Locke",
+   "name": "로크",
+   "title": "잿빛 퇴마사",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Locke.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Locke_0.jpg"
+  },
+  {
+   "id": "Lucian",
+   "name": "루시안",
+   "title": "정화의 사도",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 1,
+    "peel": 2,
+    "poke": 3,
+    "pick": 1,
+    "splitPush": 2,
+    "scaling": 5,
+    "early": 9,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lucian.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lucian_0.jpg"
+  },
+  {
+   "id": "Lulu",
+   "name": "룰루",
+   "title": "요정 마법사",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 1,
+    "peel": 10,
+    "poke": 2,
+    "pick": 1,
+    "splitPush": 0,
+    "scaling": 8,
+    "early": 3,
+    "burst": 2,
+    "sustain": 8,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lulu.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lulu_0.jpg"
+  },
+  {
+   "id": "Lux",
+   "name": "럭스",
+   "title": "광명의 소녀",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lux.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Lux_0.jpg"
+  },
+  {
+   "id": "Malphite",
+   "name": "말파이트",
+   "title": "거석의 파편",
+   "tags": [
+    "Tank",
+    "Mage"
+   ],
+   "positions": [
+    "JGL",
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Malphite.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Malphite_0.jpg"
+  },
+  {
+   "id": "Malzahar",
+   "name": "말자하",
+   "title": "공허의 예언자",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Malzahar.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Malzahar_0.jpg"
+  },
+  {
+   "id": "Maokai",
+   "name": "마오카이",
+   "title": "뒤틀린 나무 정령",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "JGL",
+    "SUP",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 8,
+    "peel": 6,
+    "poke": 1,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 7,
+    "early": 5,
+    "burst": 2,
+    "sustain": 5,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Maokai.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Maokai_0.jpg"
+  },
+  {
+   "id": "MasterYi",
+   "name": "마스터 이",
+   "title": "우주 검사",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/MasterYi.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/MasterYi_0.jpg"
+  },
+  {
+   "id": "Mel",
+   "name": "멜",
+   "title": "영혼의 반향",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID",
+    "ADC"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Mel.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Mel_0.jpg"
+  },
+  {
+   "id": "Milio",
+   "name": "밀리오",
+   "title": "온화한 불꽃",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 1,
+    "peel": 10,
+    "poke": 1,
+    "pick": 0,
+    "splitPush": 0,
+    "scaling": 8,
+    "early": 3,
+    "burst": 1,
+    "sustain": 9,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Milio.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Milio_0.jpg"
+  },
+  {
+   "id": "MissFortune",
+   "name": "미스 포츈",
+   "title": "현상금 사냥꾼",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/MissFortune.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/MissFortune_0.jpg"
+  },
+  {
+   "id": "MonkeyKing",
+   "name": "오공",
+   "title": "원숭이 왕",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/MonkeyKing.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/MonkeyKing_0.jpg"
+  },
+  {
+   "id": "Mordekaiser",
+   "name": "모데카이저",
+   "title": "강철의 망령",
+   "tags": [
+    "Fighter",
+    "Mage"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Mordekaiser.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Mordekaiser_0.jpg"
+  },
+  {
+   "id": "Morgana",
+   "name": "모르가나",
+   "title": "타락한 자",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Morgana.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Morgana_0.jpg"
+  },
+  {
+   "id": "Naafiri",
+   "name": "나피리",
+   "title": "백 번 무는 사냥개",
+   "tags": [
+    "Assassin",
+    "Fighter"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 1,
+    "poke": 2,
+    "pick": 6,
+    "splitPush": 3,
+    "scaling": 4,
+    "early": 7,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Naafiri.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Naafiri_0.jpg"
+  },
+  {
+   "id": "Nami",
+   "name": "나미",
+   "title": "파도 소환사",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nami.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nami_0.jpg"
+  },
+  {
+   "id": "Nasus",
+   "name": "나서스",
+   "title": "사막의 관리자",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nasus.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nasus_0.jpg"
+  },
+  {
+   "id": "Nautilus",
+   "name": "노틸러스",
+   "title": "심해의 타이탄",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 9,
+    "peel": 5,
+    "poke": 0,
+    "pick": 10,
+    "splitPush": 0,
+    "scaling": 5,
+    "early": 7,
+    "burst": 4,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nautilus.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nautilus_0.jpg"
+  },
+  {
+   "id": "Neeko",
+   "name": "니코",
+   "title": "알쏭달쏭 카멜레온",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Neeko.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Neeko_0.jpg"
+  },
+  {
+   "id": "Nidalee",
+   "name": "니달리",
+   "title": "야성의 사냥꾼",
+   "tags": [
+    "Assassin",
+    "Mage"
+   ],
+   "positions": [
+    "JGL",
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 0,
+    "peel": 0,
+    "poke": 8,
+    "pick": 3,
+    "splitPush": 0,
+    "scaling": 3,
+    "early": 8,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nidalee.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nidalee_0.jpg"
+  },
+  {
+   "id": "Nilah",
+   "name": "닐라",
+   "title": "해방된 기쁨",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nilah.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nilah_0.jpg"
+  },
+  {
+   "id": "Nocturne",
+   "name": "녹턴",
+   "title": "영원한 악몽",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 7,
+    "peel": 1,
+    "poke": 0,
+    "pick": 6,
+    "splitPush": 1,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nocturne.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nocturne_0.jpg"
+  },
+  {
+   "id": "Nunu",
+   "name": "누누와 윌럼프",
+   "title": "소년과 설인",
+   "tags": [
+    "Tank",
+    "Mage"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 5,
+    "peel": 4,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nunu.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Nunu_0.jpg"
+  },
+  {
+   "id": "Olaf",
+   "name": "올라프",
+   "title": "광전사",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Olaf.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Olaf_0.jpg"
+  },
+  {
+   "id": "Orianna",
+   "name": "오리아나",
+   "title": "시계태엽 소녀",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 7,
+    "peel": 4,
+    "poke": 4,
+    "pick": 3,
+    "splitPush": 0,
+    "scaling": 8,
+    "early": 4,
+    "burst": 6,
+    "sustain": 1,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Orianna.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Orianna_0.jpg"
+  },
+  {
+   "id": "Ornn",
+   "name": "오른",
+   "title": "거산의 화염",
+   "tags": [
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 8,
+    "peel": 5,
+    "poke": 1,
+    "pick": 2,
+    "splitPush": 1,
+    "scaling": 8,
+    "early": 3,
+    "burst": 2,
+    "sustain": 3,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ornn.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ornn_0.jpg"
+  },
+  {
+   "id": "Pantheon",
+   "name": "판테온",
+   "title": "불굴의 창",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL",
+    "SUP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Pantheon.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Pantheon_0.jpg"
+  },
+  {
+   "id": "Poppy",
+   "name": "뽀삐",
+   "title": "망치의 수호자",
+   "tags": [
+    "Tank",
+    "Fighter"
+   ],
+   "positions": [
+    "SUP",
+    "JGL",
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 8,
+    "poke": 0,
+    "pick": 6,
+    "splitPush": 1,
+    "scaling": 5,
+    "early": 6,
+    "burst": 3,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Poppy.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Poppy_0.jpg"
+  },
+  {
+   "id": "Pyke",
+   "name": "파이크",
+   "title": "핏빛 항구의 학살자",
+   "tags": [
+    "Support",
+    "Assassin"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 7,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Pyke.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Pyke_0.jpg"
+  },
+  {
+   "id": "Qiyana",
+   "name": "키아나",
+   "title": "원소의 여왕",
+   "tags": [
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Qiyana.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Qiyana_0.jpg"
+  },
+  {
+   "id": "Quinn",
+   "name": "퀸",
+   "title": "데마시아의 날개",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Quinn.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Quinn_0.jpg"
+  },
+  {
+   "id": "Rakan",
+   "name": "라칸",
+   "title": "매혹하는 자",
+   "tags": [
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 9,
+    "peel": 7,
+    "poke": 1,
+    "pick": 6,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rakan.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Rakan_0.jpg"
+  },
+  {
+   "id": "Rammus",
+   "name": "람머스",
+   "title": "중무장 아르마딜로",
+   "tags": [
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rammus.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Rammus_0.jpg"
+  },
+  {
+   "id": "RekSai",
+   "name": "렉사이",
+   "title": "공허의 복병",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/RekSai.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/RekSai_0.jpg"
+  },
+  {
+   "id": "Rell",
+   "name": "렐",
+   "title": "철의 여인",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 10,
+    "peel": 5,
+    "poke": 0,
+    "pick": 7,
+    "splitPush": 0,
+    "scaling": 5,
+    "early": 7,
+    "burst": 4,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rell.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Rell_0.jpg"
+  },
+  {
+   "id": "Renata",
+   "name": "레나타 글라스크",
+   "title": "화공 남작",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 4,
+    "peel": 8,
+    "poke": 2,
+    "pick": 3,
+    "splitPush": 0,
+    "scaling": 7,
+    "early": 4,
+    "burst": 3,
+    "sustain": 5,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Renata.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Renata_0.jpg"
+  },
+  {
+   "id": "Renekton",
+   "name": "레넥톤",
+   "title": "사막의 도살자",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 5,
+    "peel": 2,
+    "poke": 2,
+    "pick": 3,
+    "splitPush": 3,
+    "scaling": 3,
+    "early": 9,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 3
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Renekton.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Renekton_0.jpg"
+  },
+  {
+   "id": "Rengar",
+   "name": "렝가",
+   "title": "추적하는 사자",
+   "tags": [
+    "Assassin",
+    "Fighter"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 5,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rengar.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Rengar_0.jpg"
+  },
+  {
+   "id": "Riven",
+   "name": "리븐",
+   "title": "추방자",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Riven.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Riven_0.jpg"
+  },
+  {
+   "id": "Rumble",
+   "name": "럼블",
+   "title": "기계 악동",
+   "tags": [
+    "Fighter",
+    "Mage"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 5,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 6,
+    "burst": 7,
+    "sustain": 1,
+    "objective": 7
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rumble.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Rumble_0.jpg"
+  },
+  {
+   "id": "Ryze",
+   "name": "라이즈",
+   "title": "룬 마법사",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 3,
+    "pick": 2,
+    "splitPush": 3,
+    "scaling": 9,
+    "early": 3,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ryze.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ryze_0.jpg"
+  },
+  {
+   "id": "Samira",
+   "name": "사미라",
+   "title": "사막의 장미",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Samira.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Samira_0.jpg"
+  },
+  {
+   "id": "Sejuani",
+   "name": "세주아니",
+   "title": "혹한의 분노",
+   "tags": [
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 9,
+    "peel": 5,
+    "poke": 1,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 5,
+    "burst": 3,
+    "sustain": 3,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sejuani.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Sejuani_0.jpg"
+  },
+  {
+   "id": "Senna",
+   "name": "세나",
+   "title": "구원자",
+   "tags": [
+    "Support",
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Senna.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Senna_0.jpg"
+  },
+  {
+   "id": "Seraphine",
+   "name": "세라핀",
+   "title": "노래하는 별",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Seraphine.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Seraphine_0.jpg"
+  },
+  {
+   "id": "Sett",
+   "name": "세트",
+   "title": "우두머리",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP",
+    "SUP",
+    "MID"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sett.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Sett_0.jpg"
+  },
+  {
+   "id": "Shaco",
+   "name": "샤코",
+   "title": "악마 어릿광대",
+   "tags": [
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Shaco.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Shaco_0.jpg"
+  },
+  {
+   "id": "Shen",
+   "name": "쉔",
+   "title": "황혼의 눈",
+   "tags": [
+    "Tank"
+   ],
+   "positions": [
+    "SUP",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Shen.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Shen_0.jpg"
+  },
+  {
+   "id": "Shyvana",
+   "name": "쉬바나",
+   "title": "하프 드래곤",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL",
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Shyvana.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Shyvana_0.jpg"
+  },
+  {
+   "id": "Singed",
+   "name": "신지드",
+   "title": "미친 화학자",
+   "tags": [
+    "Tank",
+    "Mage"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Singed.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Singed_0.jpg"
+  },
+  {
+   "id": "Sion",
+   "name": "사이온",
+   "title": "언데드 학살병기",
+   "tags": [
+    "Tank",
+    "Fighter"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sion.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Sion_0.jpg"
+  },
+  {
+   "id": "Sivir",
+   "name": "시비르",
+   "title": "전장의 여제",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 0,
+    "peel": 3,
+    "poke": 3,
+    "pick": 0,
+    "splitPush": 1,
+    "scaling": 7,
+    "early": 4,
+    "burst": 4,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sivir.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Sivir_0.jpg"
+  },
+  {
+   "id": "Skarner",
+   "name": "스카너",
+   "title": "태고의 군주",
+   "tags": [
+    "Tank",
+    "Fighter"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 8,
+    "peel": 4,
+    "poke": 1,
+    "pick": 6,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 5,
+    "burst": 3,
+    "sustain": 3,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Skarner.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Skarner_0.jpg"
+  },
+  {
+   "id": "Smolder",
+   "name": "스몰더",
+   "title": "꼬마 불꽃용",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC",
+    "MID"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 0,
+    "peel": 1,
+    "poke": 3,
+    "pick": 0,
+    "splitPush": 1,
+    "scaling": 10,
+    "early": 2,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 6
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Smolder.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Smolder_0.jpg"
+  },
+  {
+   "id": "Sona",
+   "name": "소나",
+   "title": "현의 명인",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sona.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Sona_0.jpg"
+  },
+  {
+   "id": "Soraka",
+   "name": "소라카",
+   "title": "별의 아이",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Soraka.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Soraka_0.jpg"
+  },
+  {
+   "id": "Swain",
+   "name": "스웨인",
+   "title": "녹서스 대장군",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Swain.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Swain_0.jpg"
+  },
+  {
+   "id": "Sylas",
+   "name": "사일러스",
+   "title": "해방된 자",
+   "tags": [
+    "Mage",
+    "Assassin"
+   ],
+   "positions": [
+    "MID",
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sylas.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Sylas_0.jpg"
+  },
+  {
+   "id": "Syndra",
+   "name": "신드라",
+   "title": "어둠의 여제",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "ADC"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 1,
+    "poke": 6,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 7,
+    "early": 5,
+    "burst": 9,
+    "sustain": 1,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Syndra.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Syndra_0.jpg"
+  },
+  {
+   "id": "TahmKench",
+   "name": "탐 켄치",
+   "title": "강의 폭군",
+   "tags": [
+    "Tank",
+    "Support"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 6,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/TahmKench.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/TahmKench_0.jpg"
+  },
+  {
+   "id": "Taliyah",
+   "name": "탈리야",
+   "title": "바위술사",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 4,
+    "peel": 3,
+    "poke": 4,
+    "pick": 4,
+    "splitPush": 1,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 1,
+    "objective": 7
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Taliyah.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Taliyah_0.jpg"
+  },
+  {
+   "id": "Talon",
+   "name": "탈론",
+   "title": "검의 그림자",
+   "tags": [
+    "Assassin"
+   ],
+   "positions": [
+    "JGL",
+    "MID"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Talon.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Talon_0.jpg"
+  },
+  {
+   "id": "Taric",
+   "name": "타릭",
+   "title": "발로란의 방패",
+   "tags": [
+    "Support",
+    "Tank"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 6,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 4,
+    "sustain": 4,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Taric.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Taric_0.jpg"
+  },
+  {
+   "id": "Teemo",
+   "name": "티모",
+   "title": "날쌘 정찰병",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Teemo.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Teemo_0.jpg"
+  },
+  {
+   "id": "Thresh",
+   "name": "쓰레쉬",
+   "title": "지옥의 간수",
+   "tags": [
+    "Support",
+    "Tank"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 6,
+    "peel": 8,
+    "poke": 1,
+    "pick": 9,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 6,
+    "burst": 3,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Thresh.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Thresh_0.jpg"
+  },
+  {
+   "id": "Tristana",
+   "name": "트리스타나",
+   "title": "요들 사수",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "ADC",
+    "MID",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 1,
+    "peel": 1,
+    "poke": 3,
+    "pick": 0,
+    "splitPush": 2,
+    "scaling": 8,
+    "early": 5,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Tristana.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Tristana_0.jpg"
+  },
+  {
+   "id": "Trundle",
+   "name": "트런들",
+   "title": "트롤 왕",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Trundle.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Trundle_0.jpg"
+  },
+  {
+   "id": "Tryndamere",
+   "name": "트린다미어",
+   "title": "야만전사 왕",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP",
+    "MID"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Tryndamere.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Tryndamere_0.jpg"
+  },
+  {
+   "id": "TwistedFate",
+   "name": "트위스티드 페이트",
+   "title": "카드의 달인",
+   "tags": [
+    "Mage",
+    "Marksman"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/TwistedFate.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/TwistedFate_0.jpg"
+  },
+  {
+   "id": "Twitch",
+   "name": "트위치",
+   "title": "역병 쥐",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Twitch.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Twitch_0.jpg"
+  },
+  {
+   "id": "Udyr",
+   "name": "우디르",
+   "title": "정령 주술사",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 7,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Udyr.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Udyr_0.jpg"
+  },
+  {
+   "id": "Urgot",
+   "name": "우르곳",
+   "title": "살상 병기",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Urgot.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Urgot_0.jpg"
+  },
+  {
+   "id": "Varus",
+   "name": "바루스",
+   "title": "응징의 화살",
+   "tags": [
+    "Marksman",
+    "Mage"
+   ],
+   "positions": [
+    "ADC",
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 1,
+    "peel": 1,
+    "poke": 9,
+    "pick": 3,
+    "splitPush": 0,
+    "scaling": 7,
+    "early": 6,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Varus.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Varus_0.jpg"
+  },
+  {
+   "id": "Vayne",
+   "name": "베인",
+   "title": "어둠 사냥꾼",
+   "tags": [
+    "Marksman",
+    "Assassin"
+   ],
+   "positions": [
+    "TOP",
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 6,
+    "early": 6,
+    "burst": 8,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vayne.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Vayne_0.jpg"
+  },
+  {
+   "id": "Veigar",
+   "name": "베이가",
+   "title": "악의 작은 지배자",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Veigar.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Veigar_0.jpg"
+  },
+  {
+   "id": "Velkoz",
+   "name": "벨코즈",
+   "title": "공허의 눈",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "SUP",
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Velkoz.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Velkoz_0.jpg"
+  },
+  {
+   "id": "Vex",
+   "name": "벡스",
+   "title": "우울주의자",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "MIXED",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vex.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Vex_0.jpg"
+  },
+  {
+   "id": "Vi",
+   "name": "바이",
+   "title": "필트오버의 집행자",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 7,
+    "peel": 1,
+    "poke": 0,
+    "pick": 8,
+    "splitPush": 0,
+    "scaling": 4,
+    "early": 8,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vi.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Vi_0.jpg"
+  },
+  {
+   "id": "Viego",
+   "name": "비에고",
+   "title": "몰락한 왕",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 1,
+    "poke": 1,
+    "pick": 4,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Viego.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Viego_0.jpg"
+  },
+  {
+   "id": "Viktor",
+   "name": "빅토르",
+   "title": "아케인의 전령관",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID",
+    "ADC"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 7,
+    "pick": 3,
+    "splitPush": 2,
+    "scaling": 8,
+    "early": 4,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Viktor.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Viktor_0.jpg"
+  },
+  {
+   "id": "Vladimir",
+   "name": "블라디미르",
+   "title": "진홍빛 사신",
+   "tags": [
+    "Mage",
+    "Fighter"
+   ],
+   "positions": [
+    "TOP",
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 6,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vladimir.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Vladimir_0.jpg"
+  },
+  {
+   "id": "Volibear",
+   "name": "볼리베어",
+   "title": "무자비한 폭풍",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 7,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Volibear.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Volibear_0.jpg"
+  },
+  {
+   "id": "Warwick",
+   "name": "워윅",
+   "title": "자운의 고삐 풀린 분노",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Warwick.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Warwick_0.jpg"
+  },
+  {
+   "id": "Xayah",
+   "name": "자야",
+   "title": "저항하는 자",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Xayah.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Xayah_0.jpg"
+  },
+  {
+   "id": "Xerath",
+   "name": "제라스",
+   "title": "초월한 마법사",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "MID",
+    "ADC"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Xerath.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Xerath_0.jpg"
+  },
+  {
+   "id": "XinZhao",
+   "name": "신 짜오",
+   "title": "데마시아의 호위무사",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 5,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/XinZhao.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/XinZhao_0.jpg"
+  },
+  {
+   "id": "Yasuo",
+   "name": "야스오",
+   "title": "용서받지 못한 자",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "MID",
+    "TOP",
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yasuo.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yasuo_0.jpg"
+  },
+  {
+   "id": "Yone",
+   "name": "요네",
+   "title": "잊히지 못한 자",
+   "tags": [
+    "Fighter",
+    "Assassin"
+   ],
+   "positions": [
+    "MID",
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 7,
+    "burst": 7,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yone.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yone_0.jpg"
+  },
+  {
+   "id": "Yorick",
+   "name": "요릭",
+   "title": "영혼의 길잡이",
+   "tags": [
+    "Fighter",
+    "Tank"
+   ],
+   "positions": [
+    "TOP"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 6,
+    "peel": 4,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 7,
+    "early": 6,
+    "burst": 4,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yorick.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yorick_0.jpg"
+  },
+  {
+   "id": "Yunara",
+   "name": "유나라",
+   "title": "꺾이지 않는 신념",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 7,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yunara.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yunara_0.jpg"
+  },
+  {
+   "id": "Yuumi",
+   "name": "유미",
+   "title": "마법 고양이",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yuumi.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Yuumi_0.jpg"
+  },
+  {
+   "id": "Zaahen",
+   "name": "자헨",
+   "title": "저물지 않는 자",
+   "tags": [
+    "Fighter"
+   ],
+   "positions": [
+    "TOP",
+    "JGL"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 4,
+    "peel": 2,
+    "poke": 2,
+    "pick": 2,
+    "splitPush": 4,
+    "scaling": 6,
+    "early": 6,
+    "burst": 5,
+    "sustain": 4,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zaahen.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zaahen_0.jpg"
+  },
+  {
+   "id": "Zac",
+   "name": "자크",
+   "title": "비밀 병기",
+   "tags": [
+    "Tank",
+    "Fighter"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 9,
+    "peel": 4,
+    "poke": 0,
+    "pick": 7,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 5,
+    "burst": 3,
+    "sustain": 5,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zac.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zac_0.jpg"
+  },
+  {
+   "id": "Zed",
+   "name": "제드",
+   "title": "그림자의 주인",
+   "tags": [
+    "Assassin"
+   ],
+   "positions": [
+    "JGL",
+    "MID"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 2,
+    "pick": 4,
+    "splitPush": 3,
+    "scaling": 5,
+    "early": 6,
+    "burst": 7,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zed.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zed_0.jpg"
+  },
+  {
+   "id": "Zeri",
+   "name": "제리",
+   "title": "자운의 불꽃",
+   "tags": [
+    "Marksman"
+   ],
+   "positions": [
+    "ADC"
+   ],
+   "dmg": "AD",
+   "traits": {
+    "engage": 0,
+    "peel": 1,
+    "poke": 4,
+    "pick": 0,
+    "splitPush": 3,
+    "scaling": 8,
+    "early": 4,
+    "burst": 5,
+    "sustain": 3,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zeri.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zeri_0.jpg"
+  },
+  {
+   "id": "Ziggs",
+   "name": "직스",
+   "title": "마법공학 폭파병",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "ADC",
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 2,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ziggs.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Ziggs_0.jpg"
+  },
+  {
+   "id": "Zilean",
+   "name": "질리언",
+   "title": "시간의 수호자",
+   "tags": [
+    "Support",
+    "Mage"
+   ],
+   "positions": [
+    "SUP",
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 5,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 3,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zilean.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zilean_0.jpg"
+  },
+  {
+   "id": "Zoe",
+   "name": "조이",
+   "title": "여명의 성위",
+   "tags": [
+    "Mage"
+   ],
+   "positions": [
+    "MID"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 2,
+    "poke": 4,
+    "pick": 2,
+    "splitPush": 2,
+    "scaling": 6,
+    "early": 5,
+    "burst": 6,
+    "sustain": 2,
+    "objective": 4
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zoe.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zoe_0.jpg"
+  },
+  {
+   "id": "Zyra",
+   "name": "자이라",
+   "title": "가시 덩굴의 복수",
+   "tags": [
+    "Mage",
+    "Support"
+   ],
+   "positions": [
+    "JGL"
+   ],
+   "dmg": "AP",
+   "traits": {
+    "engage": 3,
+    "peel": 3,
+    "poke": 6,
+    "pick": 5,
+    "splitPush": 0,
+    "scaling": 6,
+    "early": 5,
+    "burst": 5,
+    "sustain": 1,
+    "objective": 5
+   },
+   "icon": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zyra.png",
+   "splash": "https://ddragon.leagueoflegends.com/cdn/img/champion/loading/Zyra_0.jpg"
+  }
+ ]
+}
