@@ -94,3 +94,16 @@ describe('generated data (src/data/players.json)', () => {
     }
   })
 })
+
+describe('announced rosters', () => {
+  it('every team has five named players and DRX / BNK use the announced 2027 lineup', () => {
+    for (const t of TEAMS) {
+      const ps = t.roster.map((id) => PLAYERS.find((p) => p.id === id)!)
+      expect(ps.length).toBe(5)
+      for (const p of ps) { expect(p.placeholder, p.id).toBeFalsy(); expect(p.ign).not.toBe('미정') }
+    }
+    const names = (team: string) => PLAYERS.filter((p) => p.team === team).sort((a, b) => ['TOP', 'JGL', 'MID', 'ADC', 'SUP'].indexOf(a.role) - ['TOP', 'JGL', 'MID', 'ADC', 'SUP'].indexOf(b.role)).map((p) => p.ign)
+    expect(names('DRX')).toEqual(['Haetae', 'Lucid', 'Scout', 'Viper', 'Duro'])
+    expect(names('BNK')).toEqual(['Thanatos', 'Vincenzo', 'VicLa', 'Noah', 'Quantum'])
+  })
+})

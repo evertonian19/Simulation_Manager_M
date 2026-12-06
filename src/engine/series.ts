@@ -1,8 +1,8 @@
-import { INTL_PLAYERS, PLAYERS, TEAM_BY_ID } from '../data'
-import { aiChoose } from '../ai/draftAI'
+import { CHAMPIONS, INTL_PLAYERS, PLAYERS, TEAM_BY_ID } from '../data'
+import { aiChoose, openPlayers } from '../ai/draftAI'
 import { chooseTactics } from '../ai/tacticsAI'
 import type { Style } from './tactics'
-import { applyAction, carryOver, currentStep, firstOf, isDone, lockAfterGame, finalPlayers, newDraft, type DraftState } from './draft'
+import { applyAction, carryOver, currentStep, skipAction, unavailable, firstOf, isDone, lockAfterGame, finalPlayers, newDraft, type DraftState } from './draft'
 import { aiSideChoice, firstGameSides, sidesAfterLoss } from './sides'
 import { applyGame, readinessMap, type CondMap } from './condition'
 import { coachEdge } from './coach'
@@ -32,6 +32,33 @@ export function aiDraftStep(d: DraftState, blueId: string, redId: string, patch:
   const side: Side = currentStep(d)!.side
   const mine = rosterOf(side === 'blue' ? blueId : redId), theirs = rosterOf(side === 'blue' ? redId : blueId)
   return applyAction(d, aiChoose({ d, side, patch, rng, mine, theirs }))
+}
+
+/**
+ * The AI's turn that can never stall: if the normal choice throws or does not advance the draft, a legal champion is taken instead
+ * (best mastery for the next open player on a pick, the first free champion on a ban); with nothing legal the step is skipped.
+ * Always returns a state with `step + 1`.
+ */
+export function aiTurnSafe(d: DraftState, blueId: string, redId: string, patch: Patch, rng: Rng): DraftState {
+  try {
+    const n = aiDraftStep(d, blueId, redId, patch, rng)
+    if (n.step === d.step + 1) return n
+  } catch (e) { console.warn('draft AI fallback', e) }
+  const step = currentStep(d)
+  if (!step) return d
+  try {
+    const taken = unavailable(d)
+    const free = CHAMPIONS.filter((c) => !taken.has(c.id))
+    if (!free.length) return skipAction(d)
+    let pick = free[0].id
+    if (step.kind === 'pick') {
+      const mine = rosterOf(step.side === 'blue' ? blueId : redId)
+      const open = openPlayers(d.picks[step.side], mine)
+      const score = (id: string) => Math.max(0, ...open.map((p) => p.pool?.[id] ?? 0))
+      pick = free.reduce((a, c) => (score(c.id) > score(a.id) ? c : a), free[0]).id
+    }
+    return applyAction(d, pick)
+  } catch (e) { console.warn('draft AI fallback 2', e); return skipAction(d) }
 }
 
 export interface SetupExtras { tactics?: Record<string, Style>; concept?: MatchSetup['concept']; confidence?: Record<string, number>; condition?: Record<string, number>; focus?: MatchSetup['focus']; growth?: MatchSetup['growth']; coachEdge?: MatchSetup['coachEdge'] }

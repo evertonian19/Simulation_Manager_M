@@ -1,5 +1,6 @@
 // Minimap geometry in 0..1 coordinates, derived from real Summoner's Rift game coordinates.
 // Blue base is bottom-left, red base is top-right (matches Data Dragon map11.png).
+import { WALK_N, WALK_ROWS } from './walkMask'
 export type Lane = 'TOP' | 'MID' | 'BOT'
 export const LANES: Lane[] = ['TOP', 'MID', 'BOT']
 export type XY = [number, number]
@@ -89,71 +90,108 @@ export const CAMPS: { kind: CampKind; pos: XY; side: 'blue' | 'red' | null }[] =
 export const CAMP_FIRST: number[] = CAMPS.map((c) => (c.kind === 'scuttle' ? 210 : 90))
 export const CAMP_RESPAWN: number[] = CAMPS.map((c) => (c.kind === 'scuttle' ? 150 : c.kind === 'blue' || c.kind === 'red' ? 300 : 135))
 
-// ---- navigation graph: hand-authored. Nodes are the lane vertices, the jungle camps, the pits and a few junction points; links follow the paths
-// champions really take (lane, jungle exits, river). Everything is authored for the blue half and mirrored for red. ----
-const NAV: XY[] = []
+// ---- walking: path finding on the real minimap's walkability mask (jungle walls from Data Dragon, see scripts/gen-walkmask.ts) ----
 const near = (p: XY, q: XY) => Math.hypot(p[0] - q[0], p[1] - q[1])
-const addNav = (p: XY) => { const i = NAV.findIndex((q) => near(p, q) < 0.012); if (i >= 0) return i; NAV.push(p); return NAV.length - 1 }
-const NAV_EDGES: [number, number][] = []
-for (const l of LANES) { const ids = PATHS[l].map(addNav); for (let i = 1; i < ids.length; i++) NAV_EDGES.push([ids[i - 1], ids[i]]) }
-CAMPS.forEach((c) => addNav(c.pos))
-addNav(OBJ_POS.dragon); addNav(OBJ_POS.baron)
-// game coordinates of the blue half's lane vertices, camps, pits and junction points (names only for reading)
-const G = {
-  tInhib: [1169, 4287], tInner: [1512, 6699], tOuter: [981, 10441],
-  mInhib: [3651, 3696], mInner: [5048, 4812], mOuter: [5846, 6396], mid: [7435, 7490],
-  bInhib: [4281, 1253], bInner: [6919, 1483], bOuter: [10504, 1029],
-  buff: [3821, 7901], gromp: [2112, 8372], wolves: [3800, 6500], raptors: [6830, 5410], red: [7762, 3994], krugs: [8400, 2700],
-  dragon: [9866, 4414], baron: [5007, 10471], scuttleTop: [4400, 9600], scuttleBot: [10470, 5380],
-  j1: [3000, 5300], j2: [5400, 7000], j3: [3000, 9800], j4: [5600, 3300], j5: [7100, 2900], riverTop: [6200, 8900], riverBot: [8700, 6100],
-  // red-side camps that the blue half links to (mirror images of blue camps)
-  rRaptors: [W - 6830, H - 5410], rRed: [W - 7762, H - 3994], rKrugs: [W - 8400, H - 2700],
-} as Record<string, XY>
-const LINKS: [string, string][] = [
-  // blue top jungle: buff, gromp, wolves and their exits to the top lane, the mid lane and the base side
-  ['buff', 'wolves'], ['buff', 'gromp'], ['buff', 'j2'], ['buff', 'j3'], ['gromp', 'j3'], ['gromp', 'tInner'], ['gromp', 'tOuter'],
-  ['wolves', 'j1'], ['wolves', 'j2'], ['j1', 'tInhib'], ['j1', 'tInner'], ['j1', 'mInhib'], ['j2', 'mOuter'], ['j2', 'riverTop'], ['j3', 'tOuter'], ['j3', 'scuttleTop'],
-  // top river: scuttle crab, baron pit and the way into the red jungle behind it
-  ['scuttleTop', 'baron'], ['scuttleTop', 'riverTop'], ['baron', 'riverTop'], ['baron', 'rRed'], ['baron', 'rKrugs'],
-  // mid and the river towards the dragon pit
-  ['riverTop', 'mid'], ['riverTop', 'rRaptors'], ['mid', 'riverBot'], ['mInner', 'j4'], ['mOuter', 'raptors'],
-  // blue bottom jungle: raptors, red buff, krugs and the way to the bot lane
-  ['raptors', 'red'], ['raptors', 'riverBot'], ['raptors', 'j4'], ['red', 'krugs'], ['red', 'j5'], ['j4', 'j5'], ['j4', 'mInhib'], ['j4', 'bInhib'], ['j5', 'bInner'], ['krugs', 'bInner'], ['krugs', 'bOuter'],
-  // dragon pit and its crab
-  ['riverBot', 'dragon'], ['riverBot', 'scuttleBot'], ['dragon', 'scuttleBot'], ['dragon', 'red'], ['dragon', 'krugs'],
-]
-const gm = (n: string): XY => fromGame(G[n]), gmM = (n: string): XY => fromGame(mirror(G[n]))
-for (const [a, b] of LINKS) {
-  NAV_EDGES.push([addNav(gm(a)), addNav(gm(b))])
-  NAV_EDGES.push([addNav(gmM(a)), addNav(gmM(b))])
-}
-export const NAV_NODES = NAV
-export const NAV_LINKS = NAV_EDGES
-const NN = NAV.length
-const DIST: number[][] = Array.from({ length: NN }, (_, i) => Array.from({ length: NN }, (_, j) => (i === j ? 0 : Infinity)))
-const NEXT: number[][] = Array.from({ length: NN }, (_, i) => Array.from({ length: NN }, (_, j) => (i === j ? j : -1)))
-for (const [a, b] of NAV_EDGES) { const d = near(NAV[a], NAV[b]); if (d < DIST[a][b]) { DIST[a][b] = DIST[b][a] = d; NEXT[a][b] = b; NEXT[b][a] = a } }
-for (let k = 0; k < NN; k++) for (let i = 0; i < NN; i++) for (let j = 0; j < NN; j++) {
-  if (DIST[i][k] + DIST[k][j] < DIST[i][j]) { DIST[i][j] = DIST[i][k] + DIST[k][j]; NEXT[i][j] = NEXT[i][k] }
-}
+const GN = WALK_N
+const OK = new Uint8Array(GN * GN)
+WALK_ROWS.forEach((r, y) => { for (let x = 0; x < GN; x++) OK[y * GN + x] = r.charCodeAt(x) === 49 ? 1 : 0 })
+const cellOf = ([x, y]: XY) => Math.max(0, Math.min(GN - 1, Math.floor(y * GN))) * GN + Math.max(0, Math.min(GN - 1, Math.floor(x * GN)))
+const centerOf = (c: number): XY => [((c % GN) + 0.5) / GN, (Math.floor(c / GN) + 0.5) / GN]
+const NB: [number, number, number][] = [[1, 0, 1], [-1, 0, 1], [0, 1, 1], [0, -1, 1], [1, 1, Math.SQRT2], [1, -1, Math.SQRT2], [-1, 1, Math.SQRT2], [-1, -1, Math.SQRT2]]
 
-
-/** Waypoints (ending at `to`) for walking from `from` to `to` over the navigation graph. */
-export function route(from: XY, to: XY): XY[] {
-  // enter and leave the graph at whichever of the three nearest nodes gives the shortest total walk
-  const nearest3 = (p: XY) => NAV.map((q, i) => [i, near(p, q)] as [number, number]).sort((x, y) => x[1] - y[1]).slice(0, 3)
-  let a = 0, b = 0, best = Infinity
-  for (const [i, di] of nearest3(from)) for (const [j, dj] of nearest3(to)) {
-    const d = di + DIST[i][j] + dj
-    if (d < best) { best = d; a = i; b = j }
+/** The nearest walkable cell to a cell (itself when it is walkable). */
+function walkable(c: number): number {
+  if (OK[c]) return c
+  const cx = c % GN, cy = Math.floor(c / GN)
+  for (let r = 1; r < GN; r++) {
+    let best = -1, bd = Infinity
+    for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue
+      const x = cx + dx, y = cy + dy
+      if (x < 0 || y < 0 || x >= GN || y >= GN || !OK[y * GN + x]) continue
+      const d = dx * dx + dy * dy
+      if (d < bd) { bd = d; best = y * GN + x }
+    }
+    if (best >= 0) return best
   }
-  const pts: XY[] = []
-  for (let c = a; c !== b && c >= 0; c = NEXT[c][b]) pts.push(NAV[c])
-  pts.push(NAV[b])
-  // drop leading nodes that are behind us (we are already past them on the way to the next one) and trailing ones past the target
-  while (pts.length > 1 && near(from, pts[1]) < near(pts[0], pts[1])) pts.shift()
-  while (pts.length > 1 && near(to, pts[pts.length - 2]) < near(pts[pts.length - 1], pts[pts.length - 2])) pts.pop()
-  return [...pts, to]
+  return c
+}
+/** A point moved onto the nearest walkable ground (a point that is already walkable is returned unchanged). */
+export function snapToWalk(p: XY): XY {
+  const c = cellOf(p)
+  return OK[c] ? p : centerOf(walkable(c))
+}
+/** Like clearLine, but a champion's body counts too: the lines a third of a cell to either side must be clear as well. */
+function clearWide(a: XY, b: XY): boolean {
+  const dx = b[0] - a[0], dy = b[1] - a[1], len = Math.hypot(dx, dy)
+  if (len < 1e-9) return true
+  const nx = (-dy / len) * (0.33 / GN), ny = (dx / len) * (0.33 / GN)
+  return clearLine(a, b) && clearLine([a[0] + nx, a[1] + ny], [b[0] + nx, b[1] + ny]) && clearLine([a[0] - nx, a[1] - ny], [b[0] - nx, b[1] - ny])
+}
+/** True when a straight walk from a to b stays on walkable ground. */
+export function clearLine(a: XY, b: XY): boolean {
+  const n = Math.ceil(near(a, b) * GN * 3)
+  for (let i = 0; i <= n; i++) {
+    const f = n ? i / n : 0
+    if (!OK[cellOf([a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f])]) return false
+  }
+  return true
+}
+
+// A* over the cells (8 neighbours, no corner cutting), then string pulling; routes are cached per (start cell, goal cell)
+const G = new Float64Array(GN * GN), PARENT = new Int32Array(GN * GN), STAMP = new Int32Array(GN * GN), CLOSED = new Int32Array(GN * GN)
+let stamp = 0
+function cellPath(start: number, goal: number): number[] {
+  stamp++
+  const gx = goal % GN, gy = Math.floor(goal / GN)
+  const h = (c: number) => { const dx = Math.abs((c % GN) - gx), dy = Math.abs(Math.floor(c / GN) - gy); return 1.5 * (dx + dy + (Math.SQRT2 - 2) * Math.min(dx, dy)) }
+  const heap: [number, number][] = [[h(start), start]]
+  G[start] = 0; PARENT[start] = -1; STAMP[start] = stamp
+  while (heap.length) {
+    const top = heap[0], last = heap.pop()!
+    if (heap.length) { heap[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[i], heap[m]] = [heap[m], heap[i]]; i = m } }
+    const c = top[1]
+    if (CLOSED[c] === stamp) continue
+    CLOSED[c] = stamp
+    if (c === goal) { const out: number[] = []; for (let k = c; k >= 0; k = PARENT[k]) out.push(k); return out.reverse() }
+    const cx = c % GN, cy = Math.floor(c / GN)
+    for (const [dx, dy, w] of NB) {
+      const x = cx + dx, y = cy + dy
+      if (x < 0 || y < 0 || x >= GN || y >= GN) continue
+      const n = y * GN + x
+      if (!OK[n] || CLOSED[n] === stamp || (dx && dy && (!OK[cy * GN + x] || !OK[y * GN + cx]))) continue
+      const ng = G[c] + w
+      if (STAMP[n] === stamp && ng >= G[n]) continue
+      G[n] = ng; PARENT[n] = c; STAMP[n] = stamp
+      heap.push([ng + h(n), n]); let i = heap.length - 1
+      while (i > 0) { const q = (i - 1) >> 1; if (heap[q][0] <= heap[i][0]) break; [heap[q], heap[i]] = [heap[i], heap[q]]; i = q }
+    }
+  }
+  return [start] // unreachable pocket: stay put
+}
+
+const PATHS_CACHE = new Map<number, XY[]>()
+/** Waypoints (ending at the walkable point nearest to `to`) for walking from `from` to `to` without crossing a wall. */
+export function route(from: XY, to: XY): XY[] {
+  if (OK[cellOf(from)] && OK[cellOf(to)] && clearWide(from, to)) return [from, to] // open ground: walk straight
+  const start = walkable(cellOf(from)), goal = walkable(cellOf(to))
+  const key = start * GN * GN + goal
+  let pts = PATHS_CACHE.get(key)
+  if (!pts) {
+    const cells = cellPath(start, goal)
+    // string pulling: from each anchor skip ahead to the farthest cell that can be reached in a straight, wall-free line
+    const cs = cells.map(centerOf), res: XY[] = []
+    let a: XY = centerOf(start), i = 0
+    while (i < cs.length) {
+      let j = cs.length - 1
+      while (j > i && !clearWide(a, cs[j])) j--
+      res.push(cs[j]); a = cs[j]; i = j + 1
+    }
+    pts = res
+    PATHS_CACHE.set(key, pts)
+    if (PATHS_CACHE.size > 6000) PATHS_CACHE.delete(PATHS_CACHE.keys().next().value as number)
+  }
+  return OK[cellOf(to)] ? [...pts, to] : pts
 }
 /** Walking distance (map units) along `route(from, to)`. */
 export function routeLength(from: XY, to: XY): number {

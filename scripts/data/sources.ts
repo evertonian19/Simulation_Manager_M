@@ -11,6 +11,18 @@ export const LP_TEAM: Record<string, string> = {
 }
 export const LP_ROLE: Record<string, 'TOP' | 'JGL' | 'MID' | 'ADC' | 'SUP'> = { Top: 'TOP', Jungle: 'JGL', Mid: 'MID', Bot: 'ADC', Support: 'SUP' }
 
+/** Rosters announced officially before Leaguepedia reflects them (its Players.Team / RosterChanges lag): the player is looked up by in-game name and placed on the team. */
+export const ANNOUNCED: Record<string, Partial<Record<'TOP' | 'JGL' | 'MID' | 'ADC' | 'SUP', { id: string; source: string; date: string }>>> = {
+  DRX: {
+    TOP: { id: 'Haetae', source: 'https://www.sheepesports.com/en/articles/kiwoom-drx-completed-roster-for-lck-2027/en', date: '2026-12-04' },
+    JGL: { id: 'Lucid', source: 'https://www.sheepesports.com/en/articles/kiwoom-drx-completed-roster-for-lck-2027/en', date: '2026-12-04' },
+    MID: { id: 'Scout', source: 'https://www.sheepesports.com/en/articles/kiwoom-drx-completed-roster-for-lck-2027/en', date: '2026-12-04' },
+    ADC: { id: 'Viper', source: 'https://insider-gaming.com/drx-lck-roster-2027-scout-viper/', date: '2026-12-04' },
+    SUP: { id: 'Duro', source: 'https://esportnow.gg/lol/news/kiwoom-drx-officially-reveals-its-2027-lck-roster', date: '2026-12-04' },
+  },
+  BNK: { SUP: { id: 'Quantum', source: 'https://x.com/Sheep_Esports/status/2128414538278044116', date: '2026-12-04' } },
+}
+
 export interface LpPlayer { page: string; id: string; team: string; role: string; nativeName: string; birthdate: string; country: string; retired: string; sub: string }
 export interface LpChange { date: string; team: string; player: string; direction: string; roles: string; source: string }
 export interface LpGame { gameId: string; link: string; champ: string; k: number; d: number; a: number; gold: number; cs: number; dmg: number; vis: number; win: boolean; date: string; page: string; team: string; role: string; tk: number }
@@ -20,6 +32,19 @@ const teamList = () => Object.values(LP_TEAM).map((t) => `"${t}"`).join(',')
 export async function lpPlayers(): Promise<LpPlayer[]> {
   const rows = await cargo('Players', '_pageName=page,ID=id,Team=team,Role=role,NativeName=nativeName,Birthdate=birthdate,Country=country,IsRetired=retired,IsSubstitute=sub', `Team IN (${teamList()})`)
   return rows as unknown as LpPlayer[]
+}
+
+/** The announced players, looked up by in-game name (the wiki team is ignored) and put on their new team; a player without a wiki page becomes a bare entry with no record. */
+export async function lpAnnounced(): Promise<LpPlayer[]> {
+  const entries = Object.entries(ANNOUNCED).flatMap(([team, roles]) => Object.entries(roles).map(([role, a]) => ({ team, role: role as keyof typeof LP_ROLE_BACK, ...a! })))
+  const ids = entries.map((e) => `"${e.id}"`).join(',')
+  const rows = (await cargo('Players', '_pageName=page,ID=id,Team=team,Role=role,NativeName=nativeName,Birthdate=birthdate,Country=country,IsRetired=retired,IsSubstitute=sub', `ID IN (${ids})`)) as unknown as LpPlayer[]
+  return entries.map((e) => {
+    const lpRole = Object.keys(LP_ROLE).find((k) => LP_ROLE[k] === e.role)!
+    const hits = rows.filter((r) => r.id.toLowerCase() === e.id.toLowerCase() && r.retired !== '1')
+    const hit = hits.find((r) => r.role === lpRole && r.country === 'South Korea') ?? hits.find((r) => r.role === lpRole) ?? hits[0]
+    return { ...(hit ?? { page: e.id, id: e.id, nativeName: '', birthdate: '', country: 'South Korea', retired: '0', sub: '0' }), id: hit?.id ?? e.id, team: LP_TEAM[e.team], role: lpRole, retired: '0', sub: '0' }
+  })
 }
 
 export async function lpChanges(): Promise<LpChange[]> {

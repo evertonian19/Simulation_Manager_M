@@ -1,13 +1,15 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { DDRAGON_VERSION, TEAM_BY_ID } from '../data'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { DDRAGON_VERSION, SEASON, TEAM_BY_ID } from '../data'
 import { CondMeter } from '../components/Condition'
 import { ChampIcon, TeamBadge } from '../components/Portraits'
 import { GoldGraph } from '../components/GoldGraph'
 import { Minimap } from '../components/Minimap'
+import { MatchIntro } from '../components/MatchIntro'
 import { DRAGON_KEY, MONSTER_ART } from '../components/monsters'
 import { Btn, Card, fmtDur, k } from '../components/ui'
 import { itemIcon, itemName } from '../engine/items'
 import type { GameEvent, MatchResult } from '../engine/matchSim'
+import { activeEvent } from '../engine/calendar'
 import { useGame } from '../store/gameStore'
 import '../styles/draft.css'
 import '../styles/match.css'
@@ -46,12 +48,13 @@ function PlayerRow({ r, f, i, t }: { r: MatchResult; f: MatchResult['frames'][nu
 }
 
 export function MatchScreen() {
-  const { result, go } = useGame()
+  const { result, go, year, season, live } = useGame()
+  const [intro, setIntro] = useState(true)
   const timeRef = useRef(0)
   const evPtr = useRef(0)
   const firstBlood = useRef(false)
   const [, force] = useState(0)
-  const [playing, setPlaying] = useState(true)
+  const [playing, setPlaying] = useState(false) // starts when the opening is over
   const [speed, setSpeed] = useState(1)
   const [banner, setBanner] = useState<Banner | null>(null)
   const r = result!
@@ -84,6 +87,7 @@ export function MatchScreen() {
     return () => clearTimeout(id)
   }, [banner])
 
+  const endIntro = useCallback(() => { setIntro(false); setPlaying(true) }, [])
   const skip = () => { timeRef.current = end; evPtr.current = r.events.length; setBanner(null) }
 
   const t = timeRef.current
@@ -121,6 +125,7 @@ export function MatchScreen() {
 
   return (
     <div className="lol mh-wrap">
+      {intro && <MatchIntro blue={r.blueTeamId} red={r.redTeamId} year={SEASON + year} stage={season ? activeEvent(season.cal).name : 'LCK'} game={(live?.games.length ?? 0) + 1} onDone={endIntro} />}
       <div className="mh-bar lol-frame">
         <div className="mh-team blue">
           <TeamBadge id={r.blueTeamId} size={36} />

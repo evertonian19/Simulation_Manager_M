@@ -100,8 +100,8 @@
   "nationality": "대한민국"
  },
  "Haetae": {
-  "realName": null,
-  "birthYear": null,
+  "realName": "심수현",
+  "birthYear": 2006,
   "nationality": "대한민국"
  },
  "Bluffing": {
@@ -242,6 +242,11 @@
  "GIDEON": {
   "realName": "김민성",
   "birthYear": 2003,
+  "nationality": "대한민국"
+ },
+ "Quantum": {
+  "realName": "손정환",
+  "birthYear": 2004,
   "nationality": "대한민국"
  }
 }

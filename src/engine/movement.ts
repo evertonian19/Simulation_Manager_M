@@ -4,7 +4,7 @@
 // and fights/objectives are attended by the players involved (who start walking before the event happens).
 import type { GameEvent } from './matchSim'
 import { FIRST_WAVE, newWave, stepWave, type LaneWave } from './waves'
-import { WARD_SPOTS, BASE, CAMPS, LANES, OBJ_POS, lanePos, route, routeLength, towerP, type Lane, type XY } from './mapGeo'
+import { WARD_SPOTS, BASE, clearLine, snapToWalk, CAMPS, LANES, OBJ_POS, lanePos, route, routeLength, towerP, type Lane, type XY } from './mapGeo'
 
 type Side = 'blue' | 'red'
 export interface MovePlayer { idx: number; side: Side; role: 'TOP' | 'JGL' | 'MID' | 'ADC' | 'SUP'; home: Lane | 'JGL'; respawnAt: number; deathAt: number }
@@ -195,12 +195,12 @@ export function createMovement(ctx: MoveCtx): Mover {
     }
   }
 
-  function walk(i: number, goal: XY, speed: number) {
-    const q = st[i]
-    // a goal that only drifted a little (the wave moved) just moves the last waypoint; a new destination is re-routed
-    if (!q.goal || dist(q.goal, goal) > 0.08) q.route = route(q.pos, goal)
-    else if (q.route.length) q.route[q.route.length - 1] = goal
-    else q.route = [goal]
+  function walk(i: number, rawGoal: XY, speed: number) {
+    const q = st[i], goal = snapToWalk(rawGoal)
+    // a goal that only drifted a little just moves the last waypoint (if the walk to it is still wall-free); a new destination is re-routed
+    const prev = q.route.length > 1 ? q.route[q.route.length - 2] : q.pos
+    if (!q.goal || dist(q.goal, goal) > 0.02 || !q.route.length || !clearLine(prev, goal)) q.route = route(q.pos, goal)
+    else q.route[q.route.length - 1] = goal
     q.goal = goal
     let budget = speed * STEP
     while (budget > 0 && q.route.length) {

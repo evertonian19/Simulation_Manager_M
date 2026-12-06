@@ -16,9 +16,9 @@ const TEAMS: TeamSeed[] = [
   { id: 'KT', name: 'KT Rolster', short: 'KT', color: '#D4002A', roster: [['PerfecT', 82], ['Raptor', 82], ['Bdd', 85], ['Taeyoon', 80, false], ['Kellin', 79, false]] },
   { id: 'DK', name: 'Dplus KIA', short: 'DK', color: '#00B5E2', roster: [['Doran', 87], ['Kanavi', 86], ['ShowMaker', 88], ['Smash', 84], ['Delight', 80]] },
   { id: 'NS', name: 'Nongshim RedForce', short: 'NS', color: '#D9261C', roster: [['Kingen', 82], ['Pyosik', 85], ['Calix', 84], ['Deft', 85], ['Andil', 80]] },
-  { id: 'BNK', name: 'BNK FEARX', short: 'BFX', color: '#FFD100', roster: [['Thanatos', 80], ['Vincenzo', 80], ['VicLa', 80], ['Noah', 78, false], ['BNK-Sup', 70, false]] },
+  { id: 'BNK', name: 'BNK FEARX', short: 'BFX', color: '#FFD100', roster: [['Thanatos', 80], ['Vincenzo', 80], ['VicLa', 80], ['Noah', 78, false], ['Quantum', 70]] },
   { id: 'DNS', name: 'DN SOOPers', short: 'DNS', color: '#2D6CDF', roster: [['DuDu', 82], ['Cuzz', 83], ['ucal', 78], ['deokdam', 84], ['Bluffing', 76]] },
-  { id: 'DRX', name: 'DRX', short: 'DRX', color: '#3C78D8', roster: [['Haetae', 78, false], ['Lucid', 80, false], ['Scout', 85, false], ['Viper', 88, false], ['Duro', 78, false]] },
+  { id: 'DRX', name: 'DRX', short: 'DRX', color: '#3C78D8', roster: [['Haetae', 78], ['Lucid', 80], ['Scout', 85], ['Viper', 88], ['Duro', 78]] },
   { id: 'BRO', name: 'HANJIN BRION', short: 'BRO', color: '#00A862', roster: [['Casting', 76], ['Gideon', 78], ['Roamer', 82], ['Teddy', 84], ['Namgung', 76]] },
 ]
 

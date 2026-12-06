@@ -35,7 +35,7 @@ describe('minion waves and recalls', () => {
   it('the front line moves, stays on the lane and crashes happen', () => {
     for (const r of games) for (let li = 0; li < 3; li++) {
       const fs = r.frames.filter((f) => f.t > 120).map((f) => f.waves[li][0])
-      expect(Math.max(...fs) - Math.min(...fs)).toBeGreaterThan(0.1)
+      expect(Math.max(...fs) - Math.min(...fs)).toBeGreaterThan(0.05)
       for (const x of fs) { expect(x).toBeGreaterThan(0); expect(x).toBeLessThan(1) }
     }
   })

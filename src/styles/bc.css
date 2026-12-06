@@ -34,10 +34,11 @@
 .bc-timer i { display: block; height: 100%; background: #f0e6d2; transition: width 0.2s linear; box-shadow: 0 0 8px rgba(240, 230, 210, 0.7); }
 .bc-timer.low i { background: #ff5c5c; box-shadow: 0 0 8px rgba(255, 92, 92, 0.8); }
 .bc-bar { align-items: stretch; background: #05060a; }
-.bc-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.bc-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); aspect-ratio: 335 / 125; max-height: 36vh; width: 100%; }
 
-.bc-tile { position: relative; aspect-ratio: 67 / 125; max-height: 36vh; width: 100%; overflow: hidden; background: linear-gradient(180deg, #14171f, #0a0c12); box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.7); }
-.bc-tile .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.bc-tile { position: relative; height: 100%; min-width: 0; overflow: hidden; background: linear-gradient(180deg, #14171f, #0a0c12); box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.7); }
+/* wide centered splash fills the whole plate (cover by height): widening only opens a wider window onto the same picture */
+.bc-tile .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
 .bc-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, transparent 25%, transparent 62%, rgba(2, 4, 10, 0.85) 100%); pointer-events: none; }
 .bc-tile .tag { position: absolute; z-index: 2; left: 5px; top: 4px; padding: 0 3px; font-size: 11px; font-weight: 800; background: rgba(0, 0, 0, 0.55); }
 .bc-tile.blue .tag { color: #5fb8ff; } .bc-tile.red .tag { color: #ff6b73; }
@@ -55,17 +56,33 @@
 @keyframes bcGlowRed { 0%, 100% { box-shadow: inset 0 0 0 2px rgba(255, 107, 115, 0.35), 0 0 6px rgba(255, 80, 95, 0.15); } 50% { box-shadow: inset 0 0 0 3px rgba(255, 107, 115, 0.95), 0 0 24px rgba(255, 80, 95, 0.55); } }
 @keyframes bcFade { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
 @media (prefers-reduced-motion: reduce) { .bc-tile.active, .bc-tile.active::before { animation: none !important; } }
-/* the locked pick: the lane player's season record on the champion and its pro pick / ban rate */
-.bc-stat { position: absolute; z-index: 2; left: 6px; right: 6px; bottom: calc(clamp(11px, 1vw, 15px) + 14px); display: flex; flex-direction: column; gap: 1px; font-size: clamp(9px, 0.78vw, 12px); line-height: 1.25; color: #e9e2cf; text-shadow: 0 1px 4px #000, 0 0 8px #000; animation: bcStatIn 0.6s ease-out both; pointer-events: none; }
-.bc-stat span:last-child { color: #a9c8e8; }
-.bc-tile.red .bc-stat span:last-child { color: #f0b3b8; }
-@keyframes bcStatIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+/* the locked pick: its plate widens sideways only (height never changes, the others squeeze) for two seconds, with the stats on the side facing the screen centre */
+.bc-tiles { transition: grid-template-columns 0.45s cubic-bezier(0.22, 0.9, 0.3, 1); }
+.bc-tile { box-shadow: inset -1px 0 0 rgba(95, 184, 255, 0.45); }
+.bc-tile.red { box-shadow: inset 1px 0 0 rgba(255, 107, 115, 0.4); }
+/* the room that opens beside the portrait: a dark team-coloured panel the portrait fades into */
+.bc-tile.just::after { background: linear-gradient(270deg, rgba(0, 0, 0, 0.6), transparent 60%), linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, transparent 25%, transparent 62%, rgba(2, 4, 10, 0.85) 100%); }
+.bc-tile.red.just::after { background: linear-gradient(90deg, rgba(0, 0, 0, 0.6), transparent 60%), linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, transparent 25%, transparent 62%, rgba(2, 4, 10, 0.85) 100%); }
+.bc-pickcard { position: absolute; z-index: 3; top: 10%; right: 6%; display: flex; flex-direction: column; align-items: flex-end; gap: 0.5em; text-align: right; color: #fff; text-shadow: 0 2px 10px #000, 0 0 3px #000; animation: bcCardIn 0.5s 0.2s cubic-bezier(0.22, 0.9, 0.3, 1) both; pointer-events: none; }
+.bc-tile.red .bc-pickcard { right: auto; left: 6%; align-items: flex-start; text-align: left; animation-name: bcCardInL; }
+.bc-pickcard > div { display: flex; flex-direction: column; line-height: 1.05; }
+.bc-pickcard b { font-weight: 800; font-size: clamp(13px, 1.5vw, 24px); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bc-pickcard small { font-size: clamp(11px, 1.3vw, 22px); font-weight: 700; letter-spacing: 0.01em; white-space: nowrap; }
+.bc-pickcard .big b { font-size: clamp(22px, 3.2vw, 52px); }
+.bc-pickcard .rec { margin-top: 1.2em; }
+.bc-pickcard .rec b { font-size: clamp(12px, 1.4vw, 22px); }
+.bc-pickcard .none b { font-size: clamp(10px, 1vw, 15px); color: #9aa0b3; }
+@keyframes bcCardIn { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: none; } }
+@keyframes bcCardInL { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
+/* player name lies sideways at the bottom left with the position icon beside it */
+.bc-tile .name { left: 6px; right: auto; bottom: 8px; max-height: 70%; font-size: clamp(14px, 1.5vw, 24px); writing-mode: vertical-rl; transform: rotate(180deg); text-overflow: ellipsis; overflow: hidden; line-height: 1; }
+.bc-tile .role-ico { left: calc(6px + clamp(14px, 1.5vw, 24px) + 6px); right: auto; bottom: 8px; }
+.bc-tile.red .name { left: auto; right: 6px; }
+.bc-tile.red .role-ico { left: auto; right: calc(6px + clamp(14px, 1.5vw, 24px) + 6px); }
 .bc-tile.swap-from { box-shadow: inset 0 0 0 3px #0ac8b9; }
 .bc-tile.swapped { animation: swapFlip 0.6s ease; }
 /* the "촹~" moment: art revealed by a travelling gradient mask + light sweep + bloom */
 .bc-tile.just { animation: csBloom 1.1s ease-out; }
-.bc-tile.just .art { animation: csArt 0.85s cubic-bezier(0.16, 0.84, 0.28, 1) both; -webkit-mask-image: linear-gradient(90deg, #000 calc(var(--m) - 30%), transparent var(--m)); mask-image: linear-gradient(90deg, #000 calc(var(--m) - 30%), transparent var(--m)); }
-.bc-tile.red.just .art { -webkit-mask-image: linear-gradient(270deg, #000 calc(var(--m) - 30%), transparent var(--m)); mask-image: linear-gradient(270deg, #000 calc(var(--m) - 30%), transparent var(--m)); }
 .bc-tile.just::before { content: ''; position: absolute; inset: -20%; z-index: 3; background: linear-gradient(115deg, transparent 36%, rgba(255, 245, 210, 0.9) 50%, transparent 64%); transform: translateX(-120%); animation: shine 0.8s ease-out 0.05s forwards; pointer-events: none; }
 
 /* match panel: black, set pips, big logos, patch */
@@ -80,7 +97,7 @@
 .bc-center small { font-size: 11px; letter-spacing: 0.1em; color: #c9c6ea; }
 @media (max-width: 1000px) {
   .bc-bar, .bc-row { grid-template-columns: 1fr; }
-  .bc-tile { aspect-ratio: auto; height: 110px; }
+  .bc-tiles { aspect-ratio: auto; height: 110px; }
   .bc-banbox.mid { min-width: 0; }
   .bc { height: auto; min-height: 100vh; }
 }
@@ -98,3 +115,5 @@ body:has(.bc) .fixed.bottom-4.right-4 { bottom: auto; top: 12px; right: 12px; }
 .bc-picker.waiting .cs-grid button { cursor: default; }
 .bc-picker .think .dots::after { content: ''; display: inline-block; width: 1.4em; text-align: left; animation: bc-dots 1.2s steps(4, end) infinite; }
 @keyframes bc-dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } }
+
+@keyframes csBloom { 0% { filter: brightness(2.2) saturate(1.4); } 100% { filter: none; } }

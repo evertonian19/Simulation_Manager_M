@@ -1,7 +1,7 @@
 // Pure functions: raw scraped data in, player records out. verify.ts re-runs this on the cached raw data and diffs the result.
 import { GAME_RATING_PARAMS, asOfDate, attrsOf, findRating, ovrOf, rate, type PG } from './ratings'
 import { eccentricity, findEcc, type BRow } from './eccentricity'
-import { LP_ROLE, LP_TEAM, type GolChamp, type GolRow, type LpChange, type LpGame, type LpPlayer } from './sources'
+import { ANNOUNCED, LP_ROLE, LP_TEAM, type GolChamp, type GolRow, type LpChange, type LpGame, type LpPlayer } from './sources'
 
 export type Pos = 'TOP' | 'JGL' | 'MID' | 'ADC' | 'SUP'
 export const ROLES: Pos[] = ['TOP', 'JGL', 'MID', 'ADC', 'SUP']
@@ -78,6 +78,11 @@ export function buildRoster(raw: Raw): Slot[] {
   const out: Slot[] = []
   for (const [team, lpTeam] of Object.entries(LP_TEAM)) {
     for (const role of ROLES) {
+      const ann = ANNOUNCED[team]?.[role]
+      if (ann) { // officially announced before the wiki caught up: that player, exclusively
+        const lp = raw.lpPlayers.find((p) => p.id.toLowerCase() === ann.id.toLowerCase() && p.team === lpTeam)
+        if (lp) { out.push({ team, role, id: `${team}-${role}`, lp, confirmed: true, source: ann.source, evidence: `announced ${ann.date}`, alternatives: [] }); continue }
+      }
       const cands = raw.lpPlayers.filter((p) => p.team === lpTeam && LP_ROLE[p.role] === role && p.retired !== '1' && p.sub !== '1')
         .filter((p) => {
           // a player with a later "Leave" than "Join" (or only a "Leave") since the roster window is gone, even if the wiki's team field is stale

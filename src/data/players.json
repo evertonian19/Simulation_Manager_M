@@ -262,10 +262,10 @@
    "golId": "3658",
    "eccentricity": 57,
    "traitBias": {
-    "temper": 1,
-    "resilience": 5,
+    "temper": 0,
+    "resilience": 3,
     "ambition": -4,
-    "ego": 8
+    "ego": 7
    }
   },
   {
@@ -453,9 +453,9 @@
    "eccentricity": 2,
    "traitBias": {
     "temper": 6,
-    "resilience": 0,
+    "resilience": -2,
     "ambition": 1,
-    "ego": -2
+    "ego": -3
    }
   },
   {
@@ -642,8 +642,8 @@
    "golId": "48",
    "eccentricity": 30,
    "traitBias": {
-    "temper": 9,
-    "resilience": -11,
+    "temper": 8,
+    "resilience": -12,
     "ambition": -12,
     "ego": -12
    }
@@ -1076,9 +1076,9 @@
    "golId": "1258",
    "eccentricity": 52,
    "traitBias": {
-    "temper": -2,
-    "resilience": 5,
-    "ambition": -1,
+    "temper": -1,
+    "resilience": 7,
+    "ambition": 0,
     "ego": 7
    }
   },
@@ -1296,8 +1296,8 @@
    "golId": "5392",
    "eccentricity": 24,
    "traitBias": {
-    "temper": 9,
-    "resilience": -8,
+    "temper": 7,
+    "resilience": -9,
     "ambition": -7,
     "ego": -7
    }
@@ -1462,9 +1462,9 @@
    "golId": "5391",
    "eccentricity": 2,
    "traitBias": {
-    "temper": -2,
-    "resilience": 2,
-    "ambition": 10,
+    "temper": -3,
+    "resilience": 0,
+    "ambition": 11,
     "ego": 12
    }
   },
@@ -1654,8 +1654,8 @@
    "traitBias": {
     "temper": -5,
     "resilience": 12,
-    "ambition": 8,
-    "ego": 0
+    "ambition": 7,
+    "ego": -1
    }
   },
   {
@@ -1836,10 +1836,10 @@
    "golId": "685",
    "eccentricity": 26,
    "traitBias": {
-    "temper": -5,
-    "resilience": 4,
+    "temper": -4,
+    "resilience": 3,
     "ambition": -1,
-    "ego": 2
+    "ego": 1
    }
   },
   {
@@ -2044,8 +2044,8 @@
    "golId": "5921",
    "eccentricity": 25,
    "traitBias": {
-    "temper": 7,
-    "resilience": 10,
+    "temper": 8,
+    "resilience": 12,
     "ambition": 12,
     "ego": 11
    }
@@ -2252,10 +2252,10 @@
    "golId": "1115",
    "eccentricity": 47,
    "traitBias": {
-    "temper": -5,
-    "resilience": 0,
+    "temper": -6,
+    "resilience": -2,
     "ambition": 6,
-    "ego": 5
+    "ego": 6
    }
   },
   {
@@ -2412,10 +2412,10 @@
    "golId": "1909",
    "eccentricity": 2,
    "traitBias": {
-    "temper": -7,
-    "resilience": 2,
-    "ambition": -5,
-    "ego": -7
+    "temper": -8,
+    "resilience": 0,
+    "ambition": -4,
+    "ego": -8
    }
   },
   {
@@ -2602,10 +2602,10 @@
    "golId": "2906",
    "eccentricity": 10,
    "traitBias": {
-    "temper": -2,
+    "temper": -3,
     "resilience": 7,
     "ambition": -1,
-    "ego": 7
+    "ego": 6
    }
   },
   {
@@ -2780,10 +2780,10 @@
    "golId": "3247",
    "eccentricity": 20,
    "traitBias": {
-    "temper": 5,
-    "resilience": -1,
+    "temper": 6,
+    "resilience": -2,
     "ambition": -5,
-    "ego": -8
+    "ego": -5
    }
   },
   {
@@ -2982,9 +2982,9 @@
    "golId": "5204",
    "eccentricity": 36,
    "traitBias": {
-    "temper": -10,
-    "resilience": 3,
-    "ambition": -6,
+    "temper": -9,
+    "resilience": 4,
+    "ambition": -4,
     "ego": 1
    }
   },
@@ -3172,9 +3172,9 @@
    "golId": "5122",
    "eccentricity": 21,
    "traitBias": {
-    "temper": -6,
-    "resilience": 0,
-    "ambition": -8,
+    "temper": -7,
+    "resilience": -1,
+    "ambition": -9,
     "ego": 0
    }
   },
@@ -3369,9 +3369,9 @@
    "eccentricity": 2,
    "traitBias": {
     "temper": 6,
-    "resilience": 6,
-    "ambition": 6,
-    "ego": 5
+    "resilience": 3,
+    "ambition": 7,
+    "ego": 4
    }
   },
   {
@@ -3546,10 +3546,10 @@
    "golId": "650",
    "eccentricity": 30,
    "traitBias": {
-    "temper": -5,
+    "temper": -7,
     "resilience": 6,
-    "ambition": 3,
-    "ego": 8
+    "ambition": 2,
+    "ego": 7
    }
   },
   {
@@ -3712,10 +3712,10 @@
    "golId": "3424",
    "eccentricity": 6,
    "traitBias": {
-    "temper": 3,
-    "resilience": 2,
+    "temper": 5,
+    "resilience": 1,
     "ambition": -4,
-    "ego": -6
+    "ego": -4
    }
   },
   {
@@ -3902,10 +3902,10 @@
    "golId": "1971",
    "eccentricity": 32,
    "traitBias": {
-    "temper": -3,
-    "resilience": 3,
-    "ambition": -4,
-    "ego": -9
+    "temper": -2,
+    "resilience": 4,
+    "ambition": -3,
+    "ego": -10
    }
   },
   {
@@ -4116,10 +4116,10 @@
    "golId": "1242",
    "eccentricity": 37,
    "traitBias": {
-    "temper": 10,
+    "temper": 8,
     "resilience": -9,
-    "ambition": -5,
-    "ego": -8
+    "ambition": -6,
+    "ego": -7
    }
   },
   {
@@ -4307,7 +4307,7 @@
    "eccentricity": 2,
    "traitBias": {
     "temper": 12,
-    "resilience": 7,
+    "resilience": 5,
     "ambition": 12,
     "ego": 8
    }
@@ -4496,10 +4496,10 @@
    "golId": "1250",
    "eccentricity": 48,
    "traitBias": {
-    "temper": -1,
+    "temper": -2,
     "resilience": 7,
-    "ambition": 2,
-    "ego": 0
+    "ambition": 1,
+    "ego": -1
    }
   },
   {
@@ -4680,7 +4680,7 @@
    "golId": "4940",
    "eccentricity": 20,
    "traitBias": {
-    "temper": -7,
+    "temper": -6,
     "resilience": -2,
     "ambition": 5,
     "ego": 3
@@ -4852,8 +4852,8 @@
    "golId": "3411",
    "eccentricity": 37,
    "traitBias": {
-    "temper": 0,
-    "resilience": 5,
+    "temper": 1,
+    "resilience": 6,
     "ambition": -6,
     "ego": -8
    }
@@ -5048,10 +5048,10 @@
    "golId": "1229",
    "eccentricity": 53,
    "traitBias": {
-    "temper": 11,
+    "temper": 10,
     "resilience": -11,
     "ambition": 3,
-    "ego": -4
+    "ego": -3
    }
   },
   {
@@ -5198,8 +5198,8 @@
    "traitBias": {
     "temper": 1,
     "resilience": -12,
-    "ambition": -10,
-    "ego": -4
+    "ambition": -9,
+    "ego": -5
    }
   },
   {
@@ -5332,10 +5332,10 @@
    "golId": "5058",
    "eccentricity": 2,
    "traitBias": {
-    "temper": 3,
+    "temper": 2,
     "resilience": -2,
-    "ambition": 7,
-    "ego": 1
+    "ambition": 6,
+    "ego": 0
    }
   },
   {
@@ -5509,10 +5509,10 @@
    "lpPage": "Deft",
    "golId": "44",
    "traitBias": {
-    "temper": -11,
-    "resilience": 3,
+    "temper": -10,
+    "resilience": 2,
     "ambition": -3,
-    "ego": 10
+    "ego": 9
    }
   },
   {
@@ -5689,7 +5689,7 @@
    "traitBias": {
     "temper": 12,
     "resilience": -12,
-    "ambition": -9,
+    "ambition": -7,
     "ego": -4
    }
   },
@@ -5705,7 +5705,7 @@
     "macro": 70,
     "mechanics": 61,
     "mental": 82,
-    "consistency": 78,
+    "consistency": 76,
     "aggression": 64
    },
    "pool": {
@@ -5876,8 +5876,8 @@
    "lpPage": "Thanatos (Park Seung-gyu)",
    "golId": "3434",
    "traitBias": {
-    "temper": -10,
-    "resilience": 11,
+    "temper": -11,
+    "resilience": 9,
     "ambition": 1,
     "ego": 1
    }
@@ -6055,7 +6055,7 @@
    "eccentricity": 51,
    "traitBias": {
     "temper": -7,
-    "resilience": -4,
+    "resilience": -5,
     "ambition": -6,
     "ego": -12
    }
@@ -6250,10 +6250,10 @@
    "golId": "3326",
    "eccentricity": 21,
    "traitBias": {
-    "temper": 9,
+    "temper": 8,
     "resilience": -12,
-    "ambition": 2,
-    "ego": 4
+    "ambition": 1,
+    "ego": 3
    }
   },
   {
@@ -6268,7 +6268,7 @@
     "macro": 81,
     "mechanics": 50,
     "mental": 62,
-    "consistency": 56,
+    "consistency": 55,
     "aggression": 52
    },
    "pool": {
@@ -6397,49 +6397,195 @@
    "lpPage": "Noah (Oh Hyeon-taek)",
    "golId": "3320",
    "traitBias": {
-    "temper": -1,
-    "resilience": -7,
+    "temper": 0,
+    "resilience": -8,
     "ambition": -1,
-    "ego": -2
+    "ego": 0
    }
   },
   {
    "id": "BNK-SUP",
-   "ign": "미정",
+   "ign": "Quantum",
    "team": "BNK",
    "role": "SUP",
-   "overall": 73,
+   "overall": 65,
    "attrs": {
-    "laning": 73,
-    "teamfight": 73,
-    "macro": 76,
-    "mechanics": 76,
-    "mental": 70,
-    "consistency": 67,
-    "aggression": 70
+    "laning": 62,
+    "teamfight": 69,
+    "macro": 63,
+    "mechanics": 63,
+    "mental": 66,
+    "consistency": 65,
+    "aggression": 73
    },
    "pool": {
-    "Bard": 65,
-    "Lulu": 65,
-    "Neeko": 65,
-    "Milio": 65,
-    "Karma": 65,
-    "Alistar": 65,
-    "Nautilus": 65,
-    "Seraphine": 65
+    "Lulu": 69,
+    "Neeko": 78,
+    "Milio": 69,
+    "Nautilus": 60,
+    "Karma": 69,
+    "Renata": 66,
+    "Seraphine": 55,
+    "Alistar": 59,
+    "Rakan": 66,
+    "Camille": 64,
+    "Leona": 58,
+    "Bard": 59,
+    "Rell": 58,
+    "Nami": 52,
+    "Braum": 43,
+    "Poppy": 43,
+    "Yuumi": 43,
+    "Anivia": 53,
+    "Shen": 52,
+    "TahmKench": 43,
+    "Pyke": 51
    },
-   "poolStats": {},
-   "stats": null,
-   "sampleSize": 0,
+   "poolStats": {
+    "Lulu": {
+     "games": 20,
+     "wins": 7,
+     "kda": 4.2
+    },
+    "Neeko": {
+     "games": 15,
+     "wins": 11,
+     "kda": 3.7
+    },
+    "Milio": {
+     "games": 12,
+     "wins": 6,
+     "kda": 3.1
+    },
+    "Nautilus": {
+     "games": 12,
+     "wins": 3,
+     "kda": 2
+    },
+    "Karma": {
+     "games": 9,
+     "wins": 5,
+     "kda": 3.6
+    },
+    "Renata": {
+     "games": 8,
+     "wins": 4,
+     "kda": 3.5
+    },
+    "Seraphine": {
+     "games": 6,
+     "wins": 1,
+     "kda": 3.1
+    },
+    "Alistar": {
+     "games": 6,
+     "wins": 2,
+     "kda": 2.8
+    },
+    "Rakan": {
+     "games": 5,
+     "wins": 3,
+     "kda": 5.4
+    },
+    "Camille": {
+     "games": 5,
+     "wins": 3,
+     "kda": 4
+    },
+    "Leona": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.4
+    },
+    "Bard": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.9
+    },
+    "Rell": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.5
+    },
+    "Nami": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.6
+    },
+    "Braum": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.1
+    },
+    "Poppy": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Yuumi": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.8
+    },
+    "Anivia": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6.3
+    },
+    "Shen": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.2
+    },
+    "TahmKench": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.3
+    },
+    "Pyke": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.4
+    }
+   },
+   "stats": {
+    "games": 119,
+    "winRate": 46.2,
+    "kda": 3.3,
+    "kills": 1,
+    "deaths": 3.5,
+    "assists": 10.7,
+    "csm": 1.1,
+    "gpm": 272,
+    "kp": 73.1,
+    "dmgPct": 9,
+    "goldPct": 14.1,
+    "dpm": 257,
+    "vspm": 3.84,
+    "gd15": -17,
+    "csd15": -4,
+    "xpd15": -154,
+    "fb": 33.6,
+    "fbVictim": 10.9,
+    "solo": 0.05
+   },
+   "sampleSize": 119,
    "form": 50,
-   "confirmed": false,
-   "rosterSource": "no player announced",
-   "placeholder": true,
-   "statsSeason": null,
+   "confirmed": true,
+   "rosterSource": "https://x.com/Sheep_Esports/status/2128414538278044116",
+   "placeholder": false,
+   "statsSeason": "S16",
    "noRecord": false,
-   "clShare": 0,
-   "lpPage": null,
-   "golId": null
+   "clShare": 0.928,
+   "lpPage": "Quantum (Son Jeong-hwan)",
+   "golId": "5394",
+   "eccentricity": 14,
+   "traitBias": {
+    "temper": 6,
+    "resilience": -4,
+    "ambition": 6,
+    "ego": 5
+   }
   },
   {
    "id": "DNS-TOP",
@@ -6613,10 +6759,10 @@
    "golId": "3082",
    "eccentricity": 9,
    "traitBias": {
-    "temper": 1,
-    "resilience": 8,
+    "temper": 0,
+    "resilience": 6,
     "ambition": 12,
-    "ego": 5
+    "ego": 6
    }
   },
   {
@@ -6785,10 +6931,10 @@
    "golId": "983",
    "eccentricity": 2,
    "traitBias": {
-    "temper": -6,
-    "resilience": 5,
-    "ambition": -8,
-    "ego": 4
+    "temper": -7,
+    "resilience": 2,
+    "ambition": -7,
+    "ego": 3
    }
   },
   {
@@ -6945,10 +7091,10 @@
    "golId": "1504",
    "eccentricity": 35,
    "traitBias": {
-    "temper": -5,
+    "temper": -6,
     "resilience": 2,
-    "ambition": 1,
-    "ego": -2
+    "ambition": 0,
+    "ego": -3
    }
   },
   {
@@ -7129,10 +7275,10 @@
    "golId": "2508",
    "eccentricity": 30,
    "traitBias": {
-    "temper": 10,
+    "temper": 11,
     "resilience": -12,
     "ambition": -12,
-    "ego": -12
+    "ego": -11
    }
   },
   {
@@ -7302,200 +7448,960 @@
    "eccentricity": 5,
    "traitBias": {
     "temper": -2,
-    "resilience": -1,
+    "resilience": 0,
     "ambition": 7,
     "ego": 2
    }
   },
   {
    "id": "DRX-TOP",
-   "ign": "미정",
+   "ign": "Haetae",
    "team": "DRX",
    "role": "TOP",
-   "overall": 70,
+   "overall": 78,
    "attrs": {
-    "laning": 74,
-    "teamfight": 68,
-    "macro": 73,
-    "mechanics": 69,
-    "mental": 72,
-    "consistency": 66,
-    "aggression": 67
+    "laning": 80,
+    "teamfight": 71,
+    "macro": 75,
+    "mechanics": 75,
+    "mental": 78,
+    "consistency": 73,
+    "aggression": 74
    },
    "pool": {
-    "Ambessa": 62,
-    "Jayce": 62,
-    "Rumble": 62,
-    "Gnar": 62,
-    "KSante": 62,
-    "Renekton": 62,
-    "Sion": 62,
-    "Olaf": 62
+    "Gnar": 78,
+    "Ambessa": 81,
+    "Jayce": 70,
+    "Renekton": 85,
+    "Rumble": 71,
+    "Olaf": 81,
+    "Sion": 77,
+    "Camille": 76,
+    "Varus": 60,
+    "Yorick": 73,
+    "Zaahen": 75,
+    "Skarner": 63,
+    "KSante": 56,
+    "Jax": 48,
+    "Kennen": 56,
+    "Galio": 47,
+    "Viktor": 57,
+    "Ornn": 58,
+    "Vayne": 48,
+    "Teemo": 54,
+    "Gwen": 58,
+    "Malphite": 58,
+    "Aurora": 46,
+    "Ryze": 61
    },
-   "poolStats": {},
-   "stats": null,
-   "sampleSize": 0,
+   "poolStats": {
+    "Gnar": {
+     "games": 20,
+     "wins": 12,
+     "kda": 2.4
+    },
+    "Ambessa": {
+     "games": 20,
+     "wins": 13,
+     "kda": 3.1
+    },
+    "Jayce": {
+     "games": 14,
+     "wins": 6,
+     "kda": 2.1
+    },
+    "Renekton": {
+     "games": 13,
+     "wins": 11,
+     "kda": 3.3
+    },
+    "Rumble": {
+     "games": 12,
+     "wins": 5,
+     "kda": 2.8
+    },
+    "Olaf": {
+     "games": 11,
+     "wins": 9,
+     "kda": 2.8
+    },
+    "Sion": {
+     "games": 11,
+     "wins": 7,
+     "kda": 3.3
+    },
+    "Camille": {
+     "games": 5,
+     "wins": 5,
+     "kda": 3.3
+    },
+    "Varus": {
+     "games": 4,
+     "wins": 2,
+     "kda": 1.6
+    },
+    "Yorick": {
+     "games": 3,
+     "wins": 3,
+     "kda": 6.7
+    },
+    "Zaahen": {
+     "games": 3,
+     "wins": 3,
+     "kda": 18
+    },
+    "Skarner": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.4
+    },
+    "KSante": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.7
+    },
+    "Jax": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Kennen": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.7
+    },
+    "Galio": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Viktor": {
+     "games": 1,
+     "wins": 1,
+     "kda": 5.7
+    },
+    "Ornn": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7
+    },
+    "Vayne": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.7
+    },
+    "Teemo": {
+     "games": 1,
+     "wins": 1,
+     "kda": 2.2
+    },
+    "Gwen": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7
+    },
+    "Malphite": {
+     "games": 1,
+     "wins": 1,
+     "kda": 8
+    },
+    "Aurora": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.3
+    },
+    "Ryze": {
+     "games": 1,
+     "wins": 1,
+     "kda": 12
+    }
+   },
+   "stats": {
+    "games": 134,
+    "winRate": 64.2,
+    "kda": 2.8,
+    "kills": 3.4,
+    "deaths": 3,
+    "assists": 5,
+    "csm": 8.7,
+    "gpm": 414,
+    "kp": 45.8,
+    "dmgPct": 23.3,
+    "goldPct": 20.1,
+    "dpm": 706,
+    "vspm": 1.28,
+    "gd15": 387,
+    "csd15": 6,
+    "xpd15": 381,
+    "fb": 4.5,
+    "fbVictim": 4.5,
+    "solo": 0.59
+   },
+   "sampleSize": 134,
    "form": 50,
-   "confirmed": false,
-   "rosterSource": "no player announced",
-   "placeholder": true,
-   "statsSeason": null,
+   "confirmed": true,
+   "rosterSource": "https://www.sheepesports.com/en/articles/kiwoom-drx-completed-roster-for-lck-2027/en",
+   "placeholder": false,
+   "statsSeason": "S16",
    "noRecord": false,
-   "clShare": 0,
-   "lpPage": null,
-   "golId": null
+   "clShare": 0.795,
+   "lpPage": "Haetae",
+   "golId": "5920",
+   "eccentricity": 24,
+   "traitBias": {
+    "temper": 10,
+    "resilience": 12,
+    "ambition": 2,
+    "ego": -4
+   }
   },
   {
    "id": "DRX-JGL",
-   "ign": "미정",
+   "ign": "Lucid",
    "team": "DRX",
    "role": "JGL",
-   "overall": 67,
+   "overall": 71,
    "attrs": {
-    "laning": 66,
-    "teamfight": 66,
-    "macro": 72,
-    "mechanics": 68,
-    "mental": 60,
-    "consistency": 67,
-    "aggression": 67
+    "laning": 73,
+    "teamfight": 70,
+    "macro": 75,
+    "mechanics": 72,
+    "mental": 66,
+    "consistency": 69,
+    "aggression": 66
    },
    "pool": {
-    "JarvanIV": 59,
-    "XinZhao": 59,
-    "Pantheon": 59,
-    "Vi": 59,
-    "LeeSin": 59,
-    "MonkeyKing": 59,
-    "Nocturne": 59,
-    "Naafiri": 59
+    "JarvanIV": 82,
+    "XinZhao": 76,
+    "LeeSin": 77,
+    "Vi": 72,
+    "MonkeyKing": 80,
+    "Pantheon": 64,
+    "Skarner": 68,
+    "Naafiri": 69,
+    "Ambessa": 59,
+    "Aatrox": 60,
+    "Trundle": 61,
+    "Qiyana": 54,
+    "Nocturne": 49,
+    "Maokai": 63,
+    "DrMundo": 55,
+    "Zed": 55,
+    "Sejuani": 58,
+    "Poppy": 45,
+    "Kindred": 55,
+    "Chogath": 44
    },
-   "poolStats": {},
-   "stats": null,
-   "sampleSize": 0,
+   "poolStats": {
+    "JarvanIV": {
+     "games": 36,
+     "wins": 25,
+     "kda": 3.8
+    },
+    "XinZhao": {
+     "games": 26,
+     "wins": 15,
+     "kda": 3.2
+    },
+    "LeeSin": {
+     "games": 18,
+     "wins": 11,
+     "kda": 3.7
+    },
+    "Vi": {
+     "games": 18,
+     "wins": 9,
+     "kda": 3
+    },
+    "MonkeyKing": {
+     "games": 15,
+     "wins": 11,
+     "kda": 3.7
+    },
+    "Pantheon": {
+     "games": 9,
+     "wins": 3,
+     "kda": 2.9
+    },
+    "Skarner": {
+     "games": 8,
+     "wins": 4,
+     "kda": 3.5
+    },
+    "Naafiri": {
+     "games": 7,
+     "wins": 4,
+     "kda": 3.6
+    },
+    "Ambessa": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.1
+    },
+    "Aatrox": {
+     "games": 5,
+     "wins": 2,
+     "kda": 2.8
+    },
+    "Trundle": {
+     "games": 4,
+     "wins": 2,
+     "kda": 3.9
+    },
+    "Qiyana": {
+     "games": 4,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Nocturne": {
+     "games": 4,
+     "wins": 0,
+     "kda": 1.8
+    },
+    "Maokai": {
+     "games": 3,
+     "wins": 2,
+     "kda": 5.5
+    },
+    "DrMundo": {
+     "games": 2,
+     "wins": 1,
+     "kda": 5
+    },
+    "Zed": {
+     "games": 1,
+     "wins": 1,
+     "kda": 7
+    },
+    "Sejuani": {
+     "games": 1,
+     "wins": 1,
+     "kda": 12
+    },
+    "Poppy": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1
+    },
+    "Kindred": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6.5
+    },
+    "Chogath": {
+     "games": 1,
+     "wins": 0,
+     "kda": 0.6
+    }
+   },
+   "stats": {
+    "games": 169,
+    "winRate": 56.2,
+    "kda": 3.3,
+    "kills": 3.1,
+    "deaths": 3.1,
+    "assists": 7.4,
+    "csm": 7,
+    "gpm": 391,
+    "kp": 71.4,
+    "dmgPct": 17.2,
+    "goldPct": 19.7,
+    "dpm": 477,
+    "vspm": 1.88,
+    "gd15": 144,
+    "csd15": 7,
+    "xpd15": 349,
+    "fb": 33.1,
+    "fbVictim": 3.6,
+    "solo": 0.166
+   },
+   "sampleSize": 169,
    "form": 50,
-   "confirmed": false,
-   "rosterSource": "no player announced",
-   "placeholder": true,
-   "statsSeason": null,
+   "confirmed": true,
+   "rosterSource": "https://www.sheepesports.com/en/articles/kiwoom-drx-completed-roster-for-lck-2027/en",
+   "placeholder": false,
+   "statsSeason": "S16",
    "noRecord": false,
-   "clShare": 0,
-   "lpPage": null,
-   "golId": null
+   "clShare": 0.013,
+   "lpPage": "Lucid (Choi Yong-hyeok)",
+   "golId": "3895",
+   "eccentricity": 3,
+   "traitBias": {
+    "temper": 2,
+    "resilience": 12,
+    "ambition": -5,
+    "ego": 5
+   }
   },
   {
    "id": "DRX-MID",
-   "ign": "미정",
+   "ign": "Scout",
    "team": "DRX",
    "role": "MID",
-   "overall": 66,
+   "overall": 76,
    "attrs": {
-    "laning": 63,
-    "teamfight": 64,
-    "macro": 66,
-    "mechanics": 68,
-    "mental": 72,
-    "consistency": 63,
-    "aggression": 65
+    "laning": 77,
+    "teamfight": 75,
+    "macro": 71,
+    "mechanics": 73,
+    "mental": 79,
+    "consistency": 71,
+    "aggression": 79
    },
    "pool": {
-    "Ryze": 58,
-    "Orianna": 58,
-    "Annie": 58,
-    "Taliyah": 58,
-    "Ahri": 58,
-    "Azir": 58,
-    "Cassiopeia": 58,
-    "Syndra": 58
+    "Ryze": 75,
+    "Azir": 71,
+    "Orianna": 78,
+    "Syndra": 70,
+    "Taliyah": 70,
+    "Galio": 72,
+    "Annie": 62,
+    "Anivia": 69,
+    "Locke": 67,
+    "Viktor": 57,
+    "Aurora": 67,
+    "TwistedFate": 59,
+    "Akali": 50,
+    "Cassiopeia": 54,
+    "Yone": 54,
+    "Leblanc": 55,
+    "Mel": 47,
+    "Hwei": 47,
+    "Sylas": 46,
+    "Ahri": 47
    },
-   "poolStats": {},
-   "stats": null,
-   "sampleSize": 0,
+   "poolStats": {
+    "Ryze": {
+     "games": 18,
+     "wins": 9,
+     "kda": 3.9
+    },
+    "Azir": {
+     "games": 14,
+     "wins": 6,
+     "kda": 3.2
+    },
+    "Orianna": {
+     "games": 12,
+     "wins": 7,
+     "kda": 5.1
+    },
+    "Syndra": {
+     "games": 11,
+     "wins": 5,
+     "kda": 3.1
+    },
+    "Taliyah": {
+     "games": 9,
+     "wins": 4,
+     "kda": 4.3
+    },
+    "Galio": {
+     "games": 7,
+     "wins": 4,
+     "kda": 4.8
+    },
+    "Annie": {
+     "games": 6,
+     "wins": 2,
+     "kda": 3
+    },
+    "Anivia": {
+     "games": 6,
+     "wins": 3,
+     "kda": 5
+    },
+    "Locke": {
+     "games": 5,
+     "wins": 3,
+     "kda": 3.7
+    },
+    "Viktor": {
+     "games": 5,
+     "wins": 1,
+     "kda": 2.9
+    },
+    "Aurora": {
+     "games": 5,
+     "wins": 3,
+     "kda": 3.9
+    },
+    "TwistedFate": {
+     "games": 5,
+     "wins": 1,
+     "kda": 4.2
+    },
+    "Akali": {
+     "games": 4,
+     "wins": 0,
+     "kda": 1.2
+    },
+    "Cassiopeia": {
+     "games": 3,
+     "wins": 1,
+     "kda": 1.8
+    },
+    "Yone": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2
+    },
+    "Leblanc": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.4
+    },
+    "Mel": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Hwei": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.4
+    },
+    "Sylas": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.4
+    },
+    "Ahri": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2.4
+    }
+   },
+   "stats": {
+    "games": 119,
+    "winRate": 42.9,
+    "kda": 3.5,
+    "kills": 4.3,
+    "deaths": 3.1,
+    "assists": 6.6,
+    "csm": 8.9,
+    "gpm": 425,
+    "kp": 67.5,
+    "dmgPct": 24.9,
+    "goldPct": 21.7,
+    "dpm": 745,
+    "vspm": 1.18,
+    "gd15": 73,
+    "csd15": 1,
+    "xpd15": 157,
+    "fb": 23.5,
+    "fbVictim": 10.1,
+    "solo": 0.303
+   },
+   "sampleSize": 119,
    "form": 50,
-   "confirmed": false,
-   "rosterSource": "no player announced",
-   "placeholder": true,
-   "statsSeason": null,
+   "confirmed": true,
+   "rosterSource": "https://www.sheepesports.com/en/articles/kiwoom-drx-completed-roster-for-lck-2027/en",
+   "placeholder": false,
+   "statsSeason": "S16",
    "noRecord": false,
    "clShare": 0,
-   "lpPage": null,
-   "golId": null
+   "lpPage": "Scout",
+   "golId": "610",
+   "eccentricity": 42,
+   "traitBias": {
+    "temper": 9,
+    "resilience": 2,
+    "ambition": 6,
+    "ego": 9
+   }
   },
   {
    "id": "DRX-ADC",
-   "ign": "미정",
+   "ign": "Viper",
    "team": "DRX",
    "role": "ADC",
-   "overall": 69,
+   "overall": 91,
    "attrs": {
-    "laning": 69,
-    "teamfight": 68,
-    "macro": 78,
-    "mechanics": 69,
-    "mental": 66,
-    "consistency": 68,
-    "aggression": 69
+    "laning": 85,
+    "teamfight": 88,
+    "macro": 89,
+    "mechanics": 92,
+    "mental": 85,
+    "consistency": 81,
+    "aggression": 83
    },
    "pool": {
-    "Jhin": 61,
-    "Ezreal": 61,
-    "Yunara": 61,
-    "Caitlyn": 61,
-    "Lucian": 61,
-    "Ashe": 61,
-    "Corki": 61,
-    "Kalista": 61
+    "Ezreal": 93,
+    "Ashe": 93,
+    "Yunara": 83,
+    "Varus": 82,
+    "Caitlyn": 77,
+    "Sivir": 85,
+    "Corki": 81,
+    "Xayah": 88,
+    "MissFortune": 77,
+    "Ziggs": 78,
+    "Kalista": 72,
+    "Jhin": 71,
+    "Lucian": 74,
+    "Cassiopeia": 81,
+    "Aphelios": 59,
+    "Xerath": 71,
+    "Mel": 65,
+    "Senna": 68,
+    "Taliyah": 71,
+    "Kaisa": 58,
+    "Velkoz": 59,
+    "Zeri": 51,
+    "Akali": 50,
+    "Vladimir": 58,
+    "Orianna": 61
    },
-   "poolStats": {},
-   "stats": null,
-   "sampleSize": 0,
+   "poolStats": {
+    "Ezreal": {
+     "games": 32,
+     "wins": 26,
+     "kda": 7.4
+    },
+    "Ashe": {
+     "games": 21,
+     "wins": 18,
+     "kda": 7.1
+    },
+    "Yunara": {
+     "games": 18,
+     "wins": 12,
+     "kda": 4.7
+    },
+    "Varus": {
+     "games": 14,
+     "wins": 9,
+     "kda": 5
+    },
+    "Caitlyn": {
+     "games": 13,
+     "wins": 7,
+     "kda": 3.8
+    },
+    "Sivir": {
+     "games": 12,
+     "wins": 9,
+     "kda": 6.3
+    },
+    "Corki": {
+     "games": 11,
+     "wins": 8,
+     "kda": 3.6
+    },
+    "Xayah": {
+     "games": 10,
+     "wins": 9,
+     "kda": 6.9
+    },
+    "MissFortune": {
+     "games": 9,
+     "wins": 6,
+     "kda": 3.6
+    },
+    "Ziggs": {
+     "games": 9,
+     "wins": 5,
+     "kda": 7.1
+    },
+    "Kalista": {
+     "games": 8,
+     "wins": 4,
+     "kda": 3.4
+    },
+    "Jhin": {
+     "games": 7,
+     "wins": 3,
+     "kda": 5.2
+    },
+    "Lucian": {
+     "games": 7,
+     "wins": 4,
+     "kda": 4.9
+    },
+    "Cassiopeia": {
+     "games": 4,
+     "wins": 4,
+     "kda": 11.8
+    },
+    "Aphelios": {
+     "games": 3,
+     "wins": 1,
+     "kda": 3
+    },
+    "Xerath": {
+     "games": 3,
+     "wins": 3,
+     "kda": 5.7
+    },
+    "Mel": {
+     "games": 3,
+     "wins": 2,
+     "kda": 4.5
+    },
+    "Senna": {
+     "games": 2,
+     "wins": 2,
+     "kda": 9
+    },
+    "Taliyah": {
+     "games": 2,
+     "wins": 2,
+     "kda": 15
+    },
+    "Kaisa": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2.8
+    },
+    "Velkoz": {
+     "games": 1,
+     "wins": 1,
+     "kda": 6
+    },
+    "Zeri": {
+     "games": 1,
+     "wins": 0,
+     "kda": 2
+    },
+    "Akali": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Vladimir": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.3
+    },
+    "Orianna": {
+     "games": 1,
+     "wins": 1,
+     "kda": 13
+    }
+   },
+   "stats": {
+    "games": 196,
+    "winRate": 70.9,
+    "kda": 5.4,
+    "kills": 4.9,
+    "deaths": 2.3,
+    "assists": 7.4,
+    "csm": 9.9,
+    "gpm": 498,
+    "kp": 66.3,
+    "dmgPct": 28.2,
+    "goldPct": 24.4,
+    "dpm": 816,
+    "vspm": 1.61,
+    "gd15": 78,
+    "csd15": -2,
+    "xpd15": 88,
+    "fb": 6.6,
+    "fbVictim": 3.1,
+    "solo": 0.036
+   },
+   "sampleSize": 196,
    "form": 50,
-   "confirmed": false,
-   "rosterSource": "no player announced",
-   "placeholder": true,
-   "statsSeason": null,
+   "confirmed": true,
+   "rosterSource": "https://insider-gaming.com/drx-lck-roster-2027-scout-viper/",
+   "placeholder": false,
+   "statsSeason": "S16",
    "noRecord": false,
    "clShare": 0,
-   "lpPage": null,
-   "golId": null
+   "lpPage": "Viper (Park Do-hyeon)",
+   "golId": "1228",
+   "eccentricity": 43,
+   "traitBias": {
+    "temper": -10,
+    "resilience": 8,
+    "ambition": 0,
+    "ego": -9
+   }
   },
   {
    "id": "DRX-SUP",
-   "ign": "미정",
+   "ign": "Duro",
    "team": "DRX",
    "role": "SUP",
-   "overall": 71,
+   "overall": 83,
    "attrs": {
-    "laning": 77,
-    "teamfight": 76,
-    "macro": 70,
-    "mechanics": 78,
-    "mental": 68,
-    "consistency": 68,
-    "aggression": 63
+    "laning": 86,
+    "teamfight": 80,
+    "macro": 84,
+    "mechanics": 87,
+    "mental": 76,
+    "consistency": 75,
+    "aggression": 71
    },
    "pool": {
-    "Bard": 63,
-    "Lulu": 63,
-    "Neeko": 63,
-    "Milio": 63,
-    "Karma": 63,
-    "Alistar": 63,
-    "Nautilus": 63,
-    "Seraphine": 63
+    "Seraphine": 87,
+    "Bard": 86,
+    "Rakan": 85,
+    "Karma": 82,
+    "Shen": 78,
+    "Neeko": 80,
+    "Nautilus": 77,
+    "Lulu": 75,
+    "Alistar": 74,
+    "Leona": 78,
+    "Milio": 69,
+    "Renata": 72,
+    "Nami": 75,
+    "Camille": 71,
+    "Rell": 62,
+    "Braum": 49,
+    "Pyke": 55,
+    "Poppy": 57,
+    "Elise": 48,
+    "Thresh": 56,
+    "Lux": 56
    },
-   "poolStats": {},
-   "stats": null,
-   "sampleSize": 0,
+   "poolStats": {
+    "Seraphine": {
+     "games": 20,
+     "wins": 15,
+     "kda": 6.1
+    },
+    "Bard": {
+     "games": 14,
+     "wins": 11,
+     "kda": 6
+    },
+    "Rakan": {
+     "games": 13,
+     "wins": 10,
+     "kda": 6.1
+    },
+    "Karma": {
+     "games": 13,
+     "wins": 8,
+     "kda": 7.2
+    },
+    "Shen": {
+     "games": 10,
+     "wins": 7,
+     "kda": 4
+    },
+    "Neeko": {
+     "games": 10,
+     "wins": 8,
+     "kda": 3.7
+    },
+    "Nautilus": {
+     "games": 9,
+     "wins": 7,
+     "kda": 2.7
+    },
+    "Lulu": {
+     "games": 9,
+     "wins": 5,
+     "kda": 5.8
+    },
+    "Alistar": {
+     "games": 8,
+     "wins": 5,
+     "kda": 4.7
+    },
+    "Leona": {
+     "games": 7,
+     "wins": 6,
+     "kda": 4.6
+    },
+    "Milio": {
+     "games": 7,
+     "wins": 3,
+     "kda": 5.1
+    },
+    "Renata": {
+     "games": 6,
+     "wins": 4,
+     "kda": 5.1
+    },
+    "Nami": {
+     "games": 5,
+     "wins": 4,
+     "kda": 7.1
+    },
+    "Camille": {
+     "games": 4,
+     "wins": 4,
+     "kda": 3.2
+    },
+    "Rell": {
+     "games": 3,
+     "wins": 2,
+     "kda": 3.6
+    },
+    "Braum": {
+     "games": 2,
+     "wins": 0,
+     "kda": 1.6
+    },
+    "Pyke": {
+     "games": 2,
+     "wins": 1,
+     "kda": 2
+    },
+    "Poppy": {
+     "games": 2,
+     "wins": 1,
+     "kda": 3.7
+    },
+    "Elise": {
+     "games": 1,
+     "wins": 0,
+     "kda": 1.3
+    },
+    "Thresh": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.8
+    },
+    "Lux": {
+     "games": 1,
+     "wins": 1,
+     "kda": 3.3
+    }
+   },
+   "stats": {
+    "games": 148,
+    "winRate": 70.3,
+    "kda": 4.8,
+    "kills": 0.9,
+    "deaths": 2.6,
+    "assists": 11.6,
+    "csm": 0.9,
+    "gpm": 272,
+    "kp": 75.1,
+    "dmgPct": 7.7,
+    "goldPct": 13.3,
+    "dpm": 225,
+    "vspm": 4.35,
+    "gd15": -1,
+    "csd15": -6,
+    "xpd15": -192,
+    "fb": 33.8,
+    "fbVictim": 12.8,
+    "solo": 0.02
+   },
+   "sampleSize": 148,
    "form": 50,
-   "confirmed": false,
-   "rosterSource": "no player announced",
-   "placeholder": true,
-   "statsSeason": null,
+   "confirmed": true,
+   "rosterSource": "https://esportnow.gg/lol/news/kiwoom-drx-officially-reveals-its-2027-lck-roster",
+   "placeholder": false,
+   "statsSeason": "S16",
    "noRecord": false,
    "clShare": 0,
-   "lpPage": null,
-   "golId": null
+   "lpPage": "Duro",
+   "golId": "4259",
+   "eccentricity": 32,
+   "traitBias": {
+    "temper": -11,
+    "resilience": -6,
+    "ambition": -12,
+    "ego": -1
+   }
   },
   {
    "id": "BRO-TOP",
@@ -7682,8 +8588,8 @@
    "eccentricity": 27,
    "traitBias": {
     "temper": -11,
-    "resilience": 3,
-    "ambition": -6,
+    "resilience": 2,
+    "ambition": -7,
     "ego": 1
    }
   },
@@ -7853,10 +8759,10 @@
    "golId": "3327",
    "eccentricity": 2,
    "traitBias": {
-    "temper": -5,
-    "resilience": 1,
-    "ambition": 0,
-    "ego": -2
+    "temper": -6,
+    "resilience": 0,
+    "ambition": -1,
+    "ego": -3
    }
   },
   {
@@ -8019,9 +8925,9 @@
    "golId": "3436",
    "eccentricity": 21,
    "traitBias": {
-    "temper": -3,
+    "temper": -4,
     "resilience": -8,
-    "ambition": -7,
+    "ambition": -8,
     "ego": -4
    }
   },
@@ -8203,10 +9109,10 @@
    "golId": "799",
    "eccentricity": 20,
    "traitBias": {
-    "temper": 3,
-    "resilience": 4,
+    "temper": 4,
+    "resilience": 2,
     "ambition": 9,
-    "ego": 1
+    "ego": 3
    }
   },
   {
@@ -8393,9 +9299,9 @@
    "golId": "5382",
    "eccentricity": 19,
    "traitBias": {
-    "temper": -4,
-    "resilience": -4,
-    "ambition": 3,
+    "temper": -3,
+    "resilience": -3,
+    "ambition": 4,
     "ego": -2
    }
   }

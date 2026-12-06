@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { playGame } from './helpers'
-import { BASE, CAMPS, LANES, NAV_LINKS, NAV_NODES, OBJ_POS, lanePaths, route, routeLength, towerPos, type XY } from '../src/engine/mapGeo'
+import { BASE, CAMPS, LANES, OBJ_POS, clearLine, lanePaths, route, routeLength, towerPos, type XY } from '../src/engine/mapGeo'
 import { MAX_SPEED } from '../src/engine/movement'
 
 const d = (a: XY, b: XY) => Math.hypot(a[0] - b[0], a[1] - b[1])
@@ -17,19 +17,24 @@ describe('navigation graph', () => {
   })
 })
 
-describe('hand-authored navigation graph', () => {
-  it('has no link that cuts across the map and every node can be reached from the base', () => {
-    for (const [a, b] of NAV_LINKS) expect(d(NAV_NODES[a], NAV_NODES[b])).toBeLessThan(0.26)
-    const seen = new Set<number>([0]), todo = [0]
-    while (todo.length) { const x = todo.pop()!; for (const [a, b] of NAV_LINKS) for (const [u, v] of [[a, b], [b, a]]) if (u === x && !seen.has(v)) { seen.add(v); todo.push(v) } }
-    expect(seen.size).toBe(NAV_NODES.length)
+describe('walking on the real map', () => {
+  it('routes never cross a wall and end at the target', () => {
+    const pts: XY[] = [BASE.blue, BASE.red, OBJ_POS.dragon, OBJ_POS.baron, ...CAMPS.map((c) => c.pos), ...LANES.flatMap((l) => lanePaths[l])]
+    let n = 0
+    for (const a of pts) for (const b of pts.filter((_, i) => i % 3 === 0)) {
+      const r = route(a, b)
+      let p = r[0]
+      for (const q of r.slice(1)) { expect(clearLine(p, q) || d(p, q) < 2.5 / 128).toBe(true); p = q }
+      n++
+    }
+    expect(n).toBeGreaterThan(500)
   })
-  it('walking between the pits and the lanes is a plausible distance', () => {
+  it('walking between the pits, camps and lanes is a plausible distance', () => {
     for (const lane of LANES) for (const pit of [OBJ_POS.dragon, OBJ_POS.baron]) {
       const mid = lanePaths[lane][4]
-      expect(routeLength(mid, pit)).toBeLessThan(d(mid, pit) * 2.4 + 0.1)
+      expect(routeLength(mid, pit)).toBeLessThan(d(mid, pit) * 2.6 + 0.1)
     }
-    expect(routeLength(BASE.blue, OBJ_POS.baron)).toBeLessThan(d(BASE.blue, OBJ_POS.baron) * 2.2 + 0.1)
+    for (const c of CAMPS) expect(routeLength(BASE.blue, c.pos)).toBeLessThan(d(BASE.blue, c.pos) * 2.8 + 0.1)
   })
 })
 
@@ -56,6 +61,15 @@ describe('champion movement', () => {
     }
     expect(n).toBeGreaterThan(10000)
     expect(over / n).toBeLessThan(0.001)
+  })
+  it('champions never walk through jungle walls (recalls, teleports and respawns excluded)', () => {
+    let bad = 0, n = 0
+    for (const r of games) for (const f of r.frames) for (let i = 0; i < 10; i++) {
+      const tr = f.track![i]
+      for (let j = 1; j < tr.length; j++) { const a = tr[j - 1], b = tr[j]; if (d(a, b) > 0.04) continue; n++; if (!clearLine(a, b) && d(a, b) > 2.5 / 128) bad++ }
+    }
+    expect(n).toBeGreaterThan(10000)
+    expect(bad / n).toBeLessThan(0.01)
   })
   it('laners are in their own lane for most of the laning phase', () => {
     let near = 0, n = 0

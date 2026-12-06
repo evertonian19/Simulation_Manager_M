@@ -1,9 +1,16 @@
 import { banRate, presence } from '../ai/draftBrain'
 import type { Player } from '../types'
 
-/** The pick screen's stat lines for a locked champion: this season's record of the lane's player on it, and the pro pick/ban rates. */
-export function pickStatLines(player: Pick<Player, 'poolStats'> | undefined, champId: string): { season: string; rates: string } {
+export interface PickCard { fearless: string; pickRate: string; wins: number; losses: number; hasRecord: boolean; record: string }
+
+/** The pick screen's panel for a locked champion: the pro pick+ban rate (fearless era), the pick rate alone, and this season's W - L of the lane's player on it. */
+export function pickCard(player: Pick<Player, 'poolStats'> | undefined, champId: string): PickCard {
   const st = player?.poolStats?.[champId]
-  const season = st && st.games > 0 ? `시즌 ${st.wins}승 ${st.games - st.wins}패 ${Math.round((st.wins / st.games) * 100)}%` : '시즌 기록 없음'
-  return { season, rates: `밴픽률 ${Math.round(presence(champId) * 100)}% · 밴 ${Math.round(banRate(champId) * 100)}%` }
+  const games = st?.games ?? 0, wins = st?.wins ?? 0
+  const pct = (x: number) => `${(Math.round(x * 1000) / 10).toFixed(1)}%`
+  return {
+    fearless: pct(presence(champId)), pickRate: pct(Math.max(0, presence(champId) - banRate(champId))),
+    wins, losses: Math.max(0, games - wins), hasRecord: games > 0,
+    record: games > 0 ? `${wins}W - ${Math.max(0, games - wins)}L` : '기록 없음',
+  }
 }

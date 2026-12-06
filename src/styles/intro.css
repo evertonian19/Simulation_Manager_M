@@ -1,0 +1,45 @@
+/* match opening: deep blue sky, glowing horizon, wing emblem, season title, the two teams slashing in, shutters open (total 5.2 s) */
+.mi { position: fixed; inset: 0; z-index: 90; overflow: hidden; color: #fff; cursor: pointer; font-family: inherit; animation: miBg 5.2s linear both; }
+.mi-body { position: absolute; inset: 0; animation: miBody 5.2s linear both; }
+.mi-sky { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 62%, #2d56ff 0%, #1230b8 34%, #07104a 70%, #02061c 100%); animation: miSky 5.2s ease-out both; }
+.mi-horizon { position: absolute; left: -10%; right: -10%; top: 62%; height: 38%; border-top: 2px solid rgba(190, 215, 255, 0.9); border-radius: 50% 50% 0 0 / 14% 14% 0 0; background: linear-gradient(180deg, rgba(20, 50, 190, 0.85), rgba(4, 10, 60, 0.95)); box-shadow: 0 -6px 40px rgba(120, 170, 255, 0.8), 0 -1px 0 #fff; transform-origin: 50% 0; animation: miHorizon 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.mi-horizon i { position: absolute; left: 50%; top: -3px; width: 36%; height: 6px; transform: translateX(-50%); background: radial-gradient(ellipse at center, #fff, transparent 70%); filter: blur(2px); animation: miGlint 5.2s ease-in-out both; }
+.mi-flare { position: absolute; left: 50%; top: 62%; width: 60vmin; height: 60vmin; transform: translate(-50%, -50%) scale(0); border-radius: 50%; background: radial-gradient(circle, rgba(255, 255, 255, 0.95), rgba(120, 170, 255, 0.4) 30%, transparent 62%); animation: miFlare 1.5s 0.7s ease-out both; mix-blend-mode: screen; }
+.mi-streaks i { position: absolute; top: -20%; left: calc(8% + var(--i) * 13%); width: 2px; height: 140%; background: linear-gradient(180deg, transparent, rgba(150, 190, 255, 0.85), transparent); transform: rotate(18deg) translateY(-120%); animation: miStreak 1.6s calc(0.3s + var(--i) * 0.16s) ease-in both; opacity: 0.8; }
+.mi-title { position: absolute; left: 0; right: 0; top: 14%; display: flex; flex-direction: column; align-items: center; gap: 6px; animation: miTitleOut 0.5s 2.6s ease-in both; }
+.mi-emblem { width: clamp(150px, 22vw, 300px); filter: drop-shadow(0 0 22px rgba(160, 200, 255, 0.9)); animation: miEmblem 1.1s 0.9s cubic-bezier(0.2, 0.9, 0.2, 1) both; }
+.mi-lck { font-size: clamp(34px, 5vw, 72px); font-weight: 900; letter-spacing: 0.4em; padding-left: 0.4em; text-shadow: 0 0 24px rgba(140, 180, 255, 0.9); animation: miRise 0.7s 1.35s ease-out both; }
+.mi-season { display: flex; font-size: clamp(18px, 2.4vw, 34px); font-weight: 800; letter-spacing: 0.32em; color: #cfe0ff; }
+.mi-season em { font-style: normal; display: inline-block; animation: miChar 0.45s calc(1.55s + var(--i) * 0.06s) ease-out both; }
+.mi-stage { font-size: clamp(12px, 1.2vw, 17px); letter-spacing: 0.3em; color: #9db6ff; animation: miRise 0.6s 2.15s ease-out both; }
+.mi-teams { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; gap: clamp(30px, 8vw, 140px); pointer-events: none; }
+.mi-team { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: clamp(14px, 1.6vw, 24px); font-weight: 800; letter-spacing: 0.08em; text-shadow: 0 2px 10px #000; }
+.mi-team b { font-weight: 800; }
+.mi-team.blue { animation: miInL 0.75s 2.9s cubic-bezier(0.1, 0.9, 0.2, 1) both; filter: drop-shadow(0 0 28px rgba(70, 150, 255, 0.9)); }
+.mi-team.red { animation: miInR 0.75s 2.9s cubic-bezier(0.1, 0.9, 0.2, 1) both; filter: drop-shadow(0 0 28px rgba(255, 70, 90, 0.9)); }
+.mi-vs { display: flex; flex-direction: column; align-items: center; animation: miVs 0.5s 3.5s cubic-bezier(0.2, 1.6, 0.4, 1) both; }
+.mi-vs span { font-size: clamp(40px, 6vw, 92px); font-weight: 900; font-style: italic; text-shadow: 0 0 26px #fff; }
+.mi-vs small { letter-spacing: 0.3em; color: #b8c8ff; }
+.mi-slash { position: absolute; left: -10%; right: -10%; top: 50%; height: 4px; background: linear-gradient(90deg, transparent, #fff, transparent); transform: scaleX(0) rotate(-6deg); box-shadow: 0 0 30px 6px rgba(190, 215, 255, 0.9); animation: miSlash 0.5s 3.5s ease-out both; }
+.mi-shutter { position: absolute; left: 0; right: 0; height: 50%; background: #02061c; z-index: 3; z-index: 3; transition: none; }
+.mi-shutter.top { top: 0; transform: translateY(-100%); animation: miShTop 5.2s linear both; }
+.mi-shutter.bottom { bottom: 0; transform: translateY(100%); animation: miShBottom 5.2s linear both; }
+.mi-skip { position: absolute; right: 18px; bottom: 14px; z-index: 4; font-size: 12px; color: rgba(200, 215, 255, 0.6); }
+@keyframes miSky { from { filter: brightness(0.3); } 30% { filter: brightness(1.15); } to { filter: brightness(1); } }
+@keyframes miHorizon { from { transform: scaleX(0.1); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes miGlint { 0%, 20% { opacity: 0; } 35% { opacity: 1; } 100% { opacity: 0.6; } }
+@keyframes miFlare { 0% { transform: translate(-50%, -50%) scale(0); opacity: 1; } 60% { opacity: 0.9; } 100% { transform: translate(-50%, -50%) scale(2.2); opacity: 0; } }
+@keyframes miStreak { from { transform: rotate(18deg) translateY(-120%); } to { transform: rotate(18deg) translateY(120%); } }
+@keyframes miEmblem { from { transform: scale(0.4) translateY(30px); opacity: 0; filter: drop-shadow(0 0 80px #fff) brightness(3); } to { transform: none; opacity: 1; } }
+@keyframes miRise { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes miChar { from { transform: translateY(-18px) scale(1.6); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes miTitleOut { to { transform: translateY(-24px) scale(0.92); opacity: 0; } }
+@keyframes miInL { from { transform: translateX(-80vw) skewX(-18deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes miInR { from { transform: translateX(80vw) skewX(-18deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes miVs { from { transform: scale(3); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes miSlash { 0% { transform: scaleX(0) rotate(-6deg); opacity: 1; } 70% { transform: scaleX(1) rotate(-6deg); opacity: 1; } 100% { transform: scaleX(1) rotate(-6deg); opacity: 0; } }
+@keyframes miShTop { 0%, 82% { transform: translateY(-100%); } 87% { transform: translateY(0); } 100% { transform: translateY(-100%); } }
+@keyframes miShBottom { 0%, 82% { transform: translateY(100%); } 87% { transform: translateY(0); } 100% { transform: translateY(100%); } }
+@media (prefers-reduced-motion: reduce) { .mi * { animation-duration: 0.01s !important; animation-delay: 0s !important; } .mi { animation: none; } }
+@keyframes miBg { 0%, 86% { background: #02061c; } 87%, 100% { background: transparent; } }
+@keyframes miBody { 0%, 86.5% { visibility: visible; } 87%, 100% { visibility: hidden; } }

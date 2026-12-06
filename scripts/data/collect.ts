@@ -2,11 +2,14 @@ import { readFileSync } from 'node:fs'
 import { buildRoster, pickSeason, SEASONS, SEASON_YEAR, type Raw } from './derive'
 import { leagueGames } from './games'
 import { behaviorRows } from './behavior'
-import { champNameToId, golChamps, golRows, lpChanges, lpGames, lpPlayers, LP_ROLE, LP_TEAM } from './sources'
+import { champNameToId, golChamps, golRows, lpAnnounced, lpChanges, lpGames, lpPlayers, LP_ROLE, LP_TEAM } from './sources'
 
 export async function collect(): Promise<Raw> {
   const version = JSON.parse(readFileSync('src/data/champions.json', 'utf8')).version as string
-  const [champId, players, changes, s16] = await Promise.all([champNameToId(version), lpPlayers(), lpChanges(), golRows('S16')])
+  const [champId, listed, changes, s16, announced] = await Promise.all([champNameToId(version), lpPlayers(), lpChanges(), golRows('S16'), lpAnnounced()])
+  // announced players replace the wiki's stale entries (same page, or the old holder of that team and role)
+  const taken = new Set(announced.map((a) => `${a.team}|${a.role}`))
+  const players = [...listed.filter((p) => !announced.some((a) => a.page === p.page) && !(taken.has(`${p.team}|${p.role}`))), ...announced]
   // games for every plausible starter (all non-retired players listed on a roster team), used for roster tie-breaks and cross-checks
   const teams = new Set(Object.values(LP_TEAM))
   const cands = players.filter((p) => teams.has(p.team) && p.retired !== '1' && p.role in LP_ROLE)
